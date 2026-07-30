@@ -2,6 +2,7 @@ import './globals.css';
 import { DM_Serif_Display, Inter, JetBrains_Mono } from 'next/font/google';
 import { ReactNode } from 'react';
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import { Nav } from '../components/Nav';
 import { Footer } from '../components/Footer';
 import {
@@ -157,6 +158,18 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={`${dmSerifDisplay.variable} ${inter.variable} ${jetBrainsMono.variable}`}>
       <body>
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-XX6RZN1T72"
+          strategy="afterInteractive"
+        />
+        <Script id="ga4-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-XX6RZN1T72');
+          `}
+        </Script>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
