@@ -1,0 +1,83 @@
+schema_version: "thumbnail-signal-v5-multitask-config-v1"
+version: "5.1.0-experimental"
+status: "EXPERIMENTAL_RESEARCH_ONLY"
+
+targets:
+  classification:
+    source: "youtube_video_snippet_category_id"
+    sidecar: "artifacts/v5/youtube-category-labels.json"
+    minimum_rows: 100
+    minimum_channels: 5
+  regression:
+    formula: "log((views + 1) / (expected prior-channel views + 1))"
+    source: "causal_history_target_y"
+
+features:
+  allowed_at_inference: ["image", "title"]
+  image_embedding: "artifacts/v4/clip-embeddings.npz:image_embeddings"
+  title_embedding: "artifacts/v4/clip-embeddings.npz:title_embeddings"
+  pca_components_per_embedding: 32
+  auxiliary:
+    - "structural_measurements"
+    - "category_independent_image_title_alignment"
+    - "ocr_measurements"
+    - "title_surface_measurements"
+  prohibited:
+    - "creator_confirmed_category"
+    - "collection_query_category"
+    - "category_conditioned_semantic_measurements"
+    - "channel_id"
+    - "channel_history"
+    - "view_count"
+    - "like_count"
+    - "comment_count"
+    - "v5_framework_band"
+    - "v5_framework_score_as_target"
+
+evaluation:
+  folds: 5
+  split: "stratified_group_k_fold_by_channel"
+  random_state: 20260727
+  seeds: [17, 29, 43]
+
+baselines:
+  logistic_regression:
+    C: 0.25
+    max_iter: 1000
+    class_weight: "balanced"
+  ridge_regression:
+    alpha: 100.0
+
+# Predicts measured visual structure from title evidence alone. The image
+# embedding is excluded from this path: predicting an image's structure from a
+# representation that has already seen it would be circular.
+convention_gap:
+  enabled: true
+  pca_components: 64
+  alpha: 100.0
+  target: "structural_measurements"
+  image_embedding_used: false
+
+model:
+  name: "shared_bottleneck_dual_head"
+  hidden_dim: 96
+  bottleneck_dim: 48
+  dropout: 0.20
+  epochs: 25
+  batch_size: 512
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  huber_beta: 0.5
+  gradient_clip_norm: 1.0
+  loss_weighting: "learned_homoscedastic_task_uncertainty"
+
+artifacts:
+  evaluation: "artifacts/v5/multitask-evaluation.json"
+  model: "artifacts/v5/multitask-model.pt"
+  preprocessor: "artifacts/v5/multitask-preprocessor.joblib"
+
+product_boundary:
+  active_v5_route_changed: false
+  public_prediction_enabled: false
+  category_output_role: "suggestion_requiring_creator_confirmation"
+  regression_output_role: "offline_research_only"

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "release": "v3.2",
+  "frozen_at": "2026-07-26",
+  "purpose": "Checksum manifest for the evidence that predates the v4 experiment. Files remain in their original locations and are not rewritten by v4.",
+  "files": [
+    {
+      "path": "thumbnail-signal-spec-v3.2.md",
+      "sha256": "086e432d74e40cffecf18d1de2d81308ee90f63ecdac5e822869e5beb5645faf"
+    },
+    {
+      "path": "config/project.yaml",
+      "sha256": "64d0dfa538d6d073dfff4ce4b4cfc549fb5ff76e861db4468de40040af394c7d"
+    },
+    {
+      "path": "config/model.yaml",
+      "sha256": "57f0ab8bec5ee8bf3ecb68e7e01fa26a1e12500fcf75319eaf8f631228ef6fa9"
+    },
+    {
+      "path": "config/features.yaml",
+      "sha256": "193d2c556f296730d9d11b1afdbd9970c432e0cc99996d408d2480ecf339e812"
+    },
+    {
+      "path": "config/gates.yaml",
+      "sha256": "05670ba6e8b1319f40d9f1102cbbb6d3e7be32d4ec54e77b0f86bd5f9e904c9c"
+    },
+    {
+      "path": "artifacts/models/metrics.json",
+      "sha256": "e29be1f574bea5344c32e9792a1adad0a4e7f4ff02ded253c5a7a3730a7976ce"
+    },
+    {
+      "path": "artifacts/reports/gate-results.json",
+      "sha256": "1df3eee76b7f445db386e467abeb267589b4876c803ed28548f701d388c9797b"
+    },
+    {
+      "path": "artifacts/reports/dataset-shape.json",
+      "sha256": "fc214f03d2ecdcded88a7b7f34b53ce6c8414f6afb1aeebb241c971b77bf30d4"
+    },
+    {
+      "path": "artifacts/reports/final-run-report.md",
+      "sha256": "76b2d7934e5633c7f2bdfd6abcffa5fbc015d5f41af6a237c4b4f3154263267a"
+    },
+    {
+      "path": "artifacts/diagnostics/structural.json",
+      "sha256": "edd448eb74704f3457cfdb15addf42bc763c19cbd2c2899b1d01527123f294b8"
+    },
+    {
+      "path": "docs/feature-ceiling-findings.md",
+      "sha256": "df7c70309d1be18965a0b61c555d88d1201301890ae6aa16b044b480929f542e"
+    },
+    {
+      "path": "docs/research-framework-replication.md",
+      "sha256": "ae89b4c59282065f021db4c03c6d7a2a2e326ccab48bb94cae6bf63a3aeaeedf"
+    }
+  ]
+}

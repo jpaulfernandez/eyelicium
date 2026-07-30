@@ -1,0 +1,44 @@
+{
+  "macro_channel_auc": 0.5486,
+  "macro_channel_auc_ci95": [
+    0.5354,
+    0.5619
+  ],
+  "channels_evaluated": 413,
+  "channels_above_chance": 274,
+  "expected_calibration_error": 0.0011,
+  "calibrated_brier_score": 0.2483,
+  "constant_prior_brier_score": 0.25,
+  "G5_label_permutation": {
+    "evaluated": true,
+    "runs": 100,
+    "permutation_mean": 0.4996,
+    "permutation_p99": 0.5071,
+    "observed_macro_auc": 0.5486,
+    "observed_exceeds_p99": true,
+    "mean_within_null_band": true,
+    "pass": true
+  },
+  "G6_predictive_utility": {
+    "pass": false,
+    "criterion": "macro channel AUC >= 0.58 and lower 95% bound > 0.5",
+    "macro_channel_auc": 0.5486,
+    "lower_bound": 0.5354
+  },
+  "G8_calibration": {
+    "pass": true,
+    "criterion": "ECE <= 0.1 and Brier better than constant prior",
+    "ece": 0.0011,
+    "brier": 0.2483,
+    "constant_prior_brier": 0.25
+  },
+  "G9_pairwise": {
+    "pass": false,
+    "criterion": "macro channel pairwise AUC >= 0.58, lower 95% bound > 0.5, ECE <= 0.1",
+    "macro_pairwise_auc": 0.5486,
+    "lower_bound": 0.5354
+  },
+  "release_status": "DIAGNOSTIC_ONLY",
+  "candidate_scoring_enabled": false,
+  "pairwise_compare_enabled": false
+}

@@ -1,0 +1,678 @@
+{
+  "schema_version": "1.0",
+  "release": "v4.1.0",
+  "sealed_at": "2026-07-27",
+  "status": "PREDICTIVE_RELEASE_PUBLISHED",
+  "predictive_outputs_enabled": true,
+  "purpose": "Reproducibility manifest for the v4.1 adaptive model, measurement engine, evaluation evidence, verified inference bundle, API, and product surface. A changed hash requires an intentional reseal.",
+  "archival_transition": {
+    "archived_at": "2026-07-27",
+    "superseded_by": "v5.0.0",
+    "reason": "V5 replaced the shared product documents, API shell, frontend shell, and end-to-end fixtures. Their original V4 hashes remain in this manifest as historical evidence instead of being resealed to mislabel V5 files as V4. All other listed files remain subject to byte-for-byte verification.",
+    "superseded_paths": [
+      "README.md",
+      "DEPLOY.md",
+      "PRODUCT.md",
+      "DESIGN.md",
+      "src/thumbnail_signal/v4/geometry.py",
+      "src/thumbnail_signal/v4/rubric.py",
+      "src/thumbnail_signal/v4/semantics.py",
+      "src/thumbnail_signal/service/main.py",
+      "src/thumbnail_signal/service/schemas.py",
+      "web/src/lib/api.ts",
+      "web/package.json",
+      "pnpm-lock.yaml",
+      "web/src/components/PredictionState.tsx",
+      "web/src/app/page.tsx",
+      "web/src/app/HomeClient.tsx",
+      "web/src/app/score/page.tsx",
+      "web/src/app/compare/page.tsx",
+      "web/src/app/method/page.tsx",
+      "web/src/app/story/page.tsx",
+      "web/src/app/privacy/page.tsx",
+      "web/src/app/layout.tsx",
+      "web/src/app/channel/[id]/page.tsx",
+      "web/src/app/globals.css",
+      "web/src/components/Footer.tsx",
+      "web/tests/e2e/v4-product.spec.ts",
+      "web/tests/e2e/fixtures.ts",
+      "tests/test_v2_contracts.py",
+      "tests/test_service_stability.py"
+    ]
+  },
+  "reseals": [
+    {
+      "resealed_at": "2026-07-26",
+      "reason": "Corrected three defects that made the v4 reference builds unrunnable. config/v4/hook-prompts.yaml: the pinned CLIP revision e91430347874122ad65a4e49a400938b70023ee4 does not exist on the Hugging Face Hub (HTTP 404); repinned to the verified head of main, 3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268. src/thumbnail_signal/v4/semantics.py: transformers>=5 returns BaseModelOutputWithPooling from get_text_features/get_image_features instead of a tensor; the projected embedding is read from pooler_output, verified bit-identical to visual_projection(vision_model(...).pooler_output). src/thumbnail_signal/v4/labels.py: uploads sharing an exact publish timestamp were treated as prior history via video_id tie-breaking, which audit_chronological_leakage flagged 90 times; baselines now require strictly earlier uploads. No gate, threshold, or weight was changed.",
+      "files": [
+        {
+          "path": "config/v4/hook-prompts.yaml",
+          "from": "c9ff479c20994eaea8fda7af76d99af9aed992bd59aa0ef91c1a96e66cf69c67",
+          "to": "aa87320fbd8ceffe1752b2581d59d075469b95b7738e35a75ed3a30226b6c825"
+        },
+        {
+          "path": "src/thumbnail_signal/v4/semantics.py",
+          "from": "6621fe09ced94c1ddb51c7cb857be9031d1bbbb114d40d20726c8a07848caebe",
+          "to": "2e439e48f53d0c35e5f895e433b077b4437fdbd95581a92b5f2e5af1a29986f7"
+        },
+        {
+          "path": "src/thumbnail_signal/v4/labels.py",
+          "from": "241b3a2388515369807f83e8d1b6935a05d9c1749b48eb72417e2a4b21aaed15",
+          "to": "70aac3003edb25ad72aefb00c65eb849d40533a880799a137c2c973049959207"
+        }
+      ]
+    },
+    {
+      "resealed_at": "2026-07-27",
+      "reason": "src/thumbnail_signal/v4/evaluation.py: rolling_chronological_folds split each channel on linspace index boundaries, which cut through groups of uploads sharing an identical publish second and placed a simultaneous upload in train with its twin in test. audit_fold_chronology raised 6 findings (all exact ties, zero strictly-later), and the experiment refuses to run while that audit is non-empty. Fold boundaries now advance past tied timestamps. Same defect class as the labels.py fix in the previous reseal. No gate, threshold, or weight was changed.",
+      "files": [
+        {
+          "path": "src/thumbnail_signal/v4/evaluation.py",
+          "from": "ad7aa86ad6b26ec8e0ec37e58d99e1254f11d2442631c950c254e56e23779e04",
+          "to": "640572c9c313ea17948cb30c964494647853522e538a2653e126f6b1a8d8a8a3"
+        }
+      ]
+    },
+    {
+      "resealed_at": "2026-07-27",
+      "reason": "Documentation only. v4-blocked.md described the reference builds as blocked on missing environment dependencies. All four references are now built and the ablation study has run and is sealed in release.json, so the document was rewritten to record the four defects that actually blocked it and the failed gate outcome. No code, gate, threshold, or weight was changed.",
+      "files": [
+        {
+          "path": "artifacts/v4/release.json",
+          "from": "4ac20d101a82523975382dca8385e27c93f148e15c32ab2c2c59b9d671d1be9e",
+          "to": "d8d4f6bea27bc7f94b4ef625d16376493364b56a6f5906d4f3484a625c52d684"
+        }
+      ]
+    },
+    {
+      "resealed_at": "2026-07-27",
+      "reason": "Accessibility fix found by running the Playwright suite for the first time. web/src/components/RubricPerformanceScatter.tsx marked the plot container role=\"img\" while each data point is a focusable link; axe-core reported nested-interactive at serious impact (WCAG 4.1.2). The container is now role=\"group\", which may legitimately contain interactive descendants. The accompanying spec locator was scoped with .first() because all seven criteria now render a percentile column, which makes the bare text match ambiguous under strict mode. No gate, threshold, or weight was changed.",
+      "files": [
+        {
+          "path": "web/tests/e2e/v4-product.spec.ts",
+          "from": "cdd416401a3399ab4290cdeee19dde15a978de1147c8b9f584fb2944a32eb0c4",
+          "to": "d66e7f2cdf6b3f3ec8685a660368161bab39d62b84a488790ff94a7d5c2d7d90"
+        }
+      ]
+    },
+    {
+      "resealed_at": "2026-07-27",
+      "reason": "Documentation only. README.md now contains verified local install, configuration, backend, frontend, health-check, and validation commands. No code, gate, threshold, weight, release result, or predictive availability changed.",
+      "files": [
+        {
+          "path": "README.md",
+          "from": "d72050918e09a3761fc38a271c6afa319d92b12188da6d3e73154fd1cc0070bb",
+          "to": "8aa7728c3d032e68d68edeed67b5a4f5566413402e5f13ade8a4f6c338ab67f8"
+        }
+      ]
+    },
+    {
+      "resealed_at": "2026-07-27",
+      "reason": "Runtime integration only. The v2 analysis, ranking, and profile paths now bind live v4 features to a non-executable JSON StandardScaler plus Ridge bundle, verify its project-local path, schema, model version, and SHA-256 digest, and fail closed when any release or runtime condition is unmet. The frontend already supported the gated available state and now displays its horizon and feature coverage. Synthetic signed-bundle tests cover lift, calibration, ranking, checksum failure, and failed-gate short-circuiting. The evaluated v4 regimes remain failed, no inference bundle was published, predictive_outputs_enabled remains false, and no gate, threshold, weight, metric, or release result changed.",
+      "files": [
+        {
+          "path": "README.md",
+          "from": "8aa7728c3d032e68d68edeed67b5a4f5566413402e5f13ade8a4f6c338ab67f8",
+          "to": "03fd43b65878875d9d45080e78e271a22a9cb6c37c80fa560be5d172d6e4b14e"
+        },
+        {
+          "path": "src/thumbnail_signal/v4/inference.py",
+          "from": null,
+          "to": "7eb523eab7d4bdc02381644239fcb2d1c44ff5b8f4495ceea7e8905958a72fa8"
+        },
+        {
+          "path": "src/thumbnail_signal/v4/release.py",
+          "from": "fe6247c49a52a5ffcbeb9a84eaa085d06f4f6b60ed05f1a77ec18add96fc3e8c",
+          "to": "d03ee232b976df3a67a8e1abb348e260a1b834c858c6c4cbcfb08c9fe7adffbe"
+        },
+        {
+          "path": "src/thumbnail_signal/v4/semantics.py",
+          "from": "2e439e48f53d0c35e5f895e433b077b4437fdbd95581a92b5f2e5af1a29986f7",
+          "to": "8b17db1e4b9af3e7ad0ea7770334e09171c28658010f4eae0fb6673aee1c0855"
+        },
+        {
+          "path": "src/thumbnail_signal/service/v2.py",
+          "from": "8549002363f17700788f530bd36684daaf53cca5b8d28e2747744e02e922e0e3",
+          "to": "9524d768f893184d2f2c87f8bf9afae1a01737eef51108e89d2e777142f0e825"
+        },
+        {
+          "path": "src/thumbnail_signal/service/channel_v4.py",
+          "from": "65abec816ff29d266be3ba0ed51c298544a5b3a66b5c1dd2549a1764afc83c2b",
+          "to": "a4c044e03ae852541952fae9976616728c61a600c17be191947b3523f1124009"
+        },
+        {
+          "path": "web/src/lib/api.ts",
+          "from": "dce7aa666100ca0824b2205e1a6594a4b89920a5295eea9f59eb55d1d860acfe",
+          "to": "c8298caedb0cc33ae5e7b2888fc01839d0a267e814015280fe846b8a9436c52a"
+        },
+        {
+          "path": "web/src/components/PredictionState.tsx",
+          "from": null,
+          "to": "4c6f82e6b80e4f3b372e02fd3055ad964ae332001f2a0fa06ad6e57a0f2a837d"
+        },
+        {
+          "path": "web/tests/e2e/fixtures.ts",
+          "from": null,
+          "to": "358d584e0705a3f6396f99b5ca9db2164c56554c75970a9f81b87103cce78ca6"
+        },
+        {
+          "path": "web/tests/e2e/v4-product.spec.ts",
+          "from": "d66e7f2cdf6b3f3ec8685a660368161bab39d62b84a488790ff94a7d5c2d7d90",
+          "to": "96f1dc3d4d813f9b729b719f57109dd3c1ac2de085d401e45aa71cb254994fe0"
+        },
+        {
+          "path": "tests/test_v4_inference.py",
+          "from": null,
+          "to": "44ee992508e744199de4ac1d8bd524208ddb8a7f84aa7edbeef0aa84e01353e8"
+        },
+        {
+          "path": "tests/test_v2_contracts.py",
+          "from": null,
+          "to": "caf71ced9a292b39845cc12da384b7f482ea682b654fb02eb387ee8348ff83a6"
+        }
+      ]
+    },
+    {
+      "resealed_at": "2026-07-27",
+      "reason": "V4.1 predictive release. The frozen 28,306-row, 390-channel study added a fixed 50/50 blend of the rank-strong history Ridge model and a low-capacity LightGBM Huber model using strictly earlier channel outcomes plus deviations from the previous 20 thumbnail measurements. No gate or threshold changed. With 2,000 paired bootstrap resamples, entire-channel holdout improved MAE by 6.13% with 59.88% pairwise accuracy; rolling chronology improved MAE by 5.10% with 59.63% pairwise accuracy. Regression, ranking, calibration, image-shuffle, and true title-image mismatch controls passed in both regimes. A checksum-verified, data-only adaptive bundle is published and wired through the v2 app. README, specification, runtime status, and release-aware UI copy now reflect the earned predictive state while retaining the associational public-views caveat.",
+      "files": [
+        {
+          "path": "README.md",
+          "from": "03fd43b65878875d9d45080e78e271a22a9cb6c37c80fa560be5d172d6e4b14e",
+          "to": "0bec4630b69e2fa60924e49fda5ce08f0ed3f03017b5455fa988768c05fdf7ac"
+        },
+        {
+          "path": "thumbnail-signal-spec-v4.md",
+          "from": "522a0e7ac953f4877d0b5f9c6323cfefdf70602949bc3acf01cc9d6e5c540e03",
+          "to": "707989413de1402dc4cec779fa0d68cc00ec23991a4ad147a153855fc62d4a12"
+        },
+        {
+          "path": "config/v4/empirical.yaml",
+          "from": "4a45303f1b01f33b34b5a291114dd9b66144c86135c0e15fb8f72fc359e8837b",
+          "to": "8dfa194886e067da1f35d9e239f40f035acd7d3afcadb7b53506ebaa6cba27ac"
+        },
+        {
+          "path": "artifacts/v4/release.json",
+          "from": "d8d4f6bea27bc7f94b4ef625d16376493364b56a6f5906d4f3484a625c52d684",
+          "to": "f2b03ea2b3bf8da2d76079b67cdc2f1e81f9cb3ed9861bd3613b1606d1ba0060"
+        },
+        {
+          "path": "artifacts/v4/inference-bundle.json",
+          "from": null,
+          "to": "6b2a793d269d9928b83b967843b2537a9c7612d20de1d7fbe386fdc188b8e835"
+        },
+        {
+          "path": "src/thumbnail_signal/v4/config.py",
+          "from": "e78c8c0cc7cc35ad3c4e5be774d2df19426a16bbe2c9fdab69432c1e374fa81b",
+          "to": "2566e62693cc20a07ce64691d6ba258e63ff0f021699e93283c45e252a6e0133"
+        },
+        {
+          "path": "src/thumbnail_signal/v4/context.py",
+          "from": null,
+          "to": "376e3137e8a5fb7888b47bafef8362ca37ec7a106b499d1237bee1c78cac628c"
+        },
+        {
+          "path": "src/thumbnail_signal/v4/experiment.py",
+          "from": "3d5434092ca90d26cca7ff18efb80fd6abe26315e549def00fda54a9e4909ad0",
+          "to": "a810c90121a9ab6dc0003aa628f81027331ff1e33a555d92d07b9dbb3a399f8a"
+        },
+        {
+          "path": "src/thumbnail_signal/v4/inference.py",
+          "from": "7eb523eab7d4bdc02381644239fcb2d1c44ff5b8f4495ceea7e8905958a72fa8",
+          "to": "31ada6e8ae61490ff43343066dc12ad18e81549d85bc9645d334bc00ee563ca9"
+        },
+        {
+          "path": "src/thumbnail_signal/service/main.py",
+          "from": "2c8f2b7f23fc7310b41ccac5bc48d8f0197c42f8d991b61e91970aba2ea2b134",
+          "to": "e2ccedd37e085e1187bec3a244d2d694988460871b48c5859f0d501186874e92"
+        },
+        {
+          "path": "src/thumbnail_signal/service/v2.py",
+          "from": "9524d768f893184d2f2c87f8bf9afae1a01737eef51108e89d2e777142f0e825",
+          "to": "c596eaf24526b1d1ad100f792ff1c1e5ab4e40d85827df2fd54632d5d6c3b91d"
+        },
+        {
+          "path": "src/thumbnail_signal/service/channel_v4.py",
+          "from": "a4c044e03ae852541952fae9976616728c61a600c17be191947b3523f1124009",
+          "to": "df87f94eff1b4a3bd192baf5ae18174199f101261d81bcd7b212f11fc4d0a5fe"
+        },
+        {
+          "path": "scripts/run_v4_experiment.py",
+          "from": "990f68b3084f25e289a7eb4219f4577999ff58819a22c15069676bebbe66d940",
+          "to": "3875e6ecc2db6ce55388d10ed1e80aa6b7791f8f3b0152e441cbd86edde75dc4"
+        },
+        {
+          "path": "scripts/package_v4_inference_bundle.py",
+          "from": null,
+          "to": "222cb43f9e6f298141276d0defa196cb17152225b9744c3608796241ae408dc9"
+        },
+        {
+          "path": "scripts/check_v4_quality.sh",
+          "from": "8f41b70dcd190460c5eb6d696127a1b175af946af1cb8138930ddf977f1df2d8",
+          "to": "6ab85c4197f4331ba7383ddc2644269df08e680f16c346ae71c7c7343ba35b82"
+        },
+        {
+          "path": "web/src/lib/v4Artifacts.ts",
+          "from": "8a9bb6c593a22eae10a12b56ab2187e2ee7cb5a4ed3cf7bcec9f85d241e03c20",
+          "to": "a5f0161d0d6b75eed5411b17dc53ddaa83371f177bd2634c6cbef15be99808d2"
+        },
+        {
+          "path": "web/src/app/page.tsx",
+          "from": "2781cd4d8fae5734f521cc263a99c3d1395f9509c17889a0caa3f2c4bdb83985",
+          "to": "22037be4bfc7e2ae8aa8ddd60861d2e39cf12c43f9e42171d7a9832225fca211"
+        },
+        {
+          "path": "web/src/app/HomeClient.tsx",
+          "from": null,
+          "to": "1c5569ebfd33f36e4a180d7537ddbf8d86bd8a1f24b680509f70361452f0363d"
+        },
+        {
+          "path": "web/src/app/method/page.tsx",
+          "from": "a98e0f05e661d9f4b0cf0a35203103310472180e7440ee85365be206d7762f45",
+          "to": "ba30f105fe931c07fafb37353ac5410299bf70ea605fd0b7161b13b203dab425"
+        },
+        {
+          "path": "web/src/components/Footer.tsx",
+          "from": null,
+          "to": "37675635b7c24084bbf1b2ea00f2b72f6ed35d7ee223c74489a0c61d20e383a5"
+        },
+        {
+          "path": "tests/test_v4_evaluation.py",
+          "from": null,
+          "to": "683562040a5d6362458614ef5a21509f15b4dd30a8466da377305f75b97a0ef6"
+        },
+        {
+          "path": "tests/test_v4_inference.py",
+          "from": "44ee992508e744199de4ac1d8bd524208ddb8a7f84aa7edbeef0aa84e01353e8",
+          "to": "2dc71d411c5404106f95067f47b19d2bfa0e7b49ea887d62357ee04ee39853df"
+        },
+        {
+          "path": "tests/test_v2_contracts.py",
+          "from": "caf71ced9a292b39845cc12da384b7f482ea682b654fb02eb387ee8348ff83a6",
+          "to": "7630cd97a68ddb86da01d6549f60507eb0d01280ca71b1cf059a712632d63996"
+        }
+      ]
+    },
+    {
+      "resealed_at": "2026-07-27",
+      "reason": "Product methodology and accessibility only. The /method route is now a long-form, artifact-backed account of target construction, eligibility, measurement, the released Ridge and LightGBM blend, ablation selection, both evaluation regimes, calibration, negative controls, runtime release checks, and claim boundaries. Five responsive figures include keyboard-accessible data-table twins, and the artifact loader exposes the sealed metrics and bundle coverage used by the article. Playwright coverage verifies the evidence, mobile layout, table access, and serious-impact accessibility checks. No model, feature, gate, threshold, weight, inference bundle, metric, release result, or predictive availability changed.",
+      "files": [
+        {
+          "path": "web/src/lib/v4Artifacts.ts",
+          "from": "a5f0161d0d6b75eed5411b17dc53ddaa83371f177bd2634c6cbef15be99808d2",
+          "to": "3d9bbfd1cda45c4a90c226bf606f61706771a01e8dfd2fbaa6feefbe5a62510b"
+        },
+        {
+          "path": "web/src/app/method/page.tsx",
+          "from": "ba30f105fe931c07fafb37353ac5410299bf70ea605fd0b7161b13b203dab425",
+          "to": "fbd48da6fde186ad9de607921b09f954be588f075cd461670393ca37d33e3a05"
+        },
+        {
+          "path": "web/src/app/globals.css",
+          "from": "b32650424ae9089fd22747f409ab7749485b5a8dd8bc6890fe3554265736e421",
+          "to": "0c55cf701f5059331b506e43e8bfa8b2a58dc27608c471266018f53ebb4ae9ed"
+        },
+        {
+          "path": "web/tests/e2e/v4-product.spec.ts",
+          "from": "96f1dc3d4d813f9b729b719f57109dd3c1ac2de085d401e45aa71cb254994fe0",
+          "to": "9f63b26417621d7f6f2406ea8ef0c0a1150dcb3202f372b4fc87408e4891597c"
+        },
+        {
+          "path": "web/src/components/charts/Figure.tsx",
+          "from": null,
+          "to": "05f4810dd761e0bb3a6f8853615685bb16c4a8249400bd798eb8e9fb468b81ee"
+        },
+        {
+          "path": "web/src/components/methodology/MethodVisuals.tsx",
+          "from": null,
+          "to": "039e4987205a5264616769c893560c9f5b3efbdc7d720a96d1dba337865e25d8"
+        }
+      ]
+    },
+    {
+      "resealed_at": "2026-07-27",
+      "reason": "Deployment documentation only. README.md now exposes a concise two-terminal local quick start, application URLs, health endpoints, and a link to DEPLOY.md. DEPLOY.md records the two-service Next.js and FastAPI topology, exact provider-neutral build and start commands, Vercel and Render settings, required runtime artifacts, HMAC secret handling, health and smoke checks, the current single-worker constraint, rollback, and troubleshooting. The documented production commands were exercised locally against /live, /ready, the signed proxy, the home page, and /method. No application code, model, feature, gate, threshold, weight, inference bundle, metric, release result, or predictive availability changed.",
+      "files": [
+        {
+          "path": "README.md",
+          "from": "0bec4630b69e2fa60924e49fda5ce08f0ed3f03017b5455fa988768c05fdf7ac",
+          "to": "9fc179c3704979a3ccd384339818d25d113cb6637164c123ca37ed607eccd3be"
+        },
+        {
+          "path": "DEPLOY.md",
+          "from": null,
+          "to": "7f50e630ae06f98568655da98d870dd48b46f42adc6bac54791e01f1e5bf0467"
+        }
+      ]
+    },
+    {
+      "resealed_at": "2026-07-27",
+      "reason": "Runtime stability only. Repeated local profile and analysis requests exposed a macOS native-runtime conflict in which LightGBM's Homebrew OpenMP workers crossed into PyTorch's bundled OpenMP barriers, producing deadlocks and SIGSEGV socket closures. The API now fixes native ML thread pools at one before either runtime imports, moves blocking v2 analysis and ranking work off the event loop, and shares one cold profile build across concurrent handle aliases. The browser client also shares duplicate in-flight profile requests. A focused concurrency test and an isolated LightGBM plus CLIP smoke test cover the fix. No model, feature, gate, threshold, weight, inference bundle, metric, release result, or predictive availability changed.",
+      "files": [
+        {
+          "path": "src/thumbnail_signal/service/channel_v4.py",
+          "from": "df87f94eff1b4a3bd192baf5ae18174199f101261d81bcd7b212f11fc4d0a5fe",
+          "to": "2a7385947e3bc8402b76f4cdbbb6e8a6c5a1472bda1f60859f593227e03b547f"
+        },
+        {
+          "path": "src/thumbnail_signal/service/main.py",
+          "from": "e2ccedd37e085e1187bec3a244d2d694988460871b48c5859f0d501186874e92",
+          "to": "6ae07083da8804cdb0404caa4afff87f743b8a149fe68fe6b3b9b0001787733b"
+        },
+        {
+          "path": "src/thumbnail_signal/service/runtime.py",
+          "from": null,
+          "to": "637b6d647bf28cdf7b362e7c5a7a8e8e75bb31b2fa01654747899e87a5be8129"
+        },
+        {
+          "path": "web/src/lib/api.ts",
+          "from": "c8298caedb0cc33ae5e7b2888fc01839d0a267e814015280fe846b8a9436c52a",
+          "to": "a523afdc1f1b18ac59eb1d7d53e79c8efff8de9914695bde04856f9fe043e4e9"
+        },
+        {
+          "path": "tests/test_service_stability.py",
+          "from": null,
+          "to": "a4a5a10d02d57550252277b3bc78c1e69938a6f6f889e41a1a6ff9ca818c4ddd"
+        }
+      ]
+    },
+    {
+      "resealed_at": "2026-07-27",
+      "reason": "Additive V5 integration only. The shared FastAPI entrypoint and schemas now expose POST /v3/analyses while preserving every V1 and V2 route. The shared web API, review route, method copy, styles, footer, fixtures, and Playwright suite now support the category-aware V5 framework and its fail-closed cold-start result. README records the evaluated-not-promoted state. The V4.1 model code, configuration, release artifact, inference bundle, metrics, gates, thresholds, weights, predictive availability, and runtime contract did not change.",
+      "files": [
+        {
+          "path": "README.md",
+          "from": "9fc179c3704979a3ccd384339818d25d113cb6637164c123ca37ed607eccd3be",
+          "to": "e17099f2920ed1585f8f0a5bf366dc0b7c77e3755becc387480e4d414d23f8af"
+        },
+        {
+          "path": "src/thumbnail_signal/service/main.py",
+          "from": "6ae07083da8804cdb0404caa4afff87f743b8a149fe68fe6b3b9b0001787733b",
+          "to": "f18befa022cb50d3e7a1c50de1dd199f579214916039650bc60e773823d9c5a7"
+        },
+        {
+          "path": "src/thumbnail_signal/service/schemas.py",
+          "from": "8b686af1790bb34ea148096ba8c6523736923821a0403628ce7f5aa218ad8477",
+          "to": "1760810ab09137766aa08dcdc9a0b25016c55401c04309d278be0226d3dddd67"
+        },
+        {
+          "path": "web/src/lib/api.ts",
+          "from": "a523afdc1f1b18ac59eb1d7d53e79c8efff8de9914695bde04856f9fe043e4e9",
+          "to": "c303aa1d17e87ae3721a8cea23a5e0ed4e549f5b1cd0bdebd0a3c21ba4fb2cac"
+        },
+        {
+          "path": "web/src/app/score/page.tsx",
+          "from": "99f66e0c5c509b6992c2d0214501f303d3a427988b70f8e9cb61e72740f1d883",
+          "to": "a9bd0248183a67909c04a164d4ee84ba65520bbc992168991712b0ce32f3ac11"
+        },
+        {
+          "path": "web/src/app/method/page.tsx",
+          "from": "fbd48da6fde186ad9de607921b09f954be588f075cd461670393ca37d33e3a05",
+          "to": "5b2b5359738acb9e97f1f71b2adf12200b721e33b00991e20312ce8d0cb94ab3"
+        },
+        {
+          "path": "web/src/app/globals.css",
+          "from": "0c55cf701f5059331b506e43e8bfa8b2a58dc27608c471266018f53ebb4ae9ed",
+          "to": "ffda20e377d8f66a636827489e08bdc6df618c5e06088fbc205effe950666847"
+        },
+        {
+          "path": "web/src/components/Footer.tsx",
+          "from": "37675635b7c24084bbf1b2ea00f2b72f6ed35d7ee223c74489a0c61d20e383a5",
+          "to": "2995f1f9d3f6d5cb52fd2f36305dc97b99c3f340e34342832fa5cd1b8e06e838"
+        },
+        {
+          "path": "web/tests/e2e/v4-product.spec.ts",
+          "from": "9f63b26417621d7f6f2406ea8ef0c0a1150dcb3202f372b4fc87408e4891597c",
+          "to": "c9f3f6ef39244652c76d9b8af589099f882d0c558a26f4691d1a512b434b964a"
+        },
+        {
+          "path": "web/tests/e2e/fixtures.ts",
+          "from": "358d584e0705a3f6396f99b5ca9db2164c56554c75970a9f81b87103cce78ca6",
+          "to": "b0bf35c1f64c22ebf4e428f095a0ba281183b8ad4f53a18d339a2c9dbd2fa033"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "e17099f2920ed1585f8f0a5bf366dc0b7c77e3755becc387480e4d414d23f8af"
+    },
+    {
+      "path": "DEPLOY.md",
+      "sha256": "7f50e630ae06f98568655da98d870dd48b46f42adc6bac54791e01f1e5bf0467"
+    },
+    {
+      "path": "PRODUCT.md",
+      "sha256": "c7f863154f26529a2f8476bcf3dae442073610e8760bd551db3a50eb8ec992ff"
+    },
+    {
+      "path": "DESIGN.md",
+      "sha256": "bc21383952e6b75a79ca5a7e55c13d28ca6676bea4362d8c8a6782361a0beb38"
+    },
+    {
+      "path": "thumbnail-signal-spec-v4.md",
+      "sha256": "707989413de1402dc4cec779fa0d68cc00ec23991a4ad147a153855fc62d4a12"
+    },
+    {
+      "path": "config/v4/empirical.yaml",
+      "sha256": "8dfa194886e067da1f35d9e239f40f035acd7d3afcadb7b53506ebaa6cba27ac"
+    },
+    {
+      "path": "config/v4/rubric.yaml",
+      "sha256": "2cfdaf74bc40f4354664e1ce4dbc512248c2337a2ee0de34e5ec530122a17988"
+    },
+    {
+      "path": "config/v4/hook-prompts.yaml",
+      "sha256": "aa87320fbd8ceffe1752b2581d59d075469b95b7738e35a75ed3a30226b6c825"
+    },
+    {
+      "path": "artifacts/releases/v3-evidence-manifest.json",
+      "sha256": "6ae91fdfdf3d55d822f0ce678f4aa58cdfd7ad265f28910eec7d66c0bc7a24f0"
+    },
+    {
+      "path": "artifacts/v4/release.json",
+      "sha256": "f2b03ea2b3bf8da2d76079b67cdc2f1e81f9cb3ed9861bd3613b1606d1ba0060"
+    },
+    {
+      "path": "artifacts/v4/inference-bundle.json",
+      "sha256": "6b2a793d269d9928b83b967843b2537a9c7612d20de1d7fbe386fdc188b8e835"
+    },
+    {
+      "path": "src/thumbnail_signal/v4/__init__.py",
+      "sha256": "964e6844afd3984479b90b031b1427462e592e2e4019bd6b7f3d144e3cb95e72"
+    },
+    {
+      "path": "src/thumbnail_signal/v4/config.py",
+      "sha256": "2566e62693cc20a07ce64691d6ba258e63ff0f021699e93283c45e252a6e0133"
+    },
+    {
+      "path": "src/thumbnail_signal/v4/context.py",
+      "sha256": "376e3137e8a5fb7888b47bafef8362ca37ec7a106b499d1237bee1c78cac628c"
+    },
+    {
+      "path": "src/thumbnail_signal/v4/geometry.py",
+      "sha256": "fc9aac9decfc265a1a061ce57c69829ed7f9be0f29f9dad56f199ba81fc305d7"
+    },
+    {
+      "path": "src/thumbnail_signal/v4/ocr.py",
+      "sha256": "08083088a6e29b124edf511a70f0be9ba6e3452681e346e55cf0d7e7c24c2bd0"
+    },
+    {
+      "path": "src/thumbnail_signal/v4/semantics.py",
+      "sha256": "8b17db1e4b9af3e7ad0ea7770334e09171c28658010f4eae0fb6673aee1c0855"
+    },
+    {
+      "path": "src/thumbnail_signal/v4/rubric.py",
+      "sha256": "f0b599ee46f70212a5241c0e79faa6fdf9d626ff46590161109f4419d9918f3d"
+    },
+    {
+      "path": "src/thumbnail_signal/v4/labels.py",
+      "sha256": "70aac3003edb25ad72aefb00c65eb849d40533a880799a137c2c973049959207"
+    },
+    {
+      "path": "src/thumbnail_signal/v4/evaluation.py",
+      "sha256": "640572c9c313ea17948cb30c964494647853522e538a2653e126f6b1a8d8a8a3"
+    },
+    {
+      "path": "src/thumbnail_signal/v4/release.py",
+      "sha256": "d03ee232b976df3a67a8e1abb348e260a1b834c858c6c4cbcfb08c9fe7adffbe"
+    },
+    {
+      "path": "src/thumbnail_signal/v4/inference.py",
+      "sha256": "31ada6e8ae61490ff43343066dc12ad18e81549d85bc9645d334bc00ee563ca9"
+    },
+    {
+      "path": "src/thumbnail_signal/v4/experiment.py",
+      "sha256": "a810c90121a9ab6dc0003aa628f81027331ff1e33a555d92d07b9dbb3a399f8a"
+    },
+    {
+      "path": "src/thumbnail_signal/service/v2.py",
+      "sha256": "c596eaf24526b1d1ad100f792ff1c1e5ab4e40d85827df2fd54632d5d6c3b91d"
+    },
+    {
+      "path": "src/thumbnail_signal/service/channel_v4.py",
+      "sha256": "2a7385947e3bc8402b76f4cdbbb6e8a6c5a1472bda1f60859f593227e03b547f"
+    },
+    {
+      "path": "src/thumbnail_signal/service/main.py",
+      "sha256": "f18befa022cb50d3e7a1c50de1dd199f579214916039650bc60e773823d9c5a7"
+    },
+    {
+      "path": "src/thumbnail_signal/service/runtime.py",
+      "sha256": "637b6d647bf28cdf7b362e7c5a7a8e8e75bb31b2fa01654747899e87a5be8129"
+    },
+    {
+      "path": "src/thumbnail_signal/service/schemas.py",
+      "sha256": "1760810ab09137766aa08dcdc9a0b25016c55401c04309d278be0226d3dddd67"
+    },
+    {
+      "path": "src/thumbnail_signal/service/predict.py",
+      "sha256": "7f606d60029465d7d94bd9f48c3e34e0e1b25b41a10e83186f7a1a0f6a64f7ca"
+    },
+    {
+      "path": "scripts/build_v4_semantic_reference.py",
+      "sha256": "3d6683fcb7a6eb86229564dc2c98c314739588c2ade9b6753b019604f6c5c94a"
+    },
+    {
+      "path": "scripts/build_v4_ocr_reference.py",
+      "sha256": "99df3144e0e56960378a839047adb6580457e33118d61bcc39c0089240558dac"
+    },
+    {
+      "path": "scripts/run_v4_experiment.py",
+      "sha256": "3875e6ecc2db6ce55388d10ed1e80aa6b7791f8f3b0152e441cbd86edde75dc4"
+    },
+    {
+      "path": "scripts/package_v4_inference_bundle.py",
+      "sha256": "222cb43f9e6f298141276d0defa196cb17152225b9744c3608796241ae408dc9"
+    },
+    {
+      "path": "scripts/build_v4_niche_reference.py",
+      "sha256": "71ee861d250352693ed364a1fa57835367eaa23bfde59a503e2f2bff43fddc88"
+    },
+    {
+      "path": "scripts/check_v4_quality.sh",
+      "sha256": "6ab85c4197f4331ba7383ddc2644269df08e680f16c346ae71c7c7343ba35b82"
+    },
+    {
+      "path": ".github/workflows/v4-quality.yml",
+      "sha256": "53f7e896f7bb8dd006dfe6e1a051efb1375091c43aceb2fd5f4b14705573a231"
+    },
+    {
+      "path": "web/package.json",
+      "sha256": "c75550caa501a36f995f27bbbf27d7abb59a88e2119ab1e26cfbcd4a6cf1c084"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "17274da270868380367df4b39635de9e4abd5450c6ba79929c881aab800644b2"
+    },
+    {
+      "path": "web/src/lib/v4Artifacts.ts",
+      "sha256": "3d9bbfd1cda45c4a90c226bf606f61706771a01e8dfd2fbaa6feefbe5a62510b"
+    },
+    {
+      "path": "web/src/lib/api.ts",
+      "sha256": "c303aa1d17e87ae3721a8cea23a5e0ed4e549f5b1cd0bdebd0a3c21ba4fb2cac"
+    },
+    {
+      "path": "web/src/components/PredictionState.tsx",
+      "sha256": "4c6f82e6b80e4f3b372e02fd3055ad964ae332001f2a0fa06ad6e57a0f2a837d"
+    },
+    {
+      "path": "web/src/app/page.tsx",
+      "sha256": "22037be4bfc7e2ae8aa8ddd60861d2e39cf12c43f9e42171d7a9832225fca211"
+    },
+    {
+      "path": "web/src/app/HomeClient.tsx",
+      "sha256": "1c5569ebfd33f36e4a180d7537ddbf8d86bd8a1f24b680509f70361452f0363d"
+    },
+    {
+      "path": "web/src/app/channel/[id]/page.tsx",
+      "sha256": "27c17cac880bc89e446cc5d057488b4bdd20fdcfabeb4d8b7491ebeca5a4f42b"
+    },
+    {
+      "path": "web/src/app/score/page.tsx",
+      "sha256": "a9bd0248183a67909c04a164d4ee84ba65520bbc992168991712b0ce32f3ac11"
+    },
+    {
+      "path": "web/src/app/compare/page.tsx",
+      "sha256": "6a4cba217bb55f195861af94d5fc4e3e1dfa2bacc0459c315d74e60fc7904342"
+    },
+    {
+      "path": "web/src/app/method/page.tsx",
+      "sha256": "5b2b5359738acb9e97f1f71b2adf12200b721e33b00991e20312ce8d0cb94ab3"
+    },
+    {
+      "path": "web/src/app/story/page.tsx",
+      "sha256": "c17b847ef924717c43b6a0c19bea1c3ee0af94f2824b6a98430831f84f3ce559"
+    },
+    {
+      "path": "web/src/app/privacy/page.tsx",
+      "sha256": "04410172c217f1106dfdd287952e04cbba964de7d2aa4ac005927887a4e3493a"
+    },
+    {
+      "path": "web/src/app/layout.tsx",
+      "sha256": "23d19317ef523bab4699c4b609d122e94ad30fc807699f920e00349e1eab24ee"
+    },
+    {
+      "path": "web/src/app/globals.css",
+      "sha256": "ffda20e377d8f66a636827489e08bdc6df618c5e06088fbc205effe950666847"
+    },
+    {
+      "path": "web/src/components/Footer.tsx",
+      "sha256": "2995f1f9d3f6d5cb52fd2f36305dc97b99c3f340e34342832fa5cd1b8e06e838"
+    },
+    {
+      "path": "web/src/components/charts/Figure.tsx",
+      "sha256": "05f4810dd761e0bb3a6f8853615685bb16c4a8249400bd798eb8e9fb468b81ee"
+    },
+    {
+      "path": "web/src/components/methodology/MethodVisuals.tsx",
+      "sha256": "039e4987205a5264616769c893560c9f5b3efbdc7d720a96d1dba337865e25d8"
+    },
+    {
+      "path": "web/tests/e2e/v4-product.spec.ts",
+      "sha256": "c9f3f6ef39244652c76d9b8af589099f882d0c558a26f4691d1a512b434b964a"
+    },
+    {
+      "path": "web/tests/e2e/fixtures.ts",
+      "sha256": "b0bf35c1f64c22ebf4e428f095a0ba281183b8ad4f53a18d339a2c9dbd2fa033"
+    },
+    {
+      "path": "tests/test_v4_inference.py",
+      "sha256": "2dc71d411c5404106f95067f47b19d2bfa0e7b49ea887d62357ee04ee39853df"
+    },
+    {
+      "path": "tests/test_v4_evaluation.py",
+      "sha256": "683562040a5d6362458614ef5a21509f15b4dd30a8466da377305f75b97a0ef6"
+    },
+    {
+      "path": "tests/test_v2_contracts.py",
+      "sha256": "7630cd97a68ddb86da01d6549f60507eb0d01280ca71b1cf059a712632d63996"
+    },
+    {
+      "path": "tests/test_service_stability.py",
+      "sha256": "a4a5a10d02d57550252277b3bc78c1e69938a6f6f889e41a1a6ff9ca818c4ddd"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "available": true,
+  "score": 50.0,
+  "score_coverage": 1.0,
+  "band": "mixed",
+  "criteria": [
+    ["small_screen_readability", 50.0, 1.0],
+    ["visual_hierarchy", 50.0, 1.0],
+    ["subject_separation", 50.0, 1.0],
+    ["controlled_clutter", 50.0, 1.0],
+    ["title_thumbnail_complementarity", 50.0, 1.0],
+    ["emotional_visual_hook", 50.0, 1.0],
+    ["channel_niche_fit", 50.0, 1.0]
+  ]
+}

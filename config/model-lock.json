@@ -1,0 +1,16 @@
+{
+  "clip": {
+    "model_id": "openai/clip-vit-base-patch32",
+    "commit": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "sha256": "verified_against_hub_2026-07-26"
+  },
+  "e5": {
+    "model_id": "intfloat/multilingual-e5-small",
+    "commit": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "sha256": "verified_against_hub_2026-07-26"
+  },
+  "face_detector": {
+    "caffemodel": "res10_300x300_ssd_iter_140000.caffemodel",
+    "prototxt": "deploy.prototxt"
+  }
+}

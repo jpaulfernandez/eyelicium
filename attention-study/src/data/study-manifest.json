@@ -1,0 +1,3926 @@
+{
+  "schemaVersion": 4,
+  "studyVersion": "first-look-general-v1",
+  "category": "general",
+  "populationLabel": "YouTube thumbnails",
+  "contentLabel": "different types of YouTube content",
+  "categories": [
+    {
+      "id": "education",
+      "label": "Education"
+    },
+    {
+      "id": "entertainment",
+      "label": "Entertainment"
+    },
+    {
+      "id": "gaming",
+      "label": "Gaming"
+    },
+    {
+      "id": "technology",
+      "label": "Technology"
+    },
+    {
+      "id": "news_politics",
+      "label": "News and politics"
+    },
+    {
+      "id": "music_podcasts",
+      "label": "Music and podcasts"
+    },
+    {
+      "id": "food_cooking",
+      "label": "Food and cooking"
+    },
+    {
+      "id": "fitness_health",
+      "label": "Fitness and health"
+    },
+    {
+      "id": "finance_business",
+      "label": "Finance and business"
+    },
+    {
+      "id": "lifestyle",
+      "label": "Lifestyle and vlogs"
+    }
+  ],
+  "gridSize": 20,
+  "gridCount": 25,
+  "trialsPerParticipant": 10,
+  "targetJudgmentsPerStimulus": 20,
+  "protocols": {
+    "desktop20": {
+      "choiceSetSize": 20,
+      "recommendedParticipants": 50,
+      "variants": [
+        "all"
+      ]
+    },
+    "mobile10": {
+      "choiceSetSize": 10,
+      "recommendedParticipants": 100,
+      "variants": [
+        "a",
+        "b"
+      ]
+    }
+  },
+  "stimuli": [
+    {
+      "id": "s0001",
+      "src": "/stimuli/first-look-general-v1/stimulus-0001.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0002",
+      "src": "/stimuli/first-look-general-v1/stimulus-0002.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0003",
+      "src": "/stimuli/first-look-general-v1/stimulus-0003.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0004",
+      "src": "/stimuli/first-look-general-v1/stimulus-0004.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0005",
+      "src": "/stimuli/first-look-general-v1/stimulus-0005.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0006",
+      "src": "/stimuli/first-look-general-v1/stimulus-0006.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0007",
+      "src": "/stimuli/first-look-general-v1/stimulus-0007.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0008",
+      "src": "/stimuli/first-look-general-v1/stimulus-0008.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0009",
+      "src": "/stimuli/first-look-general-v1/stimulus-0009.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0010",
+      "src": "/stimuli/first-look-general-v1/stimulus-0010.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0011",
+      "src": "/stimuli/first-look-general-v1/stimulus-0011.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0012",
+      "src": "/stimuli/first-look-general-v1/stimulus-0012.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0013",
+      "src": "/stimuli/first-look-general-v1/stimulus-0013.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0014",
+      "src": "/stimuli/first-look-general-v1/stimulus-0014.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0015",
+      "src": "/stimuli/first-look-general-v1/stimulus-0015.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0016",
+      "src": "/stimuli/first-look-general-v1/stimulus-0016.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0017",
+      "src": "/stimuli/first-look-general-v1/stimulus-0017.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0018",
+      "src": "/stimuli/first-look-general-v1/stimulus-0018.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0019",
+      "src": "/stimuli/first-look-general-v1/stimulus-0019.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0020",
+      "src": "/stimuli/first-look-general-v1/stimulus-0020.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0021",
+      "src": "/stimuli/first-look-general-v1/stimulus-0021.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0022",
+      "src": "/stimuli/first-look-general-v1/stimulus-0022.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0023",
+      "src": "/stimuli/first-look-general-v1/stimulus-0023.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0024",
+      "src": "/stimuli/first-look-general-v1/stimulus-0024.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0025",
+      "src": "/stimuli/first-look-general-v1/stimulus-0025.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0026",
+      "src": "/stimuli/first-look-general-v1/stimulus-0026.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0027",
+      "src": "/stimuli/first-look-general-v1/stimulus-0027.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0028",
+      "src": "/stimuli/first-look-general-v1/stimulus-0028.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0029",
+      "src": "/stimuli/first-look-general-v1/stimulus-0029.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0030",
+      "src": "/stimuli/first-look-general-v1/stimulus-0030.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0031",
+      "src": "/stimuli/first-look-general-v1/stimulus-0031.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0032",
+      "src": "/stimuli/first-look-general-v1/stimulus-0032.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0033",
+      "src": "/stimuli/first-look-general-v1/stimulus-0033.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0034",
+      "src": "/stimuli/first-look-general-v1/stimulus-0034.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0035",
+      "src": "/stimuli/first-look-general-v1/stimulus-0035.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0036",
+      "src": "/stimuli/first-look-general-v1/stimulus-0036.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0037",
+      "src": "/stimuli/first-look-general-v1/stimulus-0037.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0038",
+      "src": "/stimuli/first-look-general-v1/stimulus-0038.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0039",
+      "src": "/stimuli/first-look-general-v1/stimulus-0039.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0040",
+      "src": "/stimuli/first-look-general-v1/stimulus-0040.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0041",
+      "src": "/stimuli/first-look-general-v1/stimulus-0041.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0042",
+      "src": "/stimuli/first-look-general-v1/stimulus-0042.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0043",
+      "src": "/stimuli/first-look-general-v1/stimulus-0043.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0044",
+      "src": "/stimuli/first-look-general-v1/stimulus-0044.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0045",
+      "src": "/stimuli/first-look-general-v1/stimulus-0045.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0046",
+      "src": "/stimuli/first-look-general-v1/stimulus-0046.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0047",
+      "src": "/stimuli/first-look-general-v1/stimulus-0047.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0048",
+      "src": "/stimuli/first-look-general-v1/stimulus-0048.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0049",
+      "src": "/stimuli/first-look-general-v1/stimulus-0049.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0050",
+      "src": "/stimuli/first-look-general-v1/stimulus-0050.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0051",
+      "src": "/stimuli/first-look-general-v1/stimulus-0051.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0052",
+      "src": "/stimuli/first-look-general-v1/stimulus-0052.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0053",
+      "src": "/stimuli/first-look-general-v1/stimulus-0053.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0054",
+      "src": "/stimuli/first-look-general-v1/stimulus-0054.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0055",
+      "src": "/stimuli/first-look-general-v1/stimulus-0055.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0056",
+      "src": "/stimuli/first-look-general-v1/stimulus-0056.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0057",
+      "src": "/stimuli/first-look-general-v1/stimulus-0057.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0058",
+      "src": "/stimuli/first-look-general-v1/stimulus-0058.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0059",
+      "src": "/stimuli/first-look-general-v1/stimulus-0059.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0060",
+      "src": "/stimuli/first-look-general-v1/stimulus-0060.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0061",
+      "src": "/stimuli/first-look-general-v1/stimulus-0061.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0062",
+      "src": "/stimuli/first-look-general-v1/stimulus-0062.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0063",
+      "src": "/stimuli/first-look-general-v1/stimulus-0063.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0064",
+      "src": "/stimuli/first-look-general-v1/stimulus-0064.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0065",
+      "src": "/stimuli/first-look-general-v1/stimulus-0065.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0066",
+      "src": "/stimuli/first-look-general-v1/stimulus-0066.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0067",
+      "src": "/stimuli/first-look-general-v1/stimulus-0067.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0068",
+      "src": "/stimuli/first-look-general-v1/stimulus-0068.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0069",
+      "src": "/stimuli/first-look-general-v1/stimulus-0069.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0070",
+      "src": "/stimuli/first-look-general-v1/stimulus-0070.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0071",
+      "src": "/stimuli/first-look-general-v1/stimulus-0071.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0072",
+      "src": "/stimuli/first-look-general-v1/stimulus-0072.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0073",
+      "src": "/stimuli/first-look-general-v1/stimulus-0073.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0074",
+      "src": "/stimuli/first-look-general-v1/stimulus-0074.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0075",
+      "src": "/stimuli/first-look-general-v1/stimulus-0075.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0076",
+      "src": "/stimuli/first-look-general-v1/stimulus-0076.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0077",
+      "src": "/stimuli/first-look-general-v1/stimulus-0077.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0078",
+      "src": "/stimuli/first-look-general-v1/stimulus-0078.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0079",
+      "src": "/stimuli/first-look-general-v1/stimulus-0079.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0080",
+      "src": "/stimuli/first-look-general-v1/stimulus-0080.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0081",
+      "src": "/stimuli/first-look-general-v1/stimulus-0081.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0082",
+      "src": "/stimuli/first-look-general-v1/stimulus-0082.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0083",
+      "src": "/stimuli/first-look-general-v1/stimulus-0083.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0084",
+      "src": "/stimuli/first-look-general-v1/stimulus-0084.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0085",
+      "src": "/stimuli/first-look-general-v1/stimulus-0085.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0086",
+      "src": "/stimuli/first-look-general-v1/stimulus-0086.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0087",
+      "src": "/stimuli/first-look-general-v1/stimulus-0087.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0088",
+      "src": "/stimuli/first-look-general-v1/stimulus-0088.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0089",
+      "src": "/stimuli/first-look-general-v1/stimulus-0089.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0090",
+      "src": "/stimuli/first-look-general-v1/stimulus-0090.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0091",
+      "src": "/stimuli/first-look-general-v1/stimulus-0091.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0092",
+      "src": "/stimuli/first-look-general-v1/stimulus-0092.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0093",
+      "src": "/stimuli/first-look-general-v1/stimulus-0093.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0094",
+      "src": "/stimuli/first-look-general-v1/stimulus-0094.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0095",
+      "src": "/stimuli/first-look-general-v1/stimulus-0095.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0096",
+      "src": "/stimuli/first-look-general-v1/stimulus-0096.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0097",
+      "src": "/stimuli/first-look-general-v1/stimulus-0097.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0098",
+      "src": "/stimuli/first-look-general-v1/stimulus-0098.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0099",
+      "src": "/stimuli/first-look-general-v1/stimulus-0099.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0100",
+      "src": "/stimuli/first-look-general-v1/stimulus-0100.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0101",
+      "src": "/stimuli/first-look-general-v1/stimulus-0101.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0102",
+      "src": "/stimuli/first-look-general-v1/stimulus-0102.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0103",
+      "src": "/stimuli/first-look-general-v1/stimulus-0103.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0104",
+      "src": "/stimuli/first-look-general-v1/stimulus-0104.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0105",
+      "src": "/stimuli/first-look-general-v1/stimulus-0105.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0106",
+      "src": "/stimuli/first-look-general-v1/stimulus-0106.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0107",
+      "src": "/stimuli/first-look-general-v1/stimulus-0107.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0108",
+      "src": "/stimuli/first-look-general-v1/stimulus-0108.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0109",
+      "src": "/stimuli/first-look-general-v1/stimulus-0109.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0110",
+      "src": "/stimuli/first-look-general-v1/stimulus-0110.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0111",
+      "src": "/stimuli/first-look-general-v1/stimulus-0111.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0112",
+      "src": "/stimuli/first-look-general-v1/stimulus-0112.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0113",
+      "src": "/stimuli/first-look-general-v1/stimulus-0113.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0114",
+      "src": "/stimuli/first-look-general-v1/stimulus-0114.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0115",
+      "src": "/stimuli/first-look-general-v1/stimulus-0115.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0116",
+      "src": "/stimuli/first-look-general-v1/stimulus-0116.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0117",
+      "src": "/stimuli/first-look-general-v1/stimulus-0117.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0118",
+      "src": "/stimuli/first-look-general-v1/stimulus-0118.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0119",
+      "src": "/stimuli/first-look-general-v1/stimulus-0119.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0120",
+      "src": "/stimuli/first-look-general-v1/stimulus-0120.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0121",
+      "src": "/stimuli/first-look-general-v1/stimulus-0121.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0122",
+      "src": "/stimuli/first-look-general-v1/stimulus-0122.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0123",
+      "src": "/stimuli/first-look-general-v1/stimulus-0123.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0124",
+      "src": "/stimuli/first-look-general-v1/stimulus-0124.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0125",
+      "src": "/stimuli/first-look-general-v1/stimulus-0125.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0126",
+      "src": "/stimuli/first-look-general-v1/stimulus-0126.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0127",
+      "src": "/stimuli/first-look-general-v1/stimulus-0127.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0128",
+      "src": "/stimuli/first-look-general-v1/stimulus-0128.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0129",
+      "src": "/stimuli/first-look-general-v1/stimulus-0129.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0130",
+      "src": "/stimuli/first-look-general-v1/stimulus-0130.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0131",
+      "src": "/stimuli/first-look-general-v1/stimulus-0131.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0132",
+      "src": "/stimuli/first-look-general-v1/stimulus-0132.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0133",
+      "src": "/stimuli/first-look-general-v1/stimulus-0133.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0134",
+      "src": "/stimuli/first-look-general-v1/stimulus-0134.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0135",
+      "src": "/stimuli/first-look-general-v1/stimulus-0135.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0136",
+      "src": "/stimuli/first-look-general-v1/stimulus-0136.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0137",
+      "src": "/stimuli/first-look-general-v1/stimulus-0137.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0138",
+      "src": "/stimuli/first-look-general-v1/stimulus-0138.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0139",
+      "src": "/stimuli/first-look-general-v1/stimulus-0139.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0140",
+      "src": "/stimuli/first-look-general-v1/stimulus-0140.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0141",
+      "src": "/stimuli/first-look-general-v1/stimulus-0141.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0142",
+      "src": "/stimuli/first-look-general-v1/stimulus-0142.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0143",
+      "src": "/stimuli/first-look-general-v1/stimulus-0143.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0144",
+      "src": "/stimuli/first-look-general-v1/stimulus-0144.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0145",
+      "src": "/stimuli/first-look-general-v1/stimulus-0145.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0146",
+      "src": "/stimuli/first-look-general-v1/stimulus-0146.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0147",
+      "src": "/stimuli/first-look-general-v1/stimulus-0147.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0148",
+      "src": "/stimuli/first-look-general-v1/stimulus-0148.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0149",
+      "src": "/stimuli/first-look-general-v1/stimulus-0149.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0150",
+      "src": "/stimuli/first-look-general-v1/stimulus-0150.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0151",
+      "src": "/stimuli/first-look-general-v1/stimulus-0151.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0152",
+      "src": "/stimuli/first-look-general-v1/stimulus-0152.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0153",
+      "src": "/stimuli/first-look-general-v1/stimulus-0153.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0154",
+      "src": "/stimuli/first-look-general-v1/stimulus-0154.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0155",
+      "src": "/stimuli/first-look-general-v1/stimulus-0155.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0156",
+      "src": "/stimuli/first-look-general-v1/stimulus-0156.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0157",
+      "src": "/stimuli/first-look-general-v1/stimulus-0157.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0158",
+      "src": "/stimuli/first-look-general-v1/stimulus-0158.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0159",
+      "src": "/stimuli/first-look-general-v1/stimulus-0159.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0160",
+      "src": "/stimuli/first-look-general-v1/stimulus-0160.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0161",
+      "src": "/stimuli/first-look-general-v1/stimulus-0161.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0162",
+      "src": "/stimuli/first-look-general-v1/stimulus-0162.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0163",
+      "src": "/stimuli/first-look-general-v1/stimulus-0163.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0164",
+      "src": "/stimuli/first-look-general-v1/stimulus-0164.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0165",
+      "src": "/stimuli/first-look-general-v1/stimulus-0165.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0166",
+      "src": "/stimuli/first-look-general-v1/stimulus-0166.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0167",
+      "src": "/stimuli/first-look-general-v1/stimulus-0167.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0168",
+      "src": "/stimuli/first-look-general-v1/stimulus-0168.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0169",
+      "src": "/stimuli/first-look-general-v1/stimulus-0169.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0170",
+      "src": "/stimuli/first-look-general-v1/stimulus-0170.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0171",
+      "src": "/stimuli/first-look-general-v1/stimulus-0171.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0172",
+      "src": "/stimuli/first-look-general-v1/stimulus-0172.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0173",
+      "src": "/stimuli/first-look-general-v1/stimulus-0173.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0174",
+      "src": "/stimuli/first-look-general-v1/stimulus-0174.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0175",
+      "src": "/stimuli/first-look-general-v1/stimulus-0175.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0176",
+      "src": "/stimuli/first-look-general-v1/stimulus-0176.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0177",
+      "src": "/stimuli/first-look-general-v1/stimulus-0177.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0178",
+      "src": "/stimuli/first-look-general-v1/stimulus-0178.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0179",
+      "src": "/stimuli/first-look-general-v1/stimulus-0179.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0180",
+      "src": "/stimuli/first-look-general-v1/stimulus-0180.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0181",
+      "src": "/stimuli/first-look-general-v1/stimulus-0181.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0182",
+      "src": "/stimuli/first-look-general-v1/stimulus-0182.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0183",
+      "src": "/stimuli/first-look-general-v1/stimulus-0183.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0184",
+      "src": "/stimuli/first-look-general-v1/stimulus-0184.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0185",
+      "src": "/stimuli/first-look-general-v1/stimulus-0185.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0186",
+      "src": "/stimuli/first-look-general-v1/stimulus-0186.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0187",
+      "src": "/stimuli/first-look-general-v1/stimulus-0187.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0188",
+      "src": "/stimuli/first-look-general-v1/stimulus-0188.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0189",
+      "src": "/stimuli/first-look-general-v1/stimulus-0189.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0190",
+      "src": "/stimuli/first-look-general-v1/stimulus-0190.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0191",
+      "src": "/stimuli/first-look-general-v1/stimulus-0191.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0192",
+      "src": "/stimuli/first-look-general-v1/stimulus-0192.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0193",
+      "src": "/stimuli/first-look-general-v1/stimulus-0193.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0194",
+      "src": "/stimuli/first-look-general-v1/stimulus-0194.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0195",
+      "src": "/stimuli/first-look-general-v1/stimulus-0195.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0196",
+      "src": "/stimuli/first-look-general-v1/stimulus-0196.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0197",
+      "src": "/stimuli/first-look-general-v1/stimulus-0197.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0198",
+      "src": "/stimuli/first-look-general-v1/stimulus-0198.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0199",
+      "src": "/stimuli/first-look-general-v1/stimulus-0199.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0200",
+      "src": "/stimuli/first-look-general-v1/stimulus-0200.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0201",
+      "src": "/stimuli/first-look-general-v1/stimulus-0201.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0202",
+      "src": "/stimuli/first-look-general-v1/stimulus-0202.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0203",
+      "src": "/stimuli/first-look-general-v1/stimulus-0203.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0204",
+      "src": "/stimuli/first-look-general-v1/stimulus-0204.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0205",
+      "src": "/stimuli/first-look-general-v1/stimulus-0205.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0206",
+      "src": "/stimuli/first-look-general-v1/stimulus-0206.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0207",
+      "src": "/stimuli/first-look-general-v1/stimulus-0207.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0208",
+      "src": "/stimuli/first-look-general-v1/stimulus-0208.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0209",
+      "src": "/stimuli/first-look-general-v1/stimulus-0209.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0210",
+      "src": "/stimuli/first-look-general-v1/stimulus-0210.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0211",
+      "src": "/stimuli/first-look-general-v1/stimulus-0211.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0212",
+      "src": "/stimuli/first-look-general-v1/stimulus-0212.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0213",
+      "src": "/stimuli/first-look-general-v1/stimulus-0213.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0214",
+      "src": "/stimuli/first-look-general-v1/stimulus-0214.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0215",
+      "src": "/stimuli/first-look-general-v1/stimulus-0215.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0216",
+      "src": "/stimuli/first-look-general-v1/stimulus-0216.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0217",
+      "src": "/stimuli/first-look-general-v1/stimulus-0217.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0218",
+      "src": "/stimuli/first-look-general-v1/stimulus-0218.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0219",
+      "src": "/stimuli/first-look-general-v1/stimulus-0219.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0220",
+      "src": "/stimuli/first-look-general-v1/stimulus-0220.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0221",
+      "src": "/stimuli/first-look-general-v1/stimulus-0221.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0222",
+      "src": "/stimuli/first-look-general-v1/stimulus-0222.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0223",
+      "src": "/stimuli/first-look-general-v1/stimulus-0223.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0224",
+      "src": "/stimuli/first-look-general-v1/stimulus-0224.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0225",
+      "src": "/stimuli/first-look-general-v1/stimulus-0225.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0226",
+      "src": "/stimuli/first-look-general-v1/stimulus-0226.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0227",
+      "src": "/stimuli/first-look-general-v1/stimulus-0227.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0228",
+      "src": "/stimuli/first-look-general-v1/stimulus-0228.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0229",
+      "src": "/stimuli/first-look-general-v1/stimulus-0229.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0230",
+      "src": "/stimuli/first-look-general-v1/stimulus-0230.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0231",
+      "src": "/stimuli/first-look-general-v1/stimulus-0231.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0232",
+      "src": "/stimuli/first-look-general-v1/stimulus-0232.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0233",
+      "src": "/stimuli/first-look-general-v1/stimulus-0233.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0234",
+      "src": "/stimuli/first-look-general-v1/stimulus-0234.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0235",
+      "src": "/stimuli/first-look-general-v1/stimulus-0235.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0236",
+      "src": "/stimuli/first-look-general-v1/stimulus-0236.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0237",
+      "src": "/stimuli/first-look-general-v1/stimulus-0237.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0238",
+      "src": "/stimuli/first-look-general-v1/stimulus-0238.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0239",
+      "src": "/stimuli/first-look-general-v1/stimulus-0239.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0240",
+      "src": "/stimuli/first-look-general-v1/stimulus-0240.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0241",
+      "src": "/stimuli/first-look-general-v1/stimulus-0241.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0242",
+      "src": "/stimuli/first-look-general-v1/stimulus-0242.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0243",
+      "src": "/stimuli/first-look-general-v1/stimulus-0243.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0244",
+      "src": "/stimuli/first-look-general-v1/stimulus-0244.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0245",
+      "src": "/stimuli/first-look-general-v1/stimulus-0245.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0246",
+      "src": "/stimuli/first-look-general-v1/stimulus-0246.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0247",
+      "src": "/stimuli/first-look-general-v1/stimulus-0247.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0248",
+      "src": "/stimuli/first-look-general-v1/stimulus-0248.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0249",
+      "src": "/stimuli/first-look-general-v1/stimulus-0249.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0250",
+      "src": "/stimuli/first-look-general-v1/stimulus-0250.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0251",
+      "src": "/stimuli/first-look-general-v1/stimulus-0251.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0252",
+      "src": "/stimuli/first-look-general-v1/stimulus-0252.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0253",
+      "src": "/stimuli/first-look-general-v1/stimulus-0253.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0254",
+      "src": "/stimuli/first-look-general-v1/stimulus-0254.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0255",
+      "src": "/stimuli/first-look-general-v1/stimulus-0255.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0256",
+      "src": "/stimuli/first-look-general-v1/stimulus-0256.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0257",
+      "src": "/stimuli/first-look-general-v1/stimulus-0257.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0258",
+      "src": "/stimuli/first-look-general-v1/stimulus-0258.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0259",
+      "src": "/stimuli/first-look-general-v1/stimulus-0259.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0260",
+      "src": "/stimuli/first-look-general-v1/stimulus-0260.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0261",
+      "src": "/stimuli/first-look-general-v1/stimulus-0261.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0262",
+      "src": "/stimuli/first-look-general-v1/stimulus-0262.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0263",
+      "src": "/stimuli/first-look-general-v1/stimulus-0263.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0264",
+      "src": "/stimuli/first-look-general-v1/stimulus-0264.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0265",
+      "src": "/stimuli/first-look-general-v1/stimulus-0265.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0266",
+      "src": "/stimuli/first-look-general-v1/stimulus-0266.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0267",
+      "src": "/stimuli/first-look-general-v1/stimulus-0267.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0268",
+      "src": "/stimuli/first-look-general-v1/stimulus-0268.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0269",
+      "src": "/stimuli/first-look-general-v1/stimulus-0269.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0270",
+      "src": "/stimuli/first-look-general-v1/stimulus-0270.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0271",
+      "src": "/stimuli/first-look-general-v1/stimulus-0271.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0272",
+      "src": "/stimuli/first-look-general-v1/stimulus-0272.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0273",
+      "src": "/stimuli/first-look-general-v1/stimulus-0273.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0274",
+      "src": "/stimuli/first-look-general-v1/stimulus-0274.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0275",
+      "src": "/stimuli/first-look-general-v1/stimulus-0275.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0276",
+      "src": "/stimuli/first-look-general-v1/stimulus-0276.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0277",
+      "src": "/stimuli/first-look-general-v1/stimulus-0277.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0278",
+      "src": "/stimuli/first-look-general-v1/stimulus-0278.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0279",
+      "src": "/stimuli/first-look-general-v1/stimulus-0279.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0280",
+      "src": "/stimuli/first-look-general-v1/stimulus-0280.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0281",
+      "src": "/stimuli/first-look-general-v1/stimulus-0281.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0282",
+      "src": "/stimuli/first-look-general-v1/stimulus-0282.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0283",
+      "src": "/stimuli/first-look-general-v1/stimulus-0283.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0284",
+      "src": "/stimuli/first-look-general-v1/stimulus-0284.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0285",
+      "src": "/stimuli/first-look-general-v1/stimulus-0285.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0286",
+      "src": "/stimuli/first-look-general-v1/stimulus-0286.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0287",
+      "src": "/stimuli/first-look-general-v1/stimulus-0287.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0288",
+      "src": "/stimuli/first-look-general-v1/stimulus-0288.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0289",
+      "src": "/stimuli/first-look-general-v1/stimulus-0289.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0290",
+      "src": "/stimuli/first-look-general-v1/stimulus-0290.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0291",
+      "src": "/stimuli/first-look-general-v1/stimulus-0291.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0292",
+      "src": "/stimuli/first-look-general-v1/stimulus-0292.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0293",
+      "src": "/stimuli/first-look-general-v1/stimulus-0293.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0294",
+      "src": "/stimuli/first-look-general-v1/stimulus-0294.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0295",
+      "src": "/stimuli/first-look-general-v1/stimulus-0295.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0296",
+      "src": "/stimuli/first-look-general-v1/stimulus-0296.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0297",
+      "src": "/stimuli/first-look-general-v1/stimulus-0297.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0298",
+      "src": "/stimuli/first-look-general-v1/stimulus-0298.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0299",
+      "src": "/stimuli/first-look-general-v1/stimulus-0299.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0300",
+      "src": "/stimuli/first-look-general-v1/stimulus-0300.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0301",
+      "src": "/stimuli/first-look-general-v1/stimulus-0301.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0302",
+      "src": "/stimuli/first-look-general-v1/stimulus-0302.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0303",
+      "src": "/stimuli/first-look-general-v1/stimulus-0303.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0304",
+      "src": "/stimuli/first-look-general-v1/stimulus-0304.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0305",
+      "src": "/stimuli/first-look-general-v1/stimulus-0305.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0306",
+      "src": "/stimuli/first-look-general-v1/stimulus-0306.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0307",
+      "src": "/stimuli/first-look-general-v1/stimulus-0307.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0308",
+      "src": "/stimuli/first-look-general-v1/stimulus-0308.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0309",
+      "src": "/stimuli/first-look-general-v1/stimulus-0309.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0310",
+      "src": "/stimuli/first-look-general-v1/stimulus-0310.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0311",
+      "src": "/stimuli/first-look-general-v1/stimulus-0311.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0312",
+      "src": "/stimuli/first-look-general-v1/stimulus-0312.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0313",
+      "src": "/stimuli/first-look-general-v1/stimulus-0313.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0314",
+      "src": "/stimuli/first-look-general-v1/stimulus-0314.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0315",
+      "src": "/stimuli/first-look-general-v1/stimulus-0315.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0316",
+      "src": "/stimuli/first-look-general-v1/stimulus-0316.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0317",
+      "src": "/stimuli/first-look-general-v1/stimulus-0317.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0318",
+      "src": "/stimuli/first-look-general-v1/stimulus-0318.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0319",
+      "src": "/stimuli/first-look-general-v1/stimulus-0319.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0320",
+      "src": "/stimuli/first-look-general-v1/stimulus-0320.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0321",
+      "src": "/stimuli/first-look-general-v1/stimulus-0321.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0322",
+      "src": "/stimuli/first-look-general-v1/stimulus-0322.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0323",
+      "src": "/stimuli/first-look-general-v1/stimulus-0323.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0324",
+      "src": "/stimuli/first-look-general-v1/stimulus-0324.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0325",
+      "src": "/stimuli/first-look-general-v1/stimulus-0325.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0326",
+      "src": "/stimuli/first-look-general-v1/stimulus-0326.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0327",
+      "src": "/stimuli/first-look-general-v1/stimulus-0327.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0328",
+      "src": "/stimuli/first-look-general-v1/stimulus-0328.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0329",
+      "src": "/stimuli/first-look-general-v1/stimulus-0329.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0330",
+      "src": "/stimuli/first-look-general-v1/stimulus-0330.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0331",
+      "src": "/stimuli/first-look-general-v1/stimulus-0331.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0332",
+      "src": "/stimuli/first-look-general-v1/stimulus-0332.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0333",
+      "src": "/stimuli/first-look-general-v1/stimulus-0333.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0334",
+      "src": "/stimuli/first-look-general-v1/stimulus-0334.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0335",
+      "src": "/stimuli/first-look-general-v1/stimulus-0335.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0336",
+      "src": "/stimuli/first-look-general-v1/stimulus-0336.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0337",
+      "src": "/stimuli/first-look-general-v1/stimulus-0337.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0338",
+      "src": "/stimuli/first-look-general-v1/stimulus-0338.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0339",
+      "src": "/stimuli/first-look-general-v1/stimulus-0339.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0340",
+      "src": "/stimuli/first-look-general-v1/stimulus-0340.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0341",
+      "src": "/stimuli/first-look-general-v1/stimulus-0341.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0342",
+      "src": "/stimuli/first-look-general-v1/stimulus-0342.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0343",
+      "src": "/stimuli/first-look-general-v1/stimulus-0343.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0344",
+      "src": "/stimuli/first-look-general-v1/stimulus-0344.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0345",
+      "src": "/stimuli/first-look-general-v1/stimulus-0345.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0346",
+      "src": "/stimuli/first-look-general-v1/stimulus-0346.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0347",
+      "src": "/stimuli/first-look-general-v1/stimulus-0347.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0348",
+      "src": "/stimuli/first-look-general-v1/stimulus-0348.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0349",
+      "src": "/stimuli/first-look-general-v1/stimulus-0349.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0350",
+      "src": "/stimuli/first-look-general-v1/stimulus-0350.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0351",
+      "src": "/stimuli/first-look-general-v1/stimulus-0351.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0352",
+      "src": "/stimuli/first-look-general-v1/stimulus-0352.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0353",
+      "src": "/stimuli/first-look-general-v1/stimulus-0353.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0354",
+      "src": "/stimuli/first-look-general-v1/stimulus-0354.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0355",
+      "src": "/stimuli/first-look-general-v1/stimulus-0355.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0356",
+      "src": "/stimuli/first-look-general-v1/stimulus-0356.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0357",
+      "src": "/stimuli/first-look-general-v1/stimulus-0357.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0358",
+      "src": "/stimuli/first-look-general-v1/stimulus-0358.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0359",
+      "src": "/stimuli/first-look-general-v1/stimulus-0359.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0360",
+      "src": "/stimuli/first-look-general-v1/stimulus-0360.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0361",
+      "src": "/stimuli/first-look-general-v1/stimulus-0361.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0362",
+      "src": "/stimuli/first-look-general-v1/stimulus-0362.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0363",
+      "src": "/stimuli/first-look-general-v1/stimulus-0363.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0364",
+      "src": "/stimuli/first-look-general-v1/stimulus-0364.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0365",
+      "src": "/stimuli/first-look-general-v1/stimulus-0365.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0366",
+      "src": "/stimuli/first-look-general-v1/stimulus-0366.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0367",
+      "src": "/stimuli/first-look-general-v1/stimulus-0367.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0368",
+      "src": "/stimuli/first-look-general-v1/stimulus-0368.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0369",
+      "src": "/stimuli/first-look-general-v1/stimulus-0369.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0370",
+      "src": "/stimuli/first-look-general-v1/stimulus-0370.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0371",
+      "src": "/stimuli/first-look-general-v1/stimulus-0371.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0372",
+      "src": "/stimuli/first-look-general-v1/stimulus-0372.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0373",
+      "src": "/stimuli/first-look-general-v1/stimulus-0373.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0374",
+      "src": "/stimuli/first-look-general-v1/stimulus-0374.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0375",
+      "src": "/stimuli/first-look-general-v1/stimulus-0375.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0376",
+      "src": "/stimuli/first-look-general-v1/stimulus-0376.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0377",
+      "src": "/stimuli/first-look-general-v1/stimulus-0377.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0378",
+      "src": "/stimuli/first-look-general-v1/stimulus-0378.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0379",
+      "src": "/stimuli/first-look-general-v1/stimulus-0379.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0380",
+      "src": "/stimuli/first-look-general-v1/stimulus-0380.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0381",
+      "src": "/stimuli/first-look-general-v1/stimulus-0381.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0382",
+      "src": "/stimuli/first-look-general-v1/stimulus-0382.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0383",
+      "src": "/stimuli/first-look-general-v1/stimulus-0383.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0384",
+      "src": "/stimuli/first-look-general-v1/stimulus-0384.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0385",
+      "src": "/stimuli/first-look-general-v1/stimulus-0385.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0386",
+      "src": "/stimuli/first-look-general-v1/stimulus-0386.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0387",
+      "src": "/stimuli/first-look-general-v1/stimulus-0387.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0388",
+      "src": "/stimuli/first-look-general-v1/stimulus-0388.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0389",
+      "src": "/stimuli/first-look-general-v1/stimulus-0389.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0390",
+      "src": "/stimuli/first-look-general-v1/stimulus-0390.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0391",
+      "src": "/stimuli/first-look-general-v1/stimulus-0391.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0392",
+      "src": "/stimuli/first-look-general-v1/stimulus-0392.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0393",
+      "src": "/stimuli/first-look-general-v1/stimulus-0393.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0394",
+      "src": "/stimuli/first-look-general-v1/stimulus-0394.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0395",
+      "src": "/stimuli/first-look-general-v1/stimulus-0395.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0396",
+      "src": "/stimuli/first-look-general-v1/stimulus-0396.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0397",
+      "src": "/stimuli/first-look-general-v1/stimulus-0397.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0398",
+      "src": "/stimuli/first-look-general-v1/stimulus-0398.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0399",
+      "src": "/stimuli/first-look-general-v1/stimulus-0399.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0400",
+      "src": "/stimuli/first-look-general-v1/stimulus-0400.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0401",
+      "src": "/stimuli/first-look-general-v1/stimulus-0401.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0402",
+      "src": "/stimuli/first-look-general-v1/stimulus-0402.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0403",
+      "src": "/stimuli/first-look-general-v1/stimulus-0403.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0404",
+      "src": "/stimuli/first-look-general-v1/stimulus-0404.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0405",
+      "src": "/stimuli/first-look-general-v1/stimulus-0405.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0406",
+      "src": "/stimuli/first-look-general-v1/stimulus-0406.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0407",
+      "src": "/stimuli/first-look-general-v1/stimulus-0407.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0408",
+      "src": "/stimuli/first-look-general-v1/stimulus-0408.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0409",
+      "src": "/stimuli/first-look-general-v1/stimulus-0409.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0410",
+      "src": "/stimuli/first-look-general-v1/stimulus-0410.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0411",
+      "src": "/stimuli/first-look-general-v1/stimulus-0411.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0412",
+      "src": "/stimuli/first-look-general-v1/stimulus-0412.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0413",
+      "src": "/stimuli/first-look-general-v1/stimulus-0413.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0414",
+      "src": "/stimuli/first-look-general-v1/stimulus-0414.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0415",
+      "src": "/stimuli/first-look-general-v1/stimulus-0415.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0416",
+      "src": "/stimuli/first-look-general-v1/stimulus-0416.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0417",
+      "src": "/stimuli/first-look-general-v1/stimulus-0417.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0418",
+      "src": "/stimuli/first-look-general-v1/stimulus-0418.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0419",
+      "src": "/stimuli/first-look-general-v1/stimulus-0419.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0420",
+      "src": "/stimuli/first-look-general-v1/stimulus-0420.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0421",
+      "src": "/stimuli/first-look-general-v1/stimulus-0421.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0422",
+      "src": "/stimuli/first-look-general-v1/stimulus-0422.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0423",
+      "src": "/stimuli/first-look-general-v1/stimulus-0423.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0424",
+      "src": "/stimuli/first-look-general-v1/stimulus-0424.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0425",
+      "src": "/stimuli/first-look-general-v1/stimulus-0425.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0426",
+      "src": "/stimuli/first-look-general-v1/stimulus-0426.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0427",
+      "src": "/stimuli/first-look-general-v1/stimulus-0427.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0428",
+      "src": "/stimuli/first-look-general-v1/stimulus-0428.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0429",
+      "src": "/stimuli/first-look-general-v1/stimulus-0429.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0430",
+      "src": "/stimuli/first-look-general-v1/stimulus-0430.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0431",
+      "src": "/stimuli/first-look-general-v1/stimulus-0431.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0432",
+      "src": "/stimuli/first-look-general-v1/stimulus-0432.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0433",
+      "src": "/stimuli/first-look-general-v1/stimulus-0433.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0434",
+      "src": "/stimuli/first-look-general-v1/stimulus-0434.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0435",
+      "src": "/stimuli/first-look-general-v1/stimulus-0435.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0436",
+      "src": "/stimuli/first-look-general-v1/stimulus-0436.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0437",
+      "src": "/stimuli/first-look-general-v1/stimulus-0437.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0438",
+      "src": "/stimuli/first-look-general-v1/stimulus-0438.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0439",
+      "src": "/stimuli/first-look-general-v1/stimulus-0439.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0440",
+      "src": "/stimuli/first-look-general-v1/stimulus-0440.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0441",
+      "src": "/stimuli/first-look-general-v1/stimulus-0441.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0442",
+      "src": "/stimuli/first-look-general-v1/stimulus-0442.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0443",
+      "src": "/stimuli/first-look-general-v1/stimulus-0443.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0444",
+      "src": "/stimuli/first-look-general-v1/stimulus-0444.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0445",
+      "src": "/stimuli/first-look-general-v1/stimulus-0445.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0446",
+      "src": "/stimuli/first-look-general-v1/stimulus-0446.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0447",
+      "src": "/stimuli/first-look-general-v1/stimulus-0447.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0448",
+      "src": "/stimuli/first-look-general-v1/stimulus-0448.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0449",
+      "src": "/stimuli/first-look-general-v1/stimulus-0449.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0450",
+      "src": "/stimuli/first-look-general-v1/stimulus-0450.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0451",
+      "src": "/stimuli/first-look-general-v1/stimulus-0451.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0452",
+      "src": "/stimuli/first-look-general-v1/stimulus-0452.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0453",
+      "src": "/stimuli/first-look-general-v1/stimulus-0453.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0454",
+      "src": "/stimuli/first-look-general-v1/stimulus-0454.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0455",
+      "src": "/stimuli/first-look-general-v1/stimulus-0455.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0456",
+      "src": "/stimuli/first-look-general-v1/stimulus-0456.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0457",
+      "src": "/stimuli/first-look-general-v1/stimulus-0457.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0458",
+      "src": "/stimuli/first-look-general-v1/stimulus-0458.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0459",
+      "src": "/stimuli/first-look-general-v1/stimulus-0459.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0460",
+      "src": "/stimuli/first-look-general-v1/stimulus-0460.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0461",
+      "src": "/stimuli/first-look-general-v1/stimulus-0461.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0462",
+      "src": "/stimuli/first-look-general-v1/stimulus-0462.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0463",
+      "src": "/stimuli/first-look-general-v1/stimulus-0463.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0464",
+      "src": "/stimuli/first-look-general-v1/stimulus-0464.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0465",
+      "src": "/stimuli/first-look-general-v1/stimulus-0465.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0466",
+      "src": "/stimuli/first-look-general-v1/stimulus-0466.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0467",
+      "src": "/stimuli/first-look-general-v1/stimulus-0467.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0468",
+      "src": "/stimuli/first-look-general-v1/stimulus-0468.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0469",
+      "src": "/stimuli/first-look-general-v1/stimulus-0469.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0470",
+      "src": "/stimuli/first-look-general-v1/stimulus-0470.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0471",
+      "src": "/stimuli/first-look-general-v1/stimulus-0471.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0472",
+      "src": "/stimuli/first-look-general-v1/stimulus-0472.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0473",
+      "src": "/stimuli/first-look-general-v1/stimulus-0473.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0474",
+      "src": "/stimuli/first-look-general-v1/stimulus-0474.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0475",
+      "src": "/stimuli/first-look-general-v1/stimulus-0475.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0476",
+      "src": "/stimuli/first-look-general-v1/stimulus-0476.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0477",
+      "src": "/stimuli/first-look-general-v1/stimulus-0477.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0478",
+      "src": "/stimuli/first-look-general-v1/stimulus-0478.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0479",
+      "src": "/stimuli/first-look-general-v1/stimulus-0479.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0480",
+      "src": "/stimuli/first-look-general-v1/stimulus-0480.webp",
+      "category": "finance_business"
+    },
+    {
+      "id": "s0481",
+      "src": "/stimuli/first-look-general-v1/stimulus-0481.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0482",
+      "src": "/stimuli/first-look-general-v1/stimulus-0482.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0483",
+      "src": "/stimuli/first-look-general-v1/stimulus-0483.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0484",
+      "src": "/stimuli/first-look-general-v1/stimulus-0484.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0485",
+      "src": "/stimuli/first-look-general-v1/stimulus-0485.webp",
+      "category": "education"
+    },
+    {
+      "id": "s0486",
+      "src": "/stimuli/first-look-general-v1/stimulus-0486.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0487",
+      "src": "/stimuli/first-look-general-v1/stimulus-0487.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0488",
+      "src": "/stimuli/first-look-general-v1/stimulus-0488.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0489",
+      "src": "/stimuli/first-look-general-v1/stimulus-0489.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0490",
+      "src": "/stimuli/first-look-general-v1/stimulus-0490.webp",
+      "category": "gaming"
+    },
+    {
+      "id": "s0491",
+      "src": "/stimuli/first-look-general-v1/stimulus-0491.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0492",
+      "src": "/stimuli/first-look-general-v1/stimulus-0492.webp",
+      "category": "food_cooking"
+    },
+    {
+      "id": "s0493",
+      "src": "/stimuli/first-look-general-v1/stimulus-0493.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0494",
+      "src": "/stimuli/first-look-general-v1/stimulus-0494.webp",
+      "category": "news_politics"
+    },
+    {
+      "id": "s0495",
+      "src": "/stimuli/first-look-general-v1/stimulus-0495.webp",
+      "category": "fitness_health"
+    },
+    {
+      "id": "s0496",
+      "src": "/stimuli/first-look-general-v1/stimulus-0496.webp",
+      "category": "music_podcasts"
+    },
+    {
+      "id": "s0497",
+      "src": "/stimuli/first-look-general-v1/stimulus-0497.webp",
+      "category": "lifestyle"
+    },
+    {
+      "id": "s0498",
+      "src": "/stimuli/first-look-general-v1/stimulus-0498.webp",
+      "category": "entertainment"
+    },
+    {
+      "id": "s0499",
+      "src": "/stimuli/first-look-general-v1/stimulus-0499.webp",
+      "category": "technology"
+    },
+    {
+      "id": "s0500",
+      "src": "/stimuli/first-look-general-v1/stimulus-0500.webp",
+      "category": "lifestyle"
+    }
+  ],
+  "grids": [
+    {
+      "id": "g01",
+      "stimulusIds": [
+        "s0329",
+        "s0485",
+        "s0253",
+        "s0174",
+        "s0011",
+        "s0410",
+        "s0277",
+        "s0164",
+        "s0371",
+        "s0461",
+        "s0356",
+        "s0407",
+        "s0261",
+        "s0340",
+        "s0008",
+        "s0152",
+        "s0365",
+        "s0162",
+        "s0455",
+        "s0184"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0329",
+          "s0485",
+          "s0253",
+          "s0174",
+          "s0011",
+          "s0410",
+          "s0277",
+          "s0164",
+          "s0371",
+          "s0461"
+        ],
+        "b": [
+          "s0356",
+          "s0407",
+          "s0261",
+          "s0340",
+          "s0008",
+          "s0152",
+          "s0365",
+          "s0162",
+          "s0455",
+          "s0184"
+        ]
+      }
+    },
+    {
+      "id": "g02",
+      "stimulusIds": [
+        "s0459",
+        "s0383",
+        "s0160",
+        "s0480",
+        "s0364",
+        "s0134",
+        "s0283",
+        "s0497",
+        "s0382",
+        "s0477",
+        "s0304",
+        "s0271",
+        "s0424",
+        "s0486",
+        "s0045",
+        "s0337",
+        "s0397",
+        "s0361",
+        "s0243",
+        "s0468"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0459",
+          "s0383",
+          "s0160",
+          "s0480",
+          "s0364",
+          "s0134",
+          "s0283",
+          "s0497",
+          "s0382",
+          "s0477"
+        ],
+        "b": [
+          "s0304",
+          "s0271",
+          "s0424",
+          "s0486",
+          "s0045",
+          "s0337",
+          "s0397",
+          "s0361",
+          "s0243",
+          "s0468"
+        ]
+      }
+    },
+    {
+      "id": "g03",
+      "stimulusIds": [
+        "s0154",
+        "s0150",
+        "s0001",
+        "s0113",
+        "s0413",
+        "s0423",
+        "s0232",
+        "s0401",
+        "s0429",
+        "s0002",
+        "s0095",
+        "s0279",
+        "s0083",
+        "s0172",
+        "s0465",
+        "s0055",
+        "s0042",
+        "s0188",
+        "s0091",
+        "s0028"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0154",
+          "s0150",
+          "s0001",
+          "s0113",
+          "s0413",
+          "s0423",
+          "s0232",
+          "s0401",
+          "s0429",
+          "s0002"
+        ],
+        "b": [
+          "s0095",
+          "s0279",
+          "s0083",
+          "s0172",
+          "s0465",
+          "s0055",
+          "s0042",
+          "s0188",
+          "s0091",
+          "s0028"
+        ]
+      }
+    },
+    {
+      "id": "g04",
+      "stimulusIds": [
+        "s0194",
+        "s0049",
+        "s0296",
+        "s0325",
+        "s0167",
+        "s0310",
+        "s0316",
+        "s0101",
+        "s0173",
+        "s0268",
+        "s0007",
+        "s0327",
+        "s0473",
+        "s0104",
+        "s0140",
+        "s0142",
+        "s0125",
+        "s0333",
+        "s0355",
+        "s0178"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0194",
+          "s0049",
+          "s0296",
+          "s0325",
+          "s0167",
+          "s0310",
+          "s0316",
+          "s0101",
+          "s0173",
+          "s0268"
+        ],
+        "b": [
+          "s0007",
+          "s0327",
+          "s0473",
+          "s0104",
+          "s0140",
+          "s0142",
+          "s0125",
+          "s0333",
+          "s0355",
+          "s0178"
+        ]
+      }
+    },
+    {
+      "id": "g05",
+      "stimulusIds": [
+        "s0168",
+        "s0248",
+        "s0047",
+        "s0224",
+        "s0402",
+        "s0319",
+        "s0216",
+        "s0375",
+        "s0495",
+        "s0137",
+        "s0096",
+        "s0076",
+        "s0420",
+        "s0437",
+        "s0191",
+        "s0258",
+        "s0051",
+        "s0273",
+        "s0370",
+        "s0039"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0168",
+          "s0248",
+          "s0047",
+          "s0224",
+          "s0402",
+          "s0319",
+          "s0216",
+          "s0375",
+          "s0495",
+          "s0137"
+        ],
+        "b": [
+          "s0096",
+          "s0076",
+          "s0420",
+          "s0437",
+          "s0191",
+          "s0258",
+          "s0051",
+          "s0273",
+          "s0370",
+          "s0039"
+        ]
+      }
+    },
+    {
+      "id": "g06",
+      "stimulusIds": [
+        "s0195",
+        "s0013",
+        "s0169",
+        "s0073",
+        "s0428",
+        "s0412",
+        "s0467",
+        "s0306",
+        "s0026",
+        "s0415",
+        "s0349",
+        "s0462",
+        "s0454",
+        "s0107",
+        "s0233",
+        "s0411",
+        "s0214",
+        "s0447",
+        "s0311",
+        "s0451"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0195",
+          "s0013",
+          "s0169",
+          "s0073",
+          "s0428",
+          "s0412",
+          "s0467",
+          "s0306",
+          "s0026",
+          "s0415"
+        ],
+        "b": [
+          "s0349",
+          "s0462",
+          "s0454",
+          "s0107",
+          "s0233",
+          "s0411",
+          "s0214",
+          "s0447",
+          "s0311",
+          "s0451"
+        ]
+      }
+    },
+    {
+      "id": "g07",
+      "stimulusIds": [
+        "s0211",
+        "s0448",
+        "s0032",
+        "s0378",
+        "s0010",
+        "s0193",
+        "s0102",
+        "s0024",
+        "s0109",
+        "s0326",
+        "s0135",
+        "s0151",
+        "s0075",
+        "s0139",
+        "s0293",
+        "s0239",
+        "s0036",
+        "s0404",
+        "s0281",
+        "s0331"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0211",
+          "s0448",
+          "s0032",
+          "s0378",
+          "s0010",
+          "s0193",
+          "s0102",
+          "s0024",
+          "s0109",
+          "s0326"
+        ],
+        "b": [
+          "s0135",
+          "s0151",
+          "s0075",
+          "s0139",
+          "s0293",
+          "s0239",
+          "s0036",
+          "s0404",
+          "s0281",
+          "s0331"
+        ]
+      }
+    },
+    {
+      "id": "g08",
+      "stimulusIds": [
+        "s0344",
+        "s0058",
+        "s0436",
+        "s0126",
+        "s0264",
+        "s0219",
+        "s0189",
+        "s0153",
+        "s0240",
+        "s0090",
+        "s0298",
+        "s0449",
+        "s0129",
+        "s0238",
+        "s0022",
+        "s0432",
+        "s0464",
+        "s0103",
+        "s0093",
+        "s0478"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0344",
+          "s0058",
+          "s0436",
+          "s0126",
+          "s0264",
+          "s0219",
+          "s0189",
+          "s0153",
+          "s0240",
+          "s0090"
+        ],
+        "b": [
+          "s0298",
+          "s0449",
+          "s0129",
+          "s0238",
+          "s0022",
+          "s0432",
+          "s0464",
+          "s0103",
+          "s0093",
+          "s0478"
+        ]
+      }
+    },
+    {
+      "id": "g09",
+      "stimulusIds": [
+        "s0341",
+        "s0500",
+        "s0067",
+        "s0034",
+        "s0205",
+        "s0037",
+        "s0257",
+        "s0291",
+        "s0376",
+        "s0128",
+        "s0064",
+        "s0406",
+        "s0297",
+        "s0474",
+        "s0353",
+        "s0389",
+        "s0120",
+        "s0421",
+        "s0077",
+        "s0470"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0341",
+          "s0500",
+          "s0067",
+          "s0034",
+          "s0205",
+          "s0037",
+          "s0257",
+          "s0291",
+          "s0376",
+          "s0128"
+        ],
+        "b": [
+          "s0064",
+          "s0406",
+          "s0297",
+          "s0474",
+          "s0353",
+          "s0389",
+          "s0120",
+          "s0421",
+          "s0077",
+          "s0470"
+        ]
+      }
+    },
+    {
+      "id": "g10",
+      "stimulusIds": [
+        "s0438",
+        "s0348",
+        "s0020",
+        "s0460",
+        "s0099",
+        "s0124",
+        "s0259",
+        "s0082",
+        "s0182",
+        "s0379",
+        "s0040",
+        "s0295",
+        "s0089",
+        "s0115",
+        "s0472",
+        "s0494",
+        "s0345",
+        "s0246",
+        "s0080",
+        "s0056"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0438",
+          "s0348",
+          "s0020",
+          "s0460",
+          "s0099",
+          "s0124",
+          "s0259",
+          "s0082",
+          "s0182",
+          "s0379"
+        ],
+        "b": [
+          "s0040",
+          "s0295",
+          "s0089",
+          "s0115",
+          "s0472",
+          "s0494",
+          "s0345",
+          "s0246",
+          "s0080",
+          "s0056"
+        ]
+      }
+    },
+    {
+      "id": "g11",
+      "stimulusIds": [
+        "s0354",
+        "s0136",
+        "s0479",
+        "s0158",
+        "s0228",
+        "s0148",
+        "s0251",
+        "s0019",
+        "s0250",
+        "s0452",
+        "s0017",
+        "s0105",
+        "s0343",
+        "s0066",
+        "s0181",
+        "s0133",
+        "s0499",
+        "s0192",
+        "s0163",
+        "s0059"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0354",
+          "s0136",
+          "s0479",
+          "s0158",
+          "s0228",
+          "s0148",
+          "s0251",
+          "s0019",
+          "s0250",
+          "s0452"
+        ],
+        "b": [
+          "s0017",
+          "s0105",
+          "s0343",
+          "s0066",
+          "s0181",
+          "s0133",
+          "s0499",
+          "s0192",
+          "s0163",
+          "s0059"
+        ]
+      }
+    },
+    {
+      "id": "g12",
+      "stimulusIds": [
+        "s0476",
+        "s0004",
+        "s0491",
+        "s0106",
+        "s0208",
+        "s0230",
+        "s0400",
+        "s0282",
+        "s0121",
+        "s0408",
+        "s0138",
+        "s0272",
+        "s0098",
+        "s0161",
+        "s0396",
+        "s0385",
+        "s0339",
+        "s0269",
+        "s0171",
+        "s0425"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0476",
+          "s0004",
+          "s0491",
+          "s0106",
+          "s0208",
+          "s0230",
+          "s0400",
+          "s0282",
+          "s0121",
+          "s0408"
+        ],
+        "b": [
+          "s0138",
+          "s0272",
+          "s0098",
+          "s0161",
+          "s0396",
+          "s0385",
+          "s0339",
+          "s0269",
+          "s0171",
+          "s0425"
+        ]
+      }
+    },
+    {
+      "id": "g13",
+      "stimulusIds": [
+        "s0068",
+        "s0305",
+        "s0170",
+        "s0132",
+        "s0387",
+        "s0489",
+        "s0092",
+        "s0288",
+        "s0229",
+        "s0300",
+        "s0418",
+        "s0392",
+        "s0445",
+        "s0031",
+        "s0197",
+        "s0332",
+        "s0278",
+        "s0223",
+        "s0422",
+        "s0069"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0068",
+          "s0305",
+          "s0170",
+          "s0132",
+          "s0387",
+          "s0489",
+          "s0092",
+          "s0288",
+          "s0229",
+          "s0300"
+        ],
+        "b": [
+          "s0418",
+          "s0392",
+          "s0445",
+          "s0031",
+          "s0197",
+          "s0332",
+          "s0278",
+          "s0223",
+          "s0422",
+          "s0069"
+        ]
+      }
+    },
+    {
+      "id": "g14",
+      "stimulusIds": [
+        "s0483",
+        "s0144",
+        "s0094",
+        "s0213",
+        "s0044",
+        "s0029",
+        "s0041",
+        "s0254",
+        "s0252",
+        "s0179",
+        "s0471",
+        "s0318",
+        "s0085",
+        "s0087",
+        "s0309",
+        "s0071",
+        "s0441",
+        "s0440",
+        "s0146",
+        "s0276"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0483",
+          "s0144",
+          "s0094",
+          "s0213",
+          "s0044",
+          "s0029",
+          "s0041",
+          "s0254",
+          "s0252",
+          "s0179"
+        ],
+        "b": [
+          "s0471",
+          "s0318",
+          "s0085",
+          "s0087",
+          "s0309",
+          "s0071",
+          "s0441",
+          "s0440",
+          "s0146",
+          "s0276"
+        ]
+      }
+    },
+    {
+      "id": "g15",
+      "stimulusIds": [
+        "s0286",
+        "s0469",
+        "s0294",
+        "s0249",
+        "s0338",
+        "s0308",
+        "s0456",
+        "s0262",
+        "s0175",
+        "s0242",
+        "s0012",
+        "s0014",
+        "s0263",
+        "s0062",
+        "s0018",
+        "s0255",
+        "s0070",
+        "s0221",
+        "s0317",
+        "s0108"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0286",
+          "s0469",
+          "s0294",
+          "s0249",
+          "s0338",
+          "s0308",
+          "s0456",
+          "s0262",
+          "s0175",
+          "s0242"
+        ],
+        "b": [
+          "s0012",
+          "s0014",
+          "s0263",
+          "s0062",
+          "s0018",
+          "s0255",
+          "s0070",
+          "s0221",
+          "s0317",
+          "s0108"
+        ]
+      }
+    },
+    {
+      "id": "g16",
+      "stimulusIds": [
+        "s0372",
+        "s0313",
+        "s0302",
+        "s0110",
+        "s0025",
+        "s0185",
+        "s0289",
+        "s0212",
+        "s0030",
+        "s0052",
+        "s0123",
+        "s0143",
+        "s0488",
+        "s0116",
+        "s0086",
+        "s0290",
+        "s0323",
+        "s0285",
+        "s0215",
+        "s0225"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0372",
+          "s0313",
+          "s0302",
+          "s0110",
+          "s0025",
+          "s0185",
+          "s0289",
+          "s0212",
+          "s0030",
+          "s0052"
+        ],
+        "b": [
+          "s0123",
+          "s0143",
+          "s0488",
+          "s0116",
+          "s0086",
+          "s0290",
+          "s0323",
+          "s0285",
+          "s0215",
+          "s0225"
+        ]
+      }
+    },
+    {
+      "id": "g17",
+      "stimulusIds": [
+        "s0347",
+        "s0357",
+        "s0016",
+        "s0481",
+        "s0145",
+        "s0006",
+        "s0363",
+        "s0322",
+        "s0274",
+        "s0204",
+        "s0100",
+        "s0430",
+        "s0210",
+        "s0236",
+        "s0419",
+        "s0209",
+        "s0334",
+        "s0475",
+        "s0256",
+        "s0227"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0347",
+          "s0357",
+          "s0016",
+          "s0481",
+          "s0145",
+          "s0006",
+          "s0363",
+          "s0322",
+          "s0274",
+          "s0204"
+        ],
+        "b": [
+          "s0100",
+          "s0430",
+          "s0210",
+          "s0236",
+          "s0419",
+          "s0209",
+          "s0334",
+          "s0475",
+          "s0256",
+          "s0227"
+        ]
+      }
+    },
+    {
+      "id": "g18",
+      "stimulusIds": [
+        "s0177",
+        "s0381",
+        "s0434",
+        "s0157",
+        "s0060",
+        "s0453",
+        "s0315",
+        "s0414",
+        "s0023",
+        "s0484",
+        "s0390",
+        "s0384",
+        "s0416",
+        "s0266",
+        "s0284",
+        "s0362",
+        "s0180",
+        "s0046",
+        "s0057",
+        "s0065"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0177",
+          "s0381",
+          "s0434",
+          "s0157",
+          "s0060",
+          "s0453",
+          "s0315",
+          "s0414",
+          "s0023",
+          "s0484"
+        ],
+        "b": [
+          "s0390",
+          "s0384",
+          "s0416",
+          "s0266",
+          "s0284",
+          "s0362",
+          "s0180",
+          "s0046",
+          "s0057",
+          "s0065"
+        ]
+      }
+    },
+    {
+      "id": "g19",
+      "stimulusIds": [
+        "s0222",
+        "s0321",
+        "s0218",
+        "s0463",
+        "s0196",
+        "s0079",
+        "s0226",
+        "s0072",
+        "s0439",
+        "s0118",
+        "s0074",
+        "s0131",
+        "s0201",
+        "s0369",
+        "s0207",
+        "s0388",
+        "s0352",
+        "s0235",
+        "s0114",
+        "s0405"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0222",
+          "s0321",
+          "s0218",
+          "s0463",
+          "s0196",
+          "s0079",
+          "s0226",
+          "s0072",
+          "s0439",
+          "s0118"
+        ],
+        "b": [
+          "s0074",
+          "s0131",
+          "s0201",
+          "s0369",
+          "s0207",
+          "s0388",
+          "s0352",
+          "s0235",
+          "s0114",
+          "s0405"
+        ]
+      }
+    },
+    {
+      "id": "g20",
+      "stimulusIds": [
+        "s0234",
+        "s0314",
+        "s0231",
+        "s0247",
+        "s0275",
+        "s0492",
+        "s0130",
+        "s0111",
+        "s0366",
+        "s0482",
+        "s0458",
+        "s0200",
+        "s0267",
+        "s0190",
+        "s0015",
+        "s0358",
+        "s0359",
+        "s0395",
+        "s0292",
+        "s0186"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0234",
+          "s0314",
+          "s0231",
+          "s0247",
+          "s0275",
+          "s0492",
+          "s0130",
+          "s0111",
+          "s0366",
+          "s0482"
+        ],
+        "b": [
+          "s0458",
+          "s0200",
+          "s0267",
+          "s0190",
+          "s0015",
+          "s0358",
+          "s0359",
+          "s0395",
+          "s0292",
+          "s0186"
+        ]
+      }
+    },
+    {
+      "id": "g21",
+      "stimulusIds": [
+        "s0409",
+        "s0417",
+        "s0391",
+        "s0386",
+        "s0237",
+        "s0147",
+        "s0431",
+        "s0450",
+        "s0373",
+        "s0117",
+        "s0043",
+        "s0050",
+        "s0165",
+        "s0303",
+        "s0351",
+        "s0380",
+        "s0394",
+        "s0493",
+        "s0487",
+        "s0078"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0409",
+          "s0417",
+          "s0391",
+          "s0386",
+          "s0237",
+          "s0147",
+          "s0431",
+          "s0450",
+          "s0373",
+          "s0117"
+        ],
+        "b": [
+          "s0043",
+          "s0050",
+          "s0165",
+          "s0303",
+          "s0351",
+          "s0380",
+          "s0394",
+          "s0493",
+          "s0487",
+          "s0078"
+        ]
+      }
+    },
+    {
+      "id": "g22",
+      "stimulusIds": [
+        "s0350",
+        "s0027",
+        "s0330",
+        "s0393",
+        "s0119",
+        "s0280",
+        "s0202",
+        "s0220",
+        "s0245",
+        "s0149",
+        "s0324",
+        "s0320",
+        "s0442",
+        "s0403",
+        "s0035",
+        "s0127",
+        "s0299",
+        "s0061",
+        "s0368",
+        "s0287"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0350",
+          "s0027",
+          "s0330",
+          "s0393",
+          "s0119",
+          "s0280",
+          "s0202",
+          "s0220",
+          "s0245",
+          "s0149"
+        ],
+        "b": [
+          "s0324",
+          "s0320",
+          "s0442",
+          "s0403",
+          "s0035",
+          "s0127",
+          "s0299",
+          "s0061",
+          "s0368",
+          "s0287"
+        ]
+      }
+    },
+    {
+      "id": "g23",
+      "stimulusIds": [
+        "s0342",
+        "s0009",
+        "s0141",
+        "s0187",
+        "s0374",
+        "s0155",
+        "s0112",
+        "s0457",
+        "s0241",
+        "s0217",
+        "s0159",
+        "s0198",
+        "s0038",
+        "s0360",
+        "s0156",
+        "s0021",
+        "s0054",
+        "s0336",
+        "s0176",
+        "s0033"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0342",
+          "s0009",
+          "s0141",
+          "s0187",
+          "s0374",
+          "s0155",
+          "s0112",
+          "s0457",
+          "s0241",
+          "s0217"
+        ],
+        "b": [
+          "s0159",
+          "s0198",
+          "s0038",
+          "s0360",
+          "s0156",
+          "s0021",
+          "s0054",
+          "s0336",
+          "s0176",
+          "s0033"
+        ]
+      }
+    },
+    {
+      "id": "g24",
+      "stimulusIds": [
+        "s0260",
+        "s0053",
+        "s0088",
+        "s0398",
+        "s0307",
+        "s0084",
+        "s0427",
+        "s0063",
+        "s0446",
+        "s0199",
+        "s0312",
+        "s0203",
+        "s0444",
+        "s0206",
+        "s0399",
+        "s0443",
+        "s0346",
+        "s0466",
+        "s0005",
+        "s0426"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0260",
+          "s0053",
+          "s0088",
+          "s0398",
+          "s0307",
+          "s0084",
+          "s0427",
+          "s0063",
+          "s0446",
+          "s0199"
+        ],
+        "b": [
+          "s0312",
+          "s0203",
+          "s0444",
+          "s0206",
+          "s0399",
+          "s0443",
+          "s0346",
+          "s0466",
+          "s0005",
+          "s0426"
+        ]
+      }
+    },
+    {
+      "id": "g25",
+      "stimulusIds": [
+        "s0183",
+        "s0244",
+        "s0097",
+        "s0498",
+        "s0328",
+        "s0003",
+        "s0048",
+        "s0270",
+        "s0081",
+        "s0496",
+        "s0335",
+        "s0377",
+        "s0301",
+        "s0122",
+        "s0367",
+        "s0265",
+        "s0435",
+        "s0490",
+        "s0166",
+        "s0433"
+      ],
+      "mobileVariants": {
+        "a": [
+          "s0183",
+          "s0244",
+          "s0097",
+          "s0498",
+          "s0328",
+          "s0003",
+          "s0048",
+          "s0270",
+          "s0081",
+          "s0496"
+        ],
+        "b": [
+          "s0335",
+          "s0377",
+          "s0301",
+          "s0122",
+          "s0367",
+          "s0265",
+          "s0435",
+          "s0490",
+          "s0166",
+          "s0433"
+        ]
+      }
+    }
+  ],
+  "packs": [
+    {
+      "id": "p01",
+      "gridIds": [
+        "g01",
+        "g02",
+        "g03",
+        "g04",
+        "g05",
+        "g06",
+        "g07",
+        "g08",
+        "g09",
+        "g10"
+      ]
+    },
+    {
+      "id": "p02",
+      "gridIds": [
+        "g06",
+        "g07",
+        "g08",
+        "g09",
+        "g10",
+        "g11",
+        "g12",
+        "g13",
+        "g14",
+        "g15"
+      ]
+    },
+    {
+      "id": "p03",
+      "gridIds": [
+        "g11",
+        "g12",
+        "g13",
+        "g14",
+        "g15",
+        "g16",
+        "g17",
+        "g18",
+        "g19",
+        "g20"
+      ]
+    },
+    {
+      "id": "p04",
+      "gridIds": [
+        "g16",
+        "g17",
+        "g18",
+        "g19",
+        "g20",
+        "g21",
+        "g22",
+        "g23",
+        "g24",
+        "g25"
+      ]
+    },
+    {
+      "id": "p05",
+      "gridIds": [
+        "g21",
+        "g22",
+        "g23",
+        "g24",
+        "g25",
+        "g01",
+        "g02",
+        "g03",
+        "g04",
+        "g05"
+      ]
+    }
+  ]
+}

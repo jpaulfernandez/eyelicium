@@ -1,0 +1,667 @@
+{
+  "schema_version": "thumbnail-signal-v5-category-reference-v1",
+  "version": "5.0.0",
+  "created_at": "2026-07-27T11:26:38.552898+00:00",
+  "view_labels_used": false,
+  "thumbnail_count": 42488,
+  "minimum_support": {
+    "rows": 500,
+    "channels": 8
+  },
+  "fallback_category": "general",
+  "framework_config_sha256": "234808b6232404bc26a5dcaf0d0c79d891d48235eb18c60bef497904a3540a37",
+  "rubric_config_sha256": "8649a67bc47b0985cadad3c0b8a488751d45e633ce78def26fe52a6dcf6d5acb",
+  "sources": {
+    "rubric": {
+      "path": "config/v5/rubric.yaml",
+      "sha256": "8649a67bc47b0985cadad3c0b8a488751d45e633ce78def26fe52a6dcf6d5acb"
+    },
+    "distribution": {
+      "path": "artifacts/v5/category-rubric-reference.json",
+      "sha256": "be14a53ed18fe7bbbf3d6bfe0bb9c5cd8c126e8651cfeafd7c9281f4cb1b3a59"
+    },
+    "training_rows": {
+      "path": "artifacts/data/training_set.json",
+      "sha256": "f190523546efc41ebf95b01bf417ba420b81bc56f613f41aaee53b2dcb30a2fc"
+    }
+  },
+  "categories": {
+    "tech": {
+      "label": "Technology",
+      "rows": 2633,
+      "channels": 23,
+      "supported": true,
+      "fallback_category": null,
+      "quantiles": {
+        "small_screen_readability": {
+          "q1": 49.38,
+          "median": 61.54,
+          "q3": 71.61
+        },
+        "visual_hierarchy": {
+          "q1": 40.67,
+          "median": 57.47,
+          "q3": 69.82
+        },
+        "subject_separation": {
+          "q1": 41.66,
+          "median": 56.31,
+          "q3": 69.05
+        },
+        "controlled_clutter": {
+          "q1": 41.45,
+          "median": 53.22,
+          "q3": 65.55
+        },
+        "title_thumbnail_complementarity": {
+          "q1": 39.61,
+          "median": 54.77,
+          "q3": 67.76
+        },
+        "emotional_visual_hook": {
+          "q1": 39.64,
+          "median": 65.73,
+          "q3": 83.82
+        },
+        "category_fit": {
+          "q1": 37.64,
+          "median": 60.15,
+          "q3": 77.15
+        },
+        "overall": {
+          "q1": 51.18,
+          "median": 56.98,
+          "q3": 62.08
+        }
+      }
+    },
+    "gaming": {
+      "label": "Gaming",
+      "rows": 1160,
+      "channels": 10,
+      "supported": true,
+      "fallback_category": null,
+      "quantiles": {
+        "small_screen_readability": {
+          "q1": 33.645,
+          "median": 46.06,
+          "q3": 58.525
+        },
+        "visual_hierarchy": {
+          "q1": 33.5475,
+          "median": 44.96,
+          "q3": 55.5575
+        },
+        "subject_separation": {
+          "q1": 39.1975,
+          "median": 54.075,
+          "q3": 67.69
+        },
+        "controlled_clutter": {
+          "q1": 35.4075,
+          "median": 43.395,
+          "q3": 51.28
+        },
+        "title_thumbnail_complementarity": {
+          "q1": 41.28,
+          "median": 56.635,
+          "q3": 68.2475
+        },
+        "emotional_visual_hook": {
+          "q1": 46.95,
+          "median": 72.42,
+          "q3": 84.2925
+        },
+        "category_fit": {
+          "q1": 24.02,
+          "median": 47.46,
+          "q3": 71.83
+        },
+        "overall": {
+          "q1": 44.485,
+          "median": 50.765,
+          "q3": 55.8125
+        }
+      }
+    },
+    "education": {
+      "label": "Education",
+      "rows": 9565,
+      "channels": 93,
+      "supported": true,
+      "fallback_category": null,
+      "quantiles": {
+        "small_screen_readability": {
+          "q1": 43.52,
+          "median": 56.09,
+          "q3": 68.36
+        },
+        "visual_hierarchy": {
+          "q1": 32.88,
+          "median": 48.86,
+          "q3": 65.28
+        },
+        "subject_separation": {
+          "q1": 37.29,
+          "median": 51.58,
+          "q3": 65.25
+        },
+        "controlled_clutter": {
+          "q1": 38.67,
+          "median": 50.31,
+          "q3": 62.27
+        },
+        "title_thumbnail_complementarity": {
+          "q1": 36.51,
+          "median": 51.96,
+          "q3": 66.07
+        },
+        "emotional_visual_hook": {
+          "q1": 13.86,
+          "median": 28.79,
+          "q3": 47.91
+        },
+        "category_fit": {
+          "q1": 22.85,
+          "median": 42.77,
+          "q3": 64.15
+        },
+        "overall": {
+          "q1": 43.38,
+          "median": 50.01,
+          "q3": 56.09
+        }
+      }
+    },
+    "vlog": {
+      "label": "Vlog",
+      "rows": 3784,
+      "channels": 40,
+      "supported": true,
+      "fallback_category": null,
+      "quantiles": {
+        "small_screen_readability": {
+          "q1": 40.39,
+          "median": 56.56,
+          "q3": 68.7675
+        },
+        "visual_hierarchy": {
+          "q1": 32.6025,
+          "median": 46.445,
+          "q3": 62.285
+        },
+        "subject_separation": {
+          "q1": 32.5225,
+          "median": 45.61,
+          "q3": 59.715
+        },
+        "controlled_clutter": {
+          "q1": 33.98,
+          "median": 44.315,
+          "q3": 56.0125
+        },
+        "title_thumbnail_complementarity": {
+          "q1": 41.53,
+          "median": 57.165,
+          "q3": 70.6125
+        },
+        "emotional_visual_hook": {
+          "q1": 33.545,
+          "median": 59.765,
+          "q3": 82.0925
+        },
+        "category_fit": {
+          "q1": 7.31,
+          "median": 21.72,
+          "q3": 44.2525
+        },
+        "overall": {
+          "q1": 43.9275,
+          "median": 50.345,
+          "q3": 56.44
+        }
+      }
+    },
+    "entertainment": {
+      "label": "Entertainment",
+      "rows": 6165,
+      "channels": 60,
+      "supported": true,
+      "fallback_category": null,
+      "quantiles": {
+        "small_screen_readability": {
+          "q1": 45.75,
+          "median": 58.1,
+          "q3": 69.07
+        },
+        "visual_hierarchy": {
+          "q1": 38.12,
+          "median": 55.19,
+          "q3": 70.86
+        },
+        "subject_separation": {
+          "q1": 39.7,
+          "median": 53.74,
+          "q3": 66.99
+        },
+        "controlled_clutter": {
+          "q1": 38.49,
+          "median": 50.23,
+          "q3": 63.86
+        },
+        "title_thumbnail_complementarity": {
+          "q1": 35.0,
+          "median": 51.16,
+          "q3": 67.18
+        },
+        "emotional_visual_hook": {
+          "q1": 38.79,
+          "median": 60.35,
+          "q3": 79.82
+        },
+        "category_fit": {
+          "q1": 26.59,
+          "median": 50.16,
+          "q3": 74.31
+        },
+        "overall": {
+          "q1": 47.93,
+          "median": 54.25,
+          "q3": 60.3
+        }
+      }
+    },
+    "news_politics": {
+      "label": "News and politics",
+      "rows": 628,
+      "channels": 6,
+      "supported": false,
+      "fallback_category": "general",
+      "quantiles": {
+        "small_screen_readability": {
+          "q1": 28.695,
+          "median": 40.475,
+          "q3": 66.195
+        },
+        "visual_hierarchy": {
+          "q1": 30.93,
+          "median": 48.715,
+          "q3": 65.4625
+        },
+        "subject_separation": {
+          "q1": 38.7025,
+          "median": 51.87,
+          "q3": 65.0025
+        },
+        "controlled_clutter": {
+          "q1": 36.025,
+          "median": 46.17,
+          "q3": 56.44
+        },
+        "title_thumbnail_complementarity": {
+          "q1": 36.285,
+          "median": 49.8,
+          "q3": 63.185
+        },
+        "emotional_visual_hook": {
+          "q1": 56.2925,
+          "median": 75.52,
+          "q3": 90.3725
+        },
+        "category_fit": {
+          "q1": 18.9775,
+          "median": 36.27,
+          "q3": 59.84
+        },
+        "overall": {
+          "q1": 43.1175,
+          "median": 49.765,
+          "q3": 57.295
+        }
+      }
+    },
+    "beauty_fashion": {
+      "label": "Beauty and fashion",
+      "rows": 242,
+      "channels": 3,
+      "supported": false,
+      "fallback_category": "general",
+      "quantiles": {
+        "small_screen_readability": {
+          "q1": 49.8825,
+          "median": 62.05,
+          "q3": 78.0575
+        },
+        "visual_hierarchy": {
+          "q1": 29.05,
+          "median": 41.075,
+          "q3": 55.925
+        },
+        "subject_separation": {
+          "q1": 27.37,
+          "median": 38.755,
+          "q3": 50.86
+        },
+        "controlled_clutter": {
+          "q1": 36.9525,
+          "median": 45.55,
+          "q3": 59.04
+        },
+        "title_thumbnail_complementarity": {
+          "q1": 42.0775,
+          "median": 58.03,
+          "q3": 70.57
+        },
+        "emotional_visual_hook": {
+          "q1": 20.7125,
+          "median": 40.575,
+          "q3": 60.1775
+        },
+        "category_fit": {
+          "q1": 36.9575,
+          "median": 77.51,
+          "q3": 93.74
+        },
+        "overall": {
+          "q1": 44.645,
+          "median": 51.755,
+          "q3": 56.9775
+        }
+      }
+    },
+    "food_cooking": {
+      "label": "Food and cooking",
+      "rows": 4172,
+      "channels": 40,
+      "supported": true,
+      "fallback_category": null,
+      "quantiles": {
+        "small_screen_readability": {
+          "q1": 42.345,
+          "median": 58.805,
+          "q3": 70.6825
+        },
+        "visual_hierarchy": {
+          "q1": 28.9575,
+          "median": 44.405,
+          "q3": 63.27
+        },
+        "subject_separation": {
+          "q1": 34.3375,
+          "median": 48.075,
+          "q3": 60.9125
+        },
+        "controlled_clutter": {
+          "q1": 34.525,
+          "median": 45.855,
+          "q3": 57.4525
+        },
+        "title_thumbnail_complementarity": {
+          "q1": 43.2275,
+          "median": 56.635,
+          "q3": 69.545
+        },
+        "emotional_visual_hook": {
+          "q1": 55.5375,
+          "median": 76.02,
+          "q3": 90.72
+        },
+        "category_fit": {
+          "q1": 68.0525,
+          "median": 85.225,
+          "q3": 93.39
+        },
+        "overall": {
+          "q1": 48.9275,
+          "median": 54.55,
+          "q3": 60.5125
+        }
+      }
+    },
+    "fitness_health": {
+      "label": "Fitness and health",
+      "rows": 1764,
+      "channels": 17,
+      "supported": true,
+      "fallback_category": null,
+      "quantiles": {
+        "small_screen_readability": {
+          "q1": 46.58,
+          "median": 59.025,
+          "q3": 69.45
+        },
+        "visual_hierarchy": {
+          "q1": 33.835,
+          "median": 51.61,
+          "q3": 67.765
+        },
+        "subject_separation": {
+          "q1": 38.2825,
+          "median": 51.61,
+          "q3": 63.885
+        },
+        "controlled_clutter": {
+          "q1": 37.545,
+          "median": 49.29,
+          "q3": 60.5525
+        },
+        "title_thumbnail_complementarity": {
+          "q1": 36.9375,
+          "median": 51.46,
+          "q3": 63.2075
+        },
+        "emotional_visual_hook": {
+          "q1": 28.52,
+          "median": 55.085,
+          "q3": 78.0075
+        },
+        "category_fit": {
+          "q1": 58.7225,
+          "median": 83.73,
+          "q3": 95.8325
+        },
+        "overall": {
+          "q1": 48.045,
+          "median": 53.46,
+          "q3": 59.1125
+        }
+      }
+    },
+    "travel_lifestyle": {
+      "label": "Travel and lifestyle",
+      "rows": 5628,
+      "channels": 56,
+      "supported": true,
+      "fallback_category": null,
+      "quantiles": {
+        "small_screen_readability": {
+          "q1": 38.05,
+          "median": 52.155,
+          "q3": 66.8625
+        },
+        "visual_hierarchy": {
+          "q1": 32.255,
+          "median": 46.83,
+          "q3": 62.18
+        },
+        "subject_separation": {
+          "q1": 30.3275,
+          "median": 42.62,
+          "q3": 55.84
+        },
+        "controlled_clutter": {
+          "q1": 33.9975,
+          "median": 44.365,
+          "q3": 56.4125
+        },
+        "title_thumbnail_complementarity": {
+          "q1": 36.71,
+          "median": 50.88,
+          "q3": 66.6025
+        },
+        "emotional_visual_hook": {
+          "q1": 43.185,
+          "median": 66.185,
+          "q3": 83.045
+        },
+        "category_fit": {
+          "q1": 17.41,
+          "median": 36.925,
+          "q3": 60.32
+        },
+        "overall": {
+          "q1": 43.19,
+          "median": 49.655,
+          "q3": 56.24
+        }
+      }
+    },
+    "music_podcasts": {
+      "label": "Music and podcasts",
+      "rows": 3984,
+      "channels": 41,
+      "supported": true,
+      "fallback_category": null,
+      "quantiles": {
+        "small_screen_readability": {
+          "q1": 43.38,
+          "median": 55.915,
+          "q3": 69.6325
+        },
+        "visual_hierarchy": {
+          "q1": 38.1775,
+          "median": 53.37,
+          "q3": 68.8775
+        },
+        "subject_separation": {
+          "q1": 36.755,
+          "median": 51.61,
+          "q3": 65.6025
+        },
+        "controlled_clutter": {
+          "q1": 42.6775,
+          "median": 57.18,
+          "q3": 71.5925
+        },
+        "title_thumbnail_complementarity": {
+          "q1": 36.1375,
+          "median": 53.18,
+          "q3": 69.13
+        },
+        "emotional_visual_hook": {
+          "q1": 11.535,
+          "median": 24.525,
+          "q3": 40.1775
+        },
+        "category_fit": {
+          "q1": 25.58,
+          "median": 46.305,
+          "q3": 64.82
+        },
+        "overall": {
+          "q1": 45.85,
+          "median": 51.54,
+          "q3": 56.9625
+        }
+      }
+    },
+    "finance_business": {
+      "label": "Finance and business",
+      "rows": 2240,
+      "channels": 20,
+      "supported": true,
+      "fallback_category": null,
+      "quantiles": {
+        "small_screen_readability": {
+          "q1": 43.115,
+          "median": 57.105,
+          "q3": 66.7675
+        },
+        "visual_hierarchy": {
+          "q1": 40.965,
+          "median": 59.655,
+          "q3": 74.9125
+        },
+        "subject_separation": {
+          "q1": 39.7575,
+          "median": 52.715,
+          "q3": 64.9725
+        },
+        "controlled_clutter": {
+          "q1": 42.075,
+          "median": 54.075,
+          "q3": 65.7225
+        },
+        "title_thumbnail_complementarity": {
+          "q1": 31.91,
+          "median": 45.82,
+          "q3": 59.9825
+        },
+        "emotional_visual_hook": {
+          "q1": 18.5825,
+          "median": 40.75,
+          "q3": 62.3025
+        },
+        "category_fit": {
+          "q1": 48.26,
+          "median": 70.215,
+          "q3": 86.455
+        },
+        "overall": {
+          "q1": 46.24,
+          "median": 52.865,
+          "q3": 58.2525
+        }
+      }
+    },
+    "general": {
+      "label": "General or not sure",
+      "rows": 42488,
+      "channels": 413,
+      "supported": true,
+      "fallback_category": null,
+      "quantiles": {
+        "small_screen_readability": {
+          "q1": 42.63,
+          "median": 56.6,
+          "q3": 68.67
+        },
+        "visual_hierarchy": {
+          "q1": 34.21,
+          "median": 50.135,
+          "q3": 66.47
+        },
+        "subject_separation": {
+          "q1": 36.07,
+          "median": 50.1,
+          "q3": 63.7825
+        },
+        "controlled_clutter": {
+          "q1": 37.22,
+          "median": 48.83,
+          "q3": 61.56
+        },
+        "title_thumbnail_complementarity": {
+          "q1": 37.41,
+          "median": 52.94,
+          "q3": 67.25
+        },
+        "emotional_visual_hook": {
+          "q1": 25.0,
+          "median": 50.0,
+          "q3": 75.0
+        },
+        "category_fit": {
+          "q1": 25.0,
+          "median": 50.0,
+          "q3": 75.0
+        },
+        "overall": {
+          "q1": 45.62,
+          "median": 52.005,
+          "q3": 58.13
+        }
+      }
+    }
+  }
+}

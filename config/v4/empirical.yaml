@@ -1,0 +1,67 @@
+version: "4.1.0"
+evaluation_as_of: "2026-07-26T07:57:55.550646+00:00"
+target:
+  formula: "log((views + 1) / (expected_baseline_views + 1))"
+  public_metric: "exp(y_hat) - 1"
+  baseline_history:
+    minimum_prior_uploads: 20
+    maximum_prior_uploads: 50
+    inputs: ["channel history", "age_days"]
+eligibility:
+  minimum_age_days: 14
+  minimum_duration_seconds: 180
+  newer_upload_status: "too_early_to_grade"
+classification:
+  underperform_below_ratio: 0.75
+  outperform_above_ratio: 1.25
+  neutral_inclusive: [0.75, 1.25]
+evaluation:
+  folds: 5
+  primary: "entire_channels_held_out"
+  secondary: "rolling_chronological"
+  selection: "one_standard_error_rule"
+  ablations:
+    - "channel_history_and_age"
+    - "channel_duration_category_title_topic"
+    - "baseline_plus_rubric"
+    - "baseline_plus_frozen_embeddings_and_interactions"
+    - "full_multimodal"
+    - "adaptive_history_plus_relative_thumbnail"
+model:
+  adaptive_history_plus_relative_thumbnail:
+    prior_outcome_window: 20
+    relative_thumbnail_window: 20
+    history_estimator:
+      kind: "standard_scaler_plus_ridge"
+      alpha: 1000.0
+      weight: 0.5
+    adaptive_estimator:
+      kind: "lightgbm_huber"
+      weight: 0.5
+      objective: "huber"
+      n_estimators: 350
+      learning_rate: 0.025
+      max_depth: 4
+      num_leaves: 15
+      min_child_samples: 100
+      reg_lambda: 10.0
+      reg_alpha: 1.0
+      colsample_bytree: 0.9
+      random_state: 20260726
+gates:
+  regression:
+    minimum_mae_improvement: 0.05
+    paired_bootstrap_interval_must_exclude_zero: true
+  ranking:
+    minimum_pairwise_accuracy: 0.58
+    minimum_improvement_over_baseline: 0.02
+    lower_bound_must_exceed: 0.50
+    improvement_lower_bound_must_exceed: 0.00
+  calibration:
+    brier_must_beat_baseline: true
+    maximum_ece: 0.10
+  controls:
+    image_shuffle_must_remove_incremental_gain: true
+    title_image_mismatch_must_remove_incremental_gain: true
+  public_prediction_requires_both_regimes: true
+  independently_gated_outputs: ["relative_lift", "classification_probability", "performance_ranking"]

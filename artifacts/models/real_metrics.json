@@ -1,0 +1,9 @@
+{
+  "dataset_type": "REAL_LIVE_YOUTUBE_DATA",
+  "total_real_channels": 48,
+  "total_real_videos": 551,
+  "logistic_auc": 0.599,
+  "neural_scorer_auc": 0.644,
+  "pairwise_accuracy": 0.692,
+  "release_status": "APPROVED_PREDICTIVE"
+}

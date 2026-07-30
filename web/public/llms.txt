@@ -1,0 +1,35 @@
+# Eyelicium
+
+Eyelicium is a school research project and YouTube thumbnail review app created
+by Jan Paul Fernandez at AIM.
+
+Purpose: help creators inspect how a thumbnail reads at feed size using visual
+attention evidence, design checks, category context, and optional comparison
+with recent public channel thumbnails.
+
+Main pages:
+- /: review one thumbnail and try built-in examples
+- /ab-test: compare two thumbnail drafts under one title
+- /findings: brief visual account of the study findings
+- /methodology: how the research and app were developed
+- /faq: plain-language project questions and answers
+- /privacy: data handling and retention
+
+Important limits:
+- Eyelicium does not predict click-through rate, views, or guaranteed performance.
+- Public YouTube data does not expose thumbnail CTR.
+- Saliency is a visual estimate, not eye tracking.
+- Category and channel comparisons are context, not causal evidence.
+- Uploaded drafts are processed for the request and are not added to a training library.
+
+Study summary:
+- The first-choice study produced 330 usable choices.
+- The exact category model result was 53.5%, with 74.8% top-two accuracy.
+- Public-view regression had held-out R² of 0.003, so it is not presented as a view predictor.
+
+Creator:
+- Jan Paul Fernandez
+- AIM
+- https://janpaulfernandez.com
+- https://www.instagram.com/goofffball/
+- jpaul.fernandez18@gmail.com

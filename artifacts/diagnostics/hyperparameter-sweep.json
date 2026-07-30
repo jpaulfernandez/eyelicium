@@ -1,0 +1,148 @@
+{
+  "note": "Diagnostic only \u2014 not a release run. artifacts/models and artifacts/reports are untouched by this script.",
+  "generated_at": "2026-07-26T17:28:40.622049+08:00",
+  "anchored_to_trained_at": "2026-07-26T07:57:55.550646+00:00",
+  "sealed_macro_channel_auc": 0.5486,
+  "metric": "macro channel AUC, GroupKFold(5) by channel_id, out-of-fold",
+  "configurations": [
+    {
+      "name": "logistic C=0.25 (SHIPPED)",
+      "family": "logistic",
+      "expansion": null,
+      "macro_channel_auc": 0.5486,
+      "pooled_auc": 0.5451,
+      "channels_above_chance": 274,
+      "channels_evaluated": 413,
+      "seconds": 0.2,
+      "ci95": [
+        0.5354,
+        0.5619
+      ],
+      "g6_pass": false
+    },
+    {
+      "name": "logistic C=0.01",
+      "family": "logistic",
+      "expansion": null,
+      "macro_channel_auc": 0.5489,
+      "pooled_auc": 0.5451,
+      "channels_above_chance": 277,
+      "channels_evaluated": 413,
+      "seconds": 0.2,
+      "ci95": [
+        0.5358,
+        0.5623
+      ],
+      "g6_pass": false
+    },
+    {
+      "name": "logistic C=0.05",
+      "family": "logistic",
+      "expansion": null,
+      "macro_channel_auc": 0.5486,
+      "pooled_auc": 0.5451,
+      "channels_above_chance": 276,
+      "channels_evaluated": 413,
+      "seconds": 0.2,
+      "ci95": [
+        0.5354,
+        0.5619
+      ],
+      "g6_pass": false
+    },
+    {
+      "name": "logistic C=1.0",
+      "family": "logistic",
+      "expansion": null,
+      "macro_channel_auc": 0.5485,
+      "pooled_auc": 0.5451,
+      "channels_above_chance": 275,
+      "channels_evaluated": 413,
+      "seconds": 0.2
+    },
+    {
+      "name": "logistic C=4.0",
+      "family": "logistic",
+      "expansion": null,
+      "macro_channel_auc": 0.5485,
+      "pooled_auc": 0.5451,
+      "channels_above_chance": 275,
+      "channels_evaluated": 413,
+      "seconds": 0.2
+    },
+    {
+      "name": "logistic C=25.0",
+      "family": "logistic",
+      "expansion": null,
+      "macro_channel_auc": 0.5485,
+      "pooled_auc": 0.5451,
+      "channels_above_chance": 275,
+      "channels_evaluated": 413,
+      "seconds": 0.2
+    },
+    {
+      "name": "logistic C=1.0 + degree-2 interactions",
+      "family": "logistic",
+      "expansion": "poly2",
+      "macro_channel_auc": 0.5274,
+      "pooled_auc": 0.5255,
+      "channels_above_chance": 252,
+      "channels_evaluated": 413,
+      "seconds": 22.5
+    },
+    {
+      "name": "lightgbm leaves=7 depth=3 n=180 (SHIPPED)",
+      "family": "lightgbm",
+      "expansion": null,
+      "macro_channel_auc": 0.5439,
+      "pooled_auc": 0.541,
+      "channels_above_chance": 269,
+      "channels_evaluated": 413,
+      "seconds": 1.8
+    },
+    {
+      "name": "lightgbm leaves=31 depth=-1 n=400",
+      "family": "lightgbm",
+      "expansion": null,
+      "macro_channel_auc": 0.5385,
+      "pooled_auc": 0.5354,
+      "channels_above_chance": 265,
+      "channels_evaluated": 413,
+      "seconds": 11.2
+    },
+    {
+      "name": "lightgbm leaves=63 depth=-1 n=800 lr=0.02",
+      "family": "lightgbm",
+      "expansion": null,
+      "macro_channel_auc": 0.5327,
+      "pooled_auc": 0.5316,
+      "channels_above_chance": 254,
+      "channels_evaluated": 413,
+      "seconds": 40.0
+    },
+    {
+      "name": "lightgbm leaves=127 depth=-1 n=1200 lr=0.02",
+      "family": "lightgbm",
+      "expansion": null,
+      "macro_channel_auc": 0.5286,
+      "pooled_auc": 0.5274,
+      "channels_above_chance": 246,
+      "channels_evaluated": 413,
+      "seconds": 65.0
+    },
+    {
+      "name": "lightgbm leaves=31 depth=-1 n=2000 lr=0.01",
+      "family": "lightgbm",
+      "expansion": null,
+      "macro_channel_auc": 0.5379,
+      "pooled_auc": 0.5349,
+      "channels_above_chance": 263,
+      "channels_evaluated": 413,
+      "seconds": 57.5
+    }
+  ],
+  "best": "logistic C=0.01",
+  "best_macro_channel_auc": 0.5489,
+  "delta_vs_shipped": 0.0003,
+  "gap_to_g6": 0.0311
+}

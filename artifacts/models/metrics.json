@@ -1,0 +1,103 @@
+{
+  "model_version": "0.1.0-real",
+  "trained_at": "2026-07-26T07:57:55.550646+00:00",
+  "dataset": {
+    "videos": 42488,
+    "channels": 413,
+    "positive_rate": 0.4977,
+    "min_age_days": 14.0,
+    "min_duration_seconds": 60,
+    "min_videos_per_channel": 8
+  },
+  "evaluation": "GroupKFold(5) grouped by channel_id; all figures out-of-fold",
+  "selected_estimator": "logistic",
+  "auc": 0.5451,
+  "pairwise_accuracy": 0.5456,
+  "pairwise_comparisons": 1252851,
+  "calibrated_brier_score": 0.2483,
+  "n_videos": 42488,
+  "n_channels": 413,
+  "n_features": 34,
+  "baseline_logistic_auc": 0.5451,
+  "lightgbm_auc": 0.541,
+  "ablations": {
+    "title_only": {
+      "auc": 0.5262,
+      "pairwise_accuracy": 0.5301
+    },
+    "image_only": {
+      "auc": 0.5413,
+      "pairwise_accuracy": 0.5388
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "brightness_mean",
+      "weight": 0.1701
+    },
+    {
+      "feature": "brightness_std",
+      "weight": 0.1132
+    },
+    {
+      "feature": "saturation_mean",
+      "weight": 0.0936
+    },
+    {
+      "feature": "vivid_pixel_frac",
+      "weight": -0.0882
+    },
+    {
+      "feature": "bright_pixel_frac",
+      "weight": -0.0806
+    },
+    {
+      "feature": "luma_third_spread",
+      "weight": -0.0723
+    },
+    {
+      "feature": "detail_energy",
+      "weight": 0.0556
+    },
+    {
+      "feature": "contrast_rms",
+      "weight": -0.0462
+    },
+    {
+      "feature": "title_allcaps_words",
+      "weight": 0.0389
+    },
+    {
+      "feature": "dark_pixel_frac",
+      "weight": 0.0388
+    },
+    {
+      "feature": "title_avg_word_length",
+      "weight": -0.0384
+    },
+    {
+      "feature": "dominant_color_frac",
+      "weight": 0.0368
+    },
+    {
+      "feature": "center_border_contrast",
+      "weight": -0.033
+    },
+    {
+      "feature": "colorfulness",
+      "weight": -0.0309
+    },
+    {
+      "feature": "text_area_frac",
+      "weight": -0.0306
+    }
+  ],
+  "macro_channel_auc": 0.5486,
+  "macro_channel_auc_ci95": [
+    0.5354,
+    0.5619
+  ],
+  "release_status": "DIAGNOSTIC_ONLY",
+  "candidate_scoring_enabled": false,
+  "pairwise_compare_enabled": false
+}

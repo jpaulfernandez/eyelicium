@@ -1,0 +1,69 @@
+version: "5.0.0"
+status: "PROPOSED"
+target:
+  formula: "log((views + 1) / (expected channel views + 1))"
+  minimum_prior_uploads: 20
+  minimum_age_days: 14
+  minimum_duration_seconds: 180
+classification:
+  underperform_below_ratio: 0.75
+  outperform_above_ratio: 1.25
+  neutral_inclusive: [0.75, 1.25]
+cold_start:
+  release_artifact: "artifacts/v5/release.json"
+  inference_bundle: "artifacts/v5/cold-start-inference-bundle.json"
+  allowed_inputs: ["image", "title", "category"]
+  channel_history_features_allowed: false
+  declared_baseline: "title_and_category_ridge"
+  default_candidate: "category_interaction_ridge"
+  higher_capacity_candidate: "constrained_lightgbm_huber"
+  ridge_alpha: 100.0
+  constrained_lightgbm_huber:
+    objective: "huber"
+    n_estimators: 300
+    learning_rate: 0.025
+    max_depth: 4
+    num_leaves: 15
+    min_child_samples: 120
+    reg_lambda: 12.0
+    reg_alpha: 1.0
+    colsample_bytree: 0.9
+    random_state: 20260727
+  calibration:
+    shrink_toward: "general"
+    minimum_rows: 500
+    minimum_channels: 8
+personalized:
+  source_release: "artifacts/v4/release.json"
+  source_model_version: "4.1.0"
+  minimum_prior_uploads: 20
+evaluation:
+  folds: 5
+  primary: "entire_channels_held_out"
+  secondary: "rolling_chronological"
+  selection: "one_standard_error_rule"
+  bootstrap_resamples: 2000
+  complexity_order:
+    - "global_median"
+    - "category_median"
+    - "fixed_rubric_score"
+    - "title_and_category_ridge"
+    - "image_title_category_ridge"
+    - "category_interaction_ridge"
+    - "constrained_lightgbm_huber"
+gates:
+  regression:
+    minimum_mae_improvement: 0.05
+    paired_bootstrap_interval_must_exclude_zero: true
+  ranking:
+    minimum_pairwise_accuracy: 0.58
+    minimum_improvement_over_baseline: 0.02
+  calibration:
+    brier_must_beat_baseline: true
+    maximum_ece: 0.10
+  controls:
+    image_shuffle_must_remove_incremental_gain: true
+    title_image_mismatch_must_remove_incremental_gain: true
+    category_shuffle_must_remove_incremental_gain: true
+    within_channel_label_permutation_must_remove_incremental_gain: true
+  public_prediction_requires_both_regimes: true

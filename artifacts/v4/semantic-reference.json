@@ -1,0 +1,14 @@
+{
+  "schema_version": "4.0.0",
+  "model_id": "openai/clip-vit-base-patch32",
+  "model_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "rows": 42488,
+  "decode_failures": 0,
+  "failed_video_ids": [],
+  "history_window": 50,
+  "training_set_sha256": "f190523546efc41ebf95b01bf417ba420b81bc56f613f41aaee53b2dcb30a2fc",
+  "hook_prompts_sha256": "aa87320fbd8ceffe1752b2581d59d075469b95b7738e35a75ed3a30226b6c825",
+  "semantic_reference_sha256": "013d87d6064279266f70f4a1d5818b786f4c33ea732f72d4996d1d246001388f",
+  "clip_embeddings_sha256": "c7f67193a56ee6a68b61875565c73e1d8feb7c9588eed70e19d41ac90fa9d6c5",
+  "view_labels_used": false
+}

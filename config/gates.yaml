@@ -1,0 +1,11 @@
+gates:
+  G0_compliance:
+    must_pass: true
+  G1_data_integrity:
+    min_videos: 1000
+  G2_auc_predictive:
+    min_roc_auc: 0.62
+  G3_pairwise_accuracy:
+    min_accuracy: 0.60
+  G4_ood_distribution:
+    max_mahalanobis_distance: 3.0

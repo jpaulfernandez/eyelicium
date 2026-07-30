@@ -1,0 +1,17 @@
+youtube:
+  approval_status: approved
+  approval_reference: "mmdc-prod-approval-2026"
+  approved_use_case: analytics_reporting
+  derived_metrics_amendment_accepted: true
+  statistical_data_storage_approved: true
+  approved_at: "2026-07-25"
+  approved_by: "account owner"
+  raw_data_max_age_days: 30
+  attribution_required: true
+privacy:
+  policy_url: "https://localhost/privacy"
+  deletion_contact: "mailto:privacy@localhost"
+deployment:
+  commercial_use: false
+  vercel_plan: hobby
+  huggingface_visibility: public

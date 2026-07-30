@@ -1,0 +1,6524 @@
+{
+  "schema_version": "thumbnail-signal-v5-multitask-evaluation-v1",
+  "version": "5.1.0-experimental",
+  "status": "EVALUATED",
+  "protocol": "CANONICAL",
+  "evaluated_at": "2026-07-27T15:22:39.712518+00:00",
+  "method": {
+    "name": "shared_bottleneck_dual_head",
+    "shared_representation": true,
+    "supervised_classification_trained": true,
+    "supervised_regression_trained": true,
+    "classification_loss": "class_weighted_cross_entropy",
+    "regression_loss": "huber_on_standardized_target",
+    "joint_loss_weighting": "learned_homoscedastic_task_uncertainty"
+  },
+  "dataset": {
+    "rows": 28295,
+    "channels": 390,
+    "official_category_count": 13,
+    "category_order": [
+      "1",
+      "2",
+      "10",
+      "17",
+      "19",
+      "20",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28"
+    ],
+    "category_names": [
+      "Film & Animation [1]",
+      "Autos & Vehicles [2]",
+      "Music [10]",
+      "Sports [17]",
+      "Travel & Events [19]",
+      "Gaming [20]",
+      "People & Blogs [22]",
+      "Comedy [23]",
+      "Entertainment [24]",
+      "News & Politics [25]",
+      "Howto & Style [26]",
+      "Education [27]",
+      "Science & Technology [28]"
+    ],
+    "category_support": {
+      "1": {
+        "rows": 1602,
+        "channels": 30,
+        "included": true
+      },
+      "10": {
+        "rows": 1942,
+        "channels": 34,
+        "included": true
+      },
+      "15": {
+        "rows": 10,
+        "channels": 3,
+        "included": false
+      },
+      "17": {
+        "rows": 885,
+        "channels": 14,
+        "included": true
+      },
+      "19": {
+        "rows": 563,
+        "channels": 19,
+        "included": true
+      },
+      "2": {
+        "rows": 698,
+        "channels": 11,
+        "included": true
+      },
+      "20": {
+        "rows": 1248,
+        "channels": 19,
+        "included": true
+      },
+      "22": {
+        "rows": 4818,
+        "channels": 78,
+        "included": true
+      },
+      "23": {
+        "rows": 627,
+        "channels": 14,
+        "included": true
+      },
+      "24": {
+        "rows": 3748,
+        "channels": 75,
+        "included": true
+      },
+      "25": {
+        "rows": 197,
+        "channels": 9,
+        "included": true
+      },
+      "26": {
+        "rows": 3217,
+        "channels": 63,
+        "included": true
+      },
+      "27": {
+        "rows": 6711,
+        "channels": 102,
+        "included": true
+      },
+      "28": {
+        "rows": 2039,
+        "channels": 31,
+        "included": true
+      }
+    },
+    "excluded_rows": 11,
+    "video_ids_sha256": "dc01ff6f291b91204b177f7b83058372be88391dd6abe66bc5f62481bd52564e"
+  },
+  "features": {
+    "image_embedding_dimensions": 512,
+    "title_embedding_dimensions": 512,
+    "pca_components_per_embedding": 32,
+    "auxiliary_dimensions": 35,
+    "auxiliary_names": [
+      "structural.sal_coverage",
+      "structural.sal_gini",
+      "structural.sal_top_blob_frac",
+      "structural.sal_blob_count",
+      "structural.sal_second_blob_ratio",
+      "structural.sal_centroid_offset",
+      "structural.sal_centroid_thirds_affinity",
+      "structural.fg_delta_e76",
+      "structural.fg_delta_lightness",
+      "structural.fg_delta_chroma",
+      "structural.fg_boundary_concentration",
+      "structural.legibility_ssim_120",
+      "structural.legibility_edge_retention",
+      "structural.clutter_jpeg_density",
+      "structural.clutter_region_count",
+      "structural.face_count",
+      "structural.face_max_area_frac",
+      "structural.face_center_offset",
+      "structural.face_confidence_max",
+      "structural.textd_box_count",
+      "structural.textd_area_frac",
+      "structural.textd_max_height_frac",
+      "structural.textd_badge_collision",
+      "structural.textd_band_concentration",
+      "semantic.clip_image_title_alignment",
+      "ocr.ocr_word_count_fit",
+      "ocr.ocr_title_nonduplication",
+      "title.title_length",
+      "title.title_word_count",
+      "title.title_unique_word_ratio",
+      "title.title_caps_ratio",
+      "title.title_digit_count",
+      "title.title_question",
+      "title.title_exclamation",
+      "title.title_bracket"
+    ],
+    "channel_history_used_as_input": false,
+    "performance_values_used_as_input": false,
+    "framework_score_used_as_target": false
+  },
+  "evaluation": {
+    "folds": 5,
+    "split": "stratified_group_k_fold_by_channel",
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "epochs": 25,
+    "device": "auto",
+    "fold_records": [
+      {
+        "fold": 0,
+        "train_rows": 22614,
+        "test_rows": 5681,
+        "train_channels": 310,
+        "test_channels": 80,
+        "train_video_ids_sha256": "e49dc7f9680e21717eda9987669a94b9d05ba0a49566f56326e8d82600bbdbcc",
+        "test_video_ids_sha256": "1e919ec8c3ce46ea993f4bd19bde29a5a546d9c6335ea240f281cbd013f6c992",
+        "classification": {
+          "class_prior": {
+            "rows": 5681,
+            "accuracy": 0.23763421932758316,
+            "balanced_accuracy": 0.07692307692307693,
+            "macro_f1": 0.02953951183221557,
+            "weighted_f1": 0.0912547848363639,
+            "macro_ovr_roc_auc": 0.5,
+            "top_2_accuracy": 0.4060904770286921,
+            "log_loss": 2.2463041797928875,
+            "multiclass_brier": 0.8669771642764236,
+            "expected_calibration_error": 0.0005686847030142717,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                321,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                113,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                387,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                178,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                95,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                235,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                957,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                122,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                771,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                99,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                645,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1350,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                408,
+                0
+              ]
+            ],
+            "per_class": {
+              "Film & Animation [1]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 321
+              },
+              "Autos & Vehicles [2]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 113
+              },
+              "Music [10]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 387
+              },
+              "Sports [17]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 178
+              },
+              "Travel & Events [19]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 95
+              },
+              "Gaming [20]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 235
+              },
+              "People & Blogs [22]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 957
+              },
+              "Comedy [23]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 122
+              },
+              "Entertainment [24]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 771
+              },
+              "News & Politics [25]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 99
+              },
+              "Howto & Style [26]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 645
+              },
+              "Education [27]": {
+                "precision": 0.23763421932758316,
+                "recall": 1.0,
+                "f1-score": 0.3840136538188024,
+                "support": 1350
+              },
+              "Science & Technology [28]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 408
+              }
+            }
+          },
+          "logistic_regression": {
+            "rows": 5681,
+            "accuracy": 0.5381094877662383,
+            "balanced_accuracy": 0.5962207141682434,
+            "macro_f1": 0.5307981781635307,
+            "weighted_f1": 0.5289532817618984,
+            "macro_ovr_roc_auc": 0.9028765584757104,
+            "top_2_accuracy": 0.7493399049463123,
+            "log_loss": 1.5027524617578552,
+            "multiclass_brier": 0.6540259276923895,
+            "expected_calibration_error": 0.15947937801221923,
+            "confusion_matrix": [
+              [
+                184,
+                0,
+                1,
+                1,
+                0,
+                2,
+                6,
+                2,
+                56,
+                8,
+                0,
+                56,
+                5
+              ],
+              [
+                0,
+                62,
+                1,
+                0,
+                2,
+                4,
+                2,
+                18,
+                16,
+                3,
+                5,
+                0,
+                0
+              ],
+              [
+                8,
+                0,
+                331,
+                0,
+                0,
+                1,
+                4,
+                0,
+                31,
+                0,
+                0,
+                12,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                130,
+                1,
+                0,
+                4,
+                5,
+                2,
+                1,
+                13,
+                18,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                13,
+                1,
+                30,
+                6,
+                5,
+                0,
+                29,
+                9,
+                2
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                231,
+                0,
+                0,
+                1,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                4,
+                3,
+                4,
+                2,
+                19,
+                15,
+                307,
+                11,
+                42,
+                13,
+                243,
+                83,
+                211
+              ],
+              [
+                6,
+                0,
+                4,
+                0,
+                0,
+                0,
+                0,
+                103,
+                8,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                306,
+                69,
+                5,
+                14,
+                10,
+                38,
+                26,
+                86,
+                156,
+                5,
+                14,
+                34,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                94,
+                0,
+                3,
+                0
+              ],
+              [
+                4,
+                138,
+                0,
+                1,
+                6,
+                2,
+                146,
+                10,
+                26,
+                10,
+                277,
+                22,
+                3
+              ],
+              [
+                66,
+                0,
+                3,
+                5,
+                2,
+                6,
+                56,
+                14,
+                61,
+                33,
+                47,
+                987,
+                70
+              ],
+              [
+                3,
+                1,
+                0,
+                4,
+                0,
+                1,
+                16,
+                5,
+                24,
+                0,
+                13,
+                159,
+                182
+              ]
+            ],
+            "per_class": {
+              "Film & Animation [1]": {
+                "precision": 0.3156089193825043,
+                "recall": 0.573208722741433,
+                "f1-score": 0.40707964601769914,
+                "support": 321
+              },
+              "Autos & Vehicles [2]": {
+                "precision": 0.2271062271062271,
+                "recall": 0.5486725663716814,
+                "f1-score": 0.32124352331606215,
+                "support": 113
+              },
+              "Music [10]": {
+                "precision": 0.9484240687679083,
+                "recall": 0.8552971576227391,
+                "f1-score": 0.8994565217391305,
+                "support": 387
+              },
+              "Sports [17]": {
+                "precision": 0.8280254777070064,
+                "recall": 0.7303370786516854,
+                "f1-score": 0.7761194029850746,
+                "support": 178
+              },
+              "Travel & Events [19]": {
+                "precision": 0.24074074074074073,
+                "recall": 0.1368421052631579,
+                "f1-score": 0.174496644295302,
+                "support": 95
+              },
+              "Gaming [20]": {
+                "precision": 0.7649006622516556,
+                "recall": 0.9829787234042553,
+                "f1-score": 0.8603351955307262,
+                "support": 235
+              },
+              "People & Blogs [22]": {
+                "precision": 0.5142378559463987,
+                "recall": 0.3207941483803553,
+                "f1-score": 0.39510939510939513,
+                "support": 957
+              },
+              "Comedy [23]": {
+                "precision": 0.39615384615384613,
+                "recall": 0.8442622950819673,
+                "f1-score": 0.5392670157068062,
+                "support": 122
+              },
+              "Entertainment [24]": {
+                "precision": 0.3644859813084112,
+                "recall": 0.20233463035019456,
+                "f1-score": 0.2602168473728107,
+                "support": 771
+              },
+              "News & Politics [25]": {
+                "precision": 0.562874251497006,
+                "recall": 0.9494949494949495,
+                "f1-score": 0.706766917293233,
+                "support": 99
+              },
+              "Howto & Style [26]": {
+                "precision": 0.43146417445482865,
+                "recall": 0.4294573643410853,
+                "f1-score": 0.43045843045843046,
+                "support": 645
+              },
+              "Education [27]": {
+                "precision": 0.7126353790613719,
+                "recall": 0.7311111111111112,
+                "f1-score": 0.7217550274223035,
+                "support": 1350
+              },
+              "Science & Technology [28]": {
+                "precision": 0.3760330578512397,
+                "recall": 0.44607843137254904,
+                "f1-score": 0.4080717488789238,
+                "support": 408
+              }
+            }
+          },
+          "multitask_shared_trunk": {
+            "rows": 5681,
+            "accuracy": 0.5733145572962507,
+            "balanced_accuracy": 0.6440340842582926,
+            "macro_f1": 0.5862311628127246,
+            "weighted_f1": 0.5620305170803653,
+            "macro_ovr_roc_auc": 0.9119923414896844,
+            "top_2_accuracy": 0.7984509769406795,
+            "log_loss": 1.50975782085032,
+            "multiclass_brier": 0.6234580391160556,
+            "expected_calibration_error": 0.17998660475561795,
+            "confusion_matrix": [
+              [
+                215,
+                0,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0,
+                40,
+                2,
+                0,
+                57,
+                4
+              ],
+              [
+                0,
+                89,
+                1,
+                0,
+                6,
+                2,
+                5,
+                7,
+                2,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                348,
+                0,
+                0,
+                0,
+                2,
+                0,
+                21,
+                0,
+                0,
+                11,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                154,
+                0,
+                0,
+                2,
+                3,
+                1,
+                0,
+                4,
+                10,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                12,
+                0,
+                43,
+                4,
+                5,
+                0,
+                14,
+                16,
+                1
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0,
+                233,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                2,
+                2,
+                0,
+                9,
+                8,
+                307,
+                5,
+                55,
+                3,
+                251,
+                130,
+                184
+              ],
+              [
+                6,
+                0,
+                4,
+                0,
+                0,
+                0,
+                2,
+                97,
+                13,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                305,
+                80,
+                11,
+                13,
+                8,
+                13,
+                21,
+                51,
+                204,
+                1,
+                16,
+                46,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                97,
+                0,
+                1,
+                0
+              ],
+              [
+                2,
+                164,
+                0,
+                0,
+                2,
+                0,
+                134,
+                2,
+                21,
+                4,
+                287,
+                27,
+                2
+              ],
+              [
+                81,
+                1,
+                5,
+                3,
+                1,
+                7,
+                31,
+                4,
+                55,
+                22,
+                55,
+                1022,
+                63
+              ],
+              [
+                6,
+                0,
+                0,
+                4,
+                0,
+                0,
+                6,
+                2,
+                13,
+                0,
+                5,
+                180,
+                192
+              ]
+            ],
+            "per_class": {
+              "Film & Animation [1]": {
+                "precision": 0.34455128205128205,
+                "recall": 0.6697819314641744,
+                "f1-score": 0.455026455026455,
+                "support": 321
+              },
+              "Autos & Vehicles [2]": {
+                "precision": 0.2648809523809524,
+                "recall": 0.7876106194690266,
+                "f1-score": 0.39643652561247217,
+                "support": 113
+              },
+              "Music [10]": {
+                "precision": 0.9354838709677419,
+                "recall": 0.8992248062015504,
+                "f1-score": 0.9169960474308301,
+                "support": 387
+              },
+              "Sports [17]": {
+                "precision": 0.8850574712643678,
+                "recall": 0.8651685393258427,
+                "f1-score": 0.875,
+                "support": 178
+              },
+              "Travel & Events [19]": {
+                "precision": 0.3157894736842105,
+                "recall": 0.12631578947368421,
+                "f1-score": 0.18045112781954886,
+                "support": 95
+              },
+              "Gaming [20]": {
+                "precision": 0.8825757575757576,
+                "recall": 0.9914893617021276,
+                "f1-score": 0.9338677354709419,
+                "support": 235
+              },
+              "People & Blogs [22]": {
+                "precision": 0.5541516245487365,
+                "recall": 0.3207941483803553,
+                "f1-score": 0.4063534083388484,
+                "support": 957
+              },
+              "Comedy [23]": {
+                "precision": 0.5542857142857143,
+                "recall": 0.7950819672131147,
+                "f1-score": 0.6531986531986532,
+                "support": 122
+              },
+              "Entertainment [24]": {
+                "precision": 0.4733178654292343,
+                "recall": 0.26459143968871596,
+                "f1-score": 0.33943427620632277,
+                "support": 771
+              },
+              "News & Politics [25]": {
+                "precision": 0.751937984496124,
+                "recall": 0.9797979797979798,
+                "f1-score": 0.8508771929824561,
+                "support": 99
+              },
+              "Howto & Style [26]": {
+                "precision": 0.45339652448657186,
+                "recall": 0.4449612403100775,
+                "f1-score": 0.4491392801251956,
+                "support": 645
+              },
+              "Education [27]": {
+                "precision": 0.6813333333333333,
+                "recall": 0.7570370370370371,
+                "f1-score": 0.7171929824561404,
+                "support": 1350
+              },
+              "Science & Technology [28]": {
+                "precision": 0.42572062084257206,
+                "recall": 0.47058823529411764,
+                "f1-score": 0.4470314318975553,
+                "support": 408
+              }
+            }
+          }
+        },
+        "regression": {
+          "global_median": {
+            "rows": 5681,
+            "mae": 0.844029914197012,
+            "rmse": 1.1516068345347563,
+            "r2": -0.0021778036682209567,
+            "spearman": null,
+            "pairwise_accuracy": 0.5,
+            "pairwise_comparisons": 261193,
+            "prediction_summary": {
+              "mean": -0.08530856945035181,
+              "standard_deviation": 0.0,
+              "minimum": -0.08530856945035181,
+              "maximum": -0.08530856945035181
+            }
+          },
+          "ridge_regression": {
+            "rows": 5681,
+            "mae": 0.8484525839169075,
+            "rmse": 1.1478208168060273,
+            "r2": 0.004400875473123622,
+            "spearman": 0.06535417203413252,
+            "pairwise_accuracy": 0.5213769128575422,
+            "pairwise_comparisons": 261193,
+            "prediction_summary": {
+              "mean": -0.025236691719570582,
+              "standard_deviation": 0.14745692302239144,
+              "minimum": -0.5557173490524292,
+              "maximum": 0.4852791726589203
+            }
+          },
+          "multitask_shared_trunk": {
+            "rows": 5681,
+            "mae": 0.8451305189962194,
+            "rmse": 1.1490047803420225,
+            "r2": 0.0023459188500526418,
+            "spearman": 0.06978075141430892,
+            "pairwise_accuracy": 0.5318921257460958,
+            "pairwise_comparisons": 261193,
+            "prediction_summary": {
+              "mean": -0.10451603380662174,
+              "standard_deviation": 0.11425363654055024,
+              "minimum": -0.6468376614534644,
+              "maximum": 0.2468579502860627
+            }
+          }
+        },
+        "multitask_training": [
+          {
+            "seed": 17,
+            "training_loss": 0.3458648891487773,
+            "classification_loss": 0.3547228466977362,
+            "regression_loss": 0.5131036403262036,
+            "learned_task_weights": {
+              "classification": 2.0573196411132812,
+              "regression": 1.8712047338485718
+            },
+            "target_mean": -0.023534870756677588,
+            "target_standard_deviation": 1.1287339777254761
+          },
+          {
+            "seed": 29,
+            "training_loss": 0.3231886922496061,
+            "classification_loss": 0.3445827876624309,
+            "regression_loss": 0.5131602416127495,
+            "learned_task_weights": {
+              "classification": 2.073655605316162,
+              "regression": 1.8761210441589355
+            },
+            "target_mean": -0.023534870756677588,
+            "target_standard_deviation": 1.1287339777254761
+          },
+          {
+            "seed": 43,
+            "training_loss": 0.33946916050606046,
+            "classification_loss": 0.3527769849430485,
+            "regression_loss": 0.5112898634079334,
+            "learned_task_weights": {
+              "classification": 2.050659418106079,
+              "regression": 1.8756669759750366
+            },
+            "target_mean": -0.023534870756677588,
+            "target_standard_deviation": 1.1287339777254761
+          }
+        ]
+      },
+      {
+        "fold": 1,
+        "train_rows": 22632,
+        "test_rows": 5663,
+        "train_channels": 313,
+        "test_channels": 77,
+        "train_video_ids_sha256": "08103af0a67ac273b6714a8e2a9e1b78f5577dd4f8703a7a2c84c1483a147f11",
+        "test_video_ids_sha256": "b989983348b96604074e4ab42592e86836476c684132584edc6993eb9aa6ac9d",
+        "classification": {
+          "class_prior": {
+            "rows": 5663,
+            "accuracy": 0.2357407734416387,
+            "balanced_accuracy": 0.07692307692307693,
+            "macro_f1": 0.029349044782025633,
+            "weighted_f1": 0.08994396471694417,
+            "macro_ovr_roc_auc": 0.5,
+            "top_2_accuracy": 0.4050856436517747,
+            "log_loss": 2.228114948086689,
+            "multiclass_brier": 0.8675325915835225,
+            "expected_calibration_error": 0.0017989932603761638,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                329,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                171,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                386,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                173,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                115,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                255,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                959,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                123,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                743,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                14,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                643,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1335,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                417,
+                0
+              ]
+            ],
+            "per_class": {
+              "Film & Animation [1]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 329
+              },
+              "Autos & Vehicles [2]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 171
+              },
+              "Music [10]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 386
+              },
+              "Sports [17]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 173
+              },
+              "Travel & Events [19]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 115
+              },
+              "Gaming [20]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 255
+              },
+              "People & Blogs [22]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 959
+              },
+              "Comedy [23]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 123
+              },
+              "Entertainment [24]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 743
+              },
+              "News & Politics [25]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 14
+              },
+              "Howto & Style [26]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 643
+              },
+              "Education [27]": {
+                "precision": 0.2357407734416387,
+                "recall": 1.0,
+                "f1-score": 0.3815375821663332,
+                "support": 1335
+              },
+              "Science & Technology [28]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 417
+              }
+            }
+          },
+          "logistic_regression": {
+            "rows": 5663,
+            "accuracy": 0.45011478015186296,
+            "balanced_accuracy": 0.5125919045800097,
+            "macro_f1": 0.45425383228792804,
+            "weighted_f1": 0.44038673400968625,
+            "macro_ovr_roc_auc": 0.8800629289947763,
+            "top_2_accuracy": 0.684442874801342,
+            "log_loss": 1.8428026136645423,
+            "multiclass_brier": 0.7542353386427573,
+            "expected_calibration_error": 0.2240745511212466,
+            "confusion_matrix": [
+              [
+                106,
+                0,
+                2,
+                0,
+                2,
+                15,
+                8,
+                3,
+                67,
+                0,
+                7,
+                106,
+                13
+              ],
+              [
+                0,
+                154,
+                0,
+                0,
+                0,
+                0,
+                2,
+                0,
+                3,
+                0,
+                12,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                350,
+                0,
+                0,
+                5,
+                0,
+                22,
+                5,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                152,
+                0,
+                0,
+                8,
+                2,
+                1,
+                0,
+                5,
+                2,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                54,
+                0,
+                44,
+                1,
+                15,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                0,
+                0,
+                1,
+                162,
+                8,
+                3,
+                57,
+                0,
+                0,
+                18,
+                3
+              ],
+              [
+                1,
+                27,
+                2,
+                12,
+                62,
+                32,
+                90,
+                6,
+                31,
+                9,
+                537,
+                90,
+                60
+              ],
+              [
+                0,
+                3,
+                1,
+                3,
+                1,
+                4,
+                7,
+                55,
+                41,
+                5,
+                0,
+                3,
+                0
+              ],
+              [
+                13,
+                13,
+                65,
+                71,
+                69,
+                20,
+                94,
+                29,
+                254,
+                4,
+                15,
+                36,
+                60
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3,
+                0,
+                6,
+                3,
+                0,
+                1,
+                0
+              ],
+              [
+                2,
+                6,
+                0,
+                1,
+                20,
+                47,
+                82,
+                8,
+                26,
+                0,
+                318,
+                48,
+                85
+              ],
+              [
+                24,
+                1,
+                5,
+                7,
+                44,
+                40,
+                75,
+                42,
+                88,
+                95,
+                71,
+                656,
+                187
+              ],
+              [
+                14,
+                1,
+                4,
+                0,
+                1,
+                4,
+                28,
+                6,
+                21,
+                5,
+                14,
+                124,
+                195
+              ]
+            ],
+            "per_class": {
+              "Film & Animation [1]": {
+                "precision": 0.6385542168674698,
+                "recall": 0.3221884498480243,
+                "f1-score": 0.42828282828282827,
+                "support": 329
+              },
+              "Autos & Vehicles [2]": {
+                "precision": 0.7475728155339806,
+                "recall": 0.9005847953216374,
+                "f1-score": 0.8169761273209549,
+                "support": 171
+              },
+              "Music [10]": {
+                "precision": 0.8158508158508159,
+                "recall": 0.9067357512953368,
+                "f1-score": 0.8588957055214724,
+                "support": 386
+              },
+              "Sports [17]": {
+                "precision": 0.6178861788617886,
+                "recall": 0.8786127167630058,
+                "f1-score": 0.7255369928400954,
+                "support": 173
+              },
+              "Travel & Events [19]": {
+                "precision": 0.2125984251968504,
+                "recall": 0.46956521739130436,
+                "f1-score": 0.2926829268292683,
+                "support": 115
+              },
+              "Gaming [20]": {
+                "precision": 0.49240121580547114,
+                "recall": 0.6352941176470588,
+                "f1-score": 0.5547945205479452,
+                "support": 255
+              },
+              "People & Blogs [22]": {
+                "precision": 0.20044543429844097,
+                "recall": 0.09384775808133472,
+                "f1-score": 0.1278409090909091,
+                "support": 959
+              },
+              "Comedy [23]": {
+                "precision": 0.3107344632768362,
+                "recall": 0.44715447154471544,
+                "f1-score": 0.36666666666666664,
+                "support": 123
+              },
+              "Entertainment [24]": {
+                "precision": 0.41300813008130083,
+                "recall": 0.34185733512786004,
+                "f1-score": 0.374079528718704,
+                "support": 743
+              },
+              "News & Politics [25]": {
+                "precision": 0.024793388429752067,
+                "recall": 0.21428571428571427,
+                "f1-score": 0.044444444444444446,
+                "support": 14
+              },
+              "Howto & Style [26]": {
+                "precision": 0.32448979591836735,
+                "recall": 0.49455676516329705,
+                "f1-score": 0.39186691312384475,
+                "support": 643
+              },
+              "Education [27]": {
+                "precision": 0.6051660516605166,
+                "recall": 0.49138576779026216,
+                "f1-score": 0.5423728813559322,
+                "support": 1335
+              },
+              "Science & Technology [28]": {
+                "precision": 0.3212520593080725,
+                "recall": 0.4676258992805755,
+                "f1-score": 0.380859375,
+                "support": 417
+              }
+            }
+          },
+          "multitask_shared_trunk": {
+            "rows": 5663,
+            "accuracy": 0.507858025781388,
+            "balanced_accuracy": 0.5752943396990712,
+            "macro_f1": 0.5180671262820151,
+            "weighted_f1": 0.4913307123242579,
+            "macro_ovr_roc_auc": 0.8859287182435591,
+            "top_2_accuracy": 0.6985696627229384,
+            "log_loss": 1.9024169064836371,
+            "multiclass_brier": 0.7278502620551992,
+            "expected_calibration_error": 0.23304023895901893,
+            "confusion_matrix": [
+              [
+                104,
+                0,
+                2,
+                0,
+                0,
+                5,
+                4,
+                0,
+                48,
+                0,
+                6,
+                148,
+                12
+              ],
+              [
+                0,
+                156,
+                0,
+                2,
+                1,
+                0,
+                0,
+                0,
+                2,
+                0,
+                9,
+                1,
+                0
+              ],
+              [
+                2,
+                0,
+                373,
+                0,
+                1,
+                4,
+                0,
+                4,
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                163,
+                0,
+                0,
+                1,
+                4,
+                0,
+                0,
+                0,
+                1,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                92,
+                0,
+                13,
+                0,
+                9,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                1,
+                189,
+                17,
+                1,
+                33,
+                0,
+                0,
+                9,
+                3
+              ],
+              [
+                0,
+                26,
+                1,
+                6,
+                54,
+                6,
+                151,
+                4,
+                30,
+                4,
+                500,
+                93,
+                84
+              ],
+              [
+                3,
+                4,
+                1,
+                7,
+                1,
+                0,
+                2,
+                60,
+                30,
+                1,
+                0,
+                14,
+                0
+              ],
+              [
+                18,
+                21,
+                66,
+                80,
+                61,
+                11,
+                85,
+                13,
+                248,
+                4,
+                4,
+                56,
+                76
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                4,
+                0,
+                1,
+                2,
+                1,
+                3,
+                2
+              ],
+              [
+                1,
+                3,
+                1,
+                0,
+                4,
+                16,
+                66,
+                2,
+                33,
+                0,
+                377,
+                50,
+                90
+              ],
+              [
+                14,
+                0,
+                4,
+                7,
+                28,
+                41,
+                86,
+                16,
+                118,
+                42,
+                85,
+                735,
+                159
+              ],
+              [
+                17,
+                0,
+                4,
+                0,
+                1,
+                2,
+                17,
+                1,
+                23,
+                3,
+                4,
+                119,
+                226
+              ]
+            ],
+            "per_class": {
+              "Film & Animation [1]": {
+                "precision": 0.6459627329192547,
+                "recall": 0.3161094224924012,
+                "f1-score": 0.42448979591836733,
+                "support": 329
+              },
+              "Autos & Vehicles [2]": {
+                "precision": 0.7428571428571429,
+                "recall": 0.9122807017543859,
+                "f1-score": 0.8188976377952756,
+                "support": 171
+              },
+              "Music [10]": {
+                "precision": 0.8252212389380531,
+                "recall": 0.966321243523316,
+                "f1-score": 0.8902147971360382,
+                "support": 386
+              },
+              "Sports [17]": {
+                "precision": 0.6150943396226415,
+                "recall": 0.9421965317919075,
+                "f1-score": 0.7442922374429224,
+                "support": 173
+              },
+              "Travel & Events [19]": {
+                "precision": 0.37551020408163266,
+                "recall": 0.8,
+                "f1-score": 0.5111111111111111,
+                "support": 115
+              },
+              "Gaming [20]": {
+                "precision": 0.6897810218978102,
+                "recall": 0.7411764705882353,
+                "f1-score": 0.7145557655954632,
+                "support": 255
+              },
+              "People & Blogs [22]": {
+                "precision": 0.33856502242152464,
+                "recall": 0.15745568300312826,
+                "f1-score": 0.21494661921708186,
+                "support": 959
+              },
+              "Comedy [23]": {
+                "precision": 0.5714285714285714,
+                "recall": 0.4878048780487805,
+                "f1-score": 0.5263157894736842,
+                "support": 123
+              },
+              "Entertainment [24]": {
+                "precision": 0.42980935875216636,
+                "recall": 0.33378196500672946,
+                "f1-score": 0.37575757575757573,
+                "support": 743
+              },
+              "News & Politics [25]": {
+                "precision": 0.03571428571428571,
+                "recall": 0.14285714285714285,
+                "f1-score": 0.05714285714285714,
+                "support": 14
+              },
+              "Howto & Style [26]": {
+                "precision": 0.3819655521783181,
+                "recall": 0.5863141524105754,
+                "f1-score": 0.4625766871165644,
+                "support": 643
+              },
+              "Education [27]": {
+                "precision": 0.5980471928397071,
+                "recall": 0.550561797752809,
+                "f1-score": 0.5733229329173167,
+                "support": 1335
+              },
+              "Science & Technology [28]": {
+                "precision": 0.3445121951219512,
+                "recall": 0.5419664268585132,
+                "f1-score": 0.4212488350419385,
+                "support": 417
+              }
+            }
+          }
+        },
+        "regression": {
+          "global_median": {
+            "rows": 5663,
+            "mae": 0.8278829889688711,
+            "rmse": 1.1310363898902762,
+            "r2": -0.0012913794086104602,
+            "spearman": null,
+            "pairwise_accuracy": 0.5,
+            "pairwise_comparisons": 268331,
+            "prediction_summary": {
+              "mean": -0.07751027393751224,
+              "standard_deviation": 1.3877787807814457e-17,
+              "minimum": -0.07751027393751225,
+              "maximum": -0.07751027393751225
+            }
+          },
+          "ridge_regression": {
+            "rows": 5663,
+            "mae": 0.8315720212960414,
+            "rmse": 1.1300016925188123,
+            "r2": 0.0005397900820814927,
+            "spearman": 0.06293350271343227,
+            "pairwise_accuracy": 0.5320220175827616,
+            "pairwise_comparisons": 268331,
+            "prediction_summary": {
+              "mean": -0.03331078025597093,
+              "standard_deviation": 0.15342352302983764,
+              "minimum": -0.5130818486213684,
+              "maximum": 0.49688076972961426
+            }
+          },
+          "multitask_shared_trunk": {
+            "rows": 5663,
+            "mae": 0.8252182595548061,
+            "rmse": 1.1277557957517488,
+            "r2": 0.004508728882181567,
+            "spearman": 0.07612597537818346,
+            "pairwise_accuracy": 0.5296462205261412,
+            "pairwise_comparisons": 268331,
+            "prediction_summary": {
+              "mean": -0.09178213831701454,
+              "standard_deviation": 0.10822285306682351,
+              "minimum": -0.6060821588273878,
+              "maximum": 0.2646051151327964
+            }
+          }
+        },
+        "multitask_training": [
+          {
+            "seed": 17,
+            "training_loss": 0.27388392736988465,
+            "classification_loss": 0.3232012159224322,
+            "regression_loss": 0.5149506928011401,
+            "learned_task_weights": {
+              "classification": 2.1335415840148926,
+              "regression": 1.8681235313415527
+            },
+            "target_mean": -0.02222343924246656,
+            "target_standard_deviation": 1.1337947268759512
+          },
+          {
+            "seed": 29,
+            "training_loss": 0.29861483868039,
+            "classification_loss": 0.33414974044935997,
+            "regression_loss": 0.5137331098497188,
+            "learned_task_weights": {
+              "classification": 2.1021251678466797,
+              "regression": 1.8722131252288818
+            },
+            "target_mean": -0.02222343924246656,
+            "target_standard_deviation": 1.1337947268759512
+          },
+          {
+            "seed": 43,
+            "training_loss": 0.28893839478619154,
+            "classification_loss": 0.3293874241640813,
+            "regression_loss": 0.514467894988837,
+            "learned_task_weights": {
+              "classification": 2.1112685203552246,
+              "regression": 1.8691258430480957
+            },
+            "target_mean": -0.02222343924246656,
+            "target_standard_deviation": 1.1337947268759512
+          }
+        ]
+      },
+      {
+        "fold": 2,
+        "train_rows": 22698,
+        "test_rows": 5597,
+        "train_channels": 310,
+        "test_channels": 80,
+        "train_video_ids_sha256": "678e568c2d2372d00e396203fcafdb29e1101bb31a2f1b847d4c06d818dfb112",
+        "test_video_ids_sha256": "6545f202baecd6412605615cbdf4cceada80942d84d48b7407e23e71a4bae2ec",
+        "classification": {
+          "class_prior": {
+            "rows": 5597,
+            "accuracy": 0.24102197605860282,
+            "balanced_accuracy": 0.07692307692307693,
+            "macro_f1": 0.02987884560012403,
+            "weighted_f1": 0.0936189593155932,
+            "macro_ovr_roc_auc": 0.5,
+            "top_2_accuracy": 0.4155797748793997,
+            "log_loss": 2.2048259654110645,
+            "multiclass_brier": 0.8634568671407945,
+            "expected_calibration_error": 0.004789708898500611,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                307,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                116,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                386,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                175,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                101,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                253,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                977,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                130,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                745,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                16,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                644,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1349,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                398,
+                0
+              ]
+            ],
+            "per_class": {
+              "Film & Animation [1]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 307
+              },
+              "Autos & Vehicles [2]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 116
+              },
+              "Music [10]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 386
+              },
+              "Sports [17]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 175
+              },
+              "Travel & Events [19]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 101
+              },
+              "Gaming [20]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 253
+              },
+              "People & Blogs [22]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 977
+              },
+              "Comedy [23]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 130
+              },
+              "Entertainment [24]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 745
+              },
+              "News & Politics [25]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 16
+              },
+              "Howto & Style [26]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 644
+              },
+              "Education [27]": {
+                "precision": 0.24102197605860282,
+                "recall": 1.0,
+                "f1-score": 0.3884249928016124,
+                "support": 1349
+              },
+              "Science & Technology [28]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 398
+              }
+            }
+          },
+          "logistic_regression": {
+            "rows": 5597,
+            "accuracy": 0.458817223512596,
+            "balanced_accuracy": 0.532039369393826,
+            "macro_f1": 0.471916738533046,
+            "weighted_f1": 0.45280735746232165,
+            "macro_ovr_roc_auc": 0.8808608365572481,
+            "top_2_accuracy": 0.6678577809540825,
+            "log_loss": 1.8136238708370866,
+            "multiclass_brier": 0.7438397727000506,
+            "expected_calibration_error": 0.1904008015911609,
+            "confusion_matrix": [
+              [
+                171,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                3,
+                93,
+                1,
+                0,
+                32,
+                5
+              ],
+              [
+                0,
+                94,
+                0,
+                0,
+                0,
+                0,
+                0,
+                4,
+                3,
+                0,
+                15,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                344,
+                0,
+                0,
+                1,
+                4,
+                8,
+                20,
+                0,
+                2,
+                2,
+                3
+              ],
+              [
+                1,
+                2,
+                1,
+                98,
+                0,
+                0,
+                1,
+                30,
+                23,
+                18,
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                0,
+                0,
+                34,
+                0,
+                28,
+                1,
+                21,
+                0,
+                7,
+                5,
+                1
+              ],
+              [
+                13,
+                8,
+                1,
+                2,
+                1,
+                106,
+                25,
+                7,
+                12,
+                0,
+                5,
+                60,
+                13
+              ],
+              [
+                40,
+                6,
+                32,
+                3,
+                150,
+                7,
+                274,
+                17,
+                71,
+                10,
+                182,
+                134,
+                51
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                127,
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                72,
+                4,
+                3,
+                7,
+                80,
+                9,
+                195,
+                32,
+                172,
+                6,
+                77,
+                75,
+                13
+              ],
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                5,
+                1,
+                3,
+                0,
+                5,
+                0
+              ],
+              [
+                2,
+                3,
+                0,
+                6,
+                8,
+                5,
+                87,
+                3,
+                26,
+                9,
+                353,
+                116,
+                26
+              ],
+              [
+                146,
+                4,
+                6,
+                97,
+                17,
+                7,
+                137,
+                11,
+                49,
+                8,
+                153,
+                492,
+                222
+              ],
+              [
+                0,
+                2,
+                0,
+                7,
+                0,
+                7,
+                27,
+                19,
+                31,
+                0,
+                2,
+                3,
+                300
+              ]
+            ],
+            "per_class": {
+              "Film & Animation [1]": {
+                "precision": 0.38,
+                "recall": 0.5570032573289903,
+                "f1-score": 0.45178335535006603,
+                "support": 307
+              },
+              "Autos & Vehicles [2]": {
+                "precision": 0.746031746031746,
+                "recall": 0.8103448275862069,
+                "f1-score": 0.7768595041322314,
+                "support": 116
+              },
+              "Music [10]": {
+                "precision": 0.8865979381443299,
+                "recall": 0.8911917098445595,
+                "f1-score": 0.8888888888888888,
+                "support": 386
+              },
+              "Sports [17]": {
+                "precision": 0.44545454545454544,
+                "recall": 0.56,
+                "f1-score": 0.4962025316455696,
+                "support": 175
+              },
+              "Travel & Events [19]": {
+                "precision": 0.11724137931034483,
+                "recall": 0.33663366336633666,
+                "f1-score": 0.17391304347826086,
+                "support": 101
+              },
+              "Gaming [20]": {
+                "precision": 0.7464788732394366,
+                "recall": 0.4189723320158103,
+                "f1-score": 0.5367088607594936,
+                "support": 253
+              },
+              "People & Blogs [22]": {
+                "precision": 0.35128205128205126,
+                "recall": 0.2804503582395087,
+                "f1-score": 0.3118952760387023,
+                "support": 977
+              },
+              "Comedy [23]": {
+                "precision": 0.4756554307116105,
+                "recall": 0.9769230769230769,
+                "f1-score": 0.6397984886649875,
+                "support": 130
+              },
+              "Entertainment [24]": {
+                "precision": 0.32887189292543023,
+                "recall": 0.23087248322147652,
+                "f1-score": 0.27129337539432175,
+                "support": 745
+              },
+              "News & Politics [25]": {
+                "precision": 0.05357142857142857,
+                "recall": 0.1875,
+                "f1-score": 0.08333333333333333,
+                "support": 16
+              },
+              "Howto & Style [26]": {
+                "precision": 0.44291091593475534,
+                "recall": 0.5481366459627329,
+                "f1-score": 0.4899375433726579,
+                "support": 644
+              },
+              "Education [27]": {
+                "precision": 0.5324675324675324,
+                "recall": 0.3647146034099333,
+                "f1-score": 0.4329080510338759,
+                "support": 1349
+              },
+              "Science & Technology [28]": {
+                "precision": 0.47318611987381703,
+                "recall": 0.7537688442211056,
+                "f1-score": 0.5813953488372093,
+                "support": 398
+              }
+            }
+          },
+          "multitask_shared_trunk": {
+            "rows": 5597,
+            "accuracy": 0.5174200464534572,
+            "balanced_accuracy": 0.581181466448603,
+            "macro_f1": 0.5235956481586664,
+            "weighted_f1": 0.5119119327211965,
+            "macro_ovr_roc_auc": 0.9006574497006015,
+            "top_2_accuracy": 0.7032338752903341,
+            "log_loss": 1.764317928284154,
+            "multiclass_brier": 0.7042664524291661,
+            "expected_calibration_error": 0.21752077010737347,
+            "confusion_matrix": [
+              [
+                185,
+                0,
+                1,
+                0,
+                1,
+                0,
+                2,
+                1,
+                81,
+                0,
+                0,
+                32,
+                4
+              ],
+              [
+                0,
+                104,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                9,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                360,
+                0,
+                0,
+                1,
+                2,
+                5,
+                14,
+                0,
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                0,
+                123,
+                0,
+                1,
+                3,
+                30,
+                5,
+                10,
+                1,
+                0,
+                1
+              ],
+              [
+                2,
+                1,
+                2,
+                0,
+                43,
+                0,
+                27,
+                0,
+                16,
+                0,
+                3,
+                6,
+                1
+              ],
+              [
+                14,
+                1,
+                0,
+                3,
+                4,
+                96,
+                11,
+                11,
+                22,
+                0,
+                8,
+                76,
+                7
+              ],
+              [
+                51,
+                7,
+                30,
+                2,
+                146,
+                2,
+                409,
+                9,
+                64,
+                12,
+                141,
+                59,
+                45
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                127,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                83,
+                1,
+                4,
+                5,
+                96,
+                7,
+                141,
+                22,
+                207,
+                4,
+                77,
+                88,
+                10
+              ],
+              [
+                1,
+                3,
+                0,
+                1,
+                0,
+                1,
+                0,
+                2,
+                2,
+                2,
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                6,
+                2,
+                2,
+                58,
+                1,
+                13,
+                6,
+                384,
+                152,
+                16
+              ],
+              [
+                168,
+                0,
+                3,
+                98,
+                7,
+                2,
+                154,
+                5,
+                40,
+                4,
+                145,
+                525,
+                198
+              ],
+              [
+                0,
+                0,
+                2,
+                6,
+                0,
+                7,
+                13,
+                5,
+                31,
+                0,
+                1,
+                2,
+                331
+              ]
+            ],
+            "per_class": {
+              "Film & Animation [1]": {
+                "precision": 0.36489151873767256,
+                "recall": 0.6026058631921825,
+                "f1-score": 0.45454545454545453,
+                "support": 307
+              },
+              "Autos & Vehicles [2]": {
+                "precision": 0.859504132231405,
+                "recall": 0.896551724137931,
+                "f1-score": 0.8776371308016878,
+                "support": 116
+              },
+              "Music [10]": {
+                "precision": 0.8955223880597015,
+                "recall": 0.9326424870466321,
+                "f1-score": 0.9137055837563451,
+                "support": 386
+              },
+              "Sports [17]": {
+                "precision": 0.5040983606557377,
+                "recall": 0.7028571428571428,
+                "f1-score": 0.5871121718377088,
+                "support": 175
+              },
+              "Travel & Events [19]": {
+                "precision": 0.14381270903010032,
+                "recall": 0.42574257425742573,
+                "f1-score": 0.215,
+                "support": 101
+              },
+              "Gaming [20]": {
+                "precision": 0.8067226890756303,
+                "recall": 0.3794466403162055,
+                "f1-score": 0.5161290322580645,
+                "support": 253
+              },
+              "People & Blogs [22]": {
+                "precision": 0.4981729598051157,
+                "recall": 0.4186284544524053,
+                "f1-score": 0.4549499443826474,
+                "support": 977
+              },
+              "Comedy [23]": {
+                "precision": 0.5799086757990868,
+                "recall": 0.9769230769230769,
+                "f1-score": 0.7277936962750716,
+                "support": 130
+              },
+              "Entertainment [24]": {
+                "precision": 0.41818181818181815,
+                "recall": 0.2778523489932886,
+                "f1-score": 0.3338709677419355,
+                "support": 745
+              },
+              "News & Politics [25]": {
+                "precision": 0.05128205128205128,
+                "recall": 0.125,
+                "f1-score": 0.07272727272727272,
+                "support": 16
+              },
+              "Howto & Style [26]": {
+                "precision": 0.4987012987012987,
+                "recall": 0.5962732919254659,
+                "f1-score": 0.5431400282885431,
+                "support": 644
+              },
+              "Education [27]": {
+                "precision": 0.5561440677966102,
+                "recall": 0.38917716827279464,
+                "f1-score": 0.45791539467945924,
+                "support": 1349
+              },
+              "Science & Technology [28]": {
+                "precision": 0.5364667747163695,
+                "recall": 0.8316582914572864,
+                "f1-score": 0.6522167487684729,
+                "support": 398
+              }
+            }
+          }
+        },
+        "regression": {
+          "global_median": {
+            "rows": 5597,
+            "mae": 0.8580011928706882,
+            "rmse": 1.1735481705662871,
+            "r2": -0.0027328517876235026,
+            "spearman": null,
+            "pairwise_accuracy": 0.5,
+            "pairwise_comparisons": 268158,
+            "prediction_summary": {
+              "mean": -0.07751027393751224,
+              "standard_deviation": 1.3877787807814457e-17,
+              "minimum": -0.07751027393751225,
+              "maximum": -0.07751027393751225
+            }
+          },
+          "ridge_regression": {
+            "rows": 5597,
+            "mae": 0.8631729872678425,
+            "rmse": 1.1685177858881013,
+            "r2": 0.005845102365175325,
+            "spearman": 0.07123371455432588,
+            "pairwise_accuracy": 0.5265925312688788,
+            "pairwise_comparisons": 268158,
+            "prediction_summary": {
+              "mean": -0.004071347134236738,
+              "standard_deviation": 0.15875660744196426,
+              "minimum": -0.5367396473884583,
+              "maximum": 0.5983870625495911
+            }
+          },
+          "multitask_shared_trunk": {
+            "rows": 5597,
+            "mae": 0.8539135717471827,
+            "rmse": 1.1648251951867126,
+            "r2": 0.01211836044771819,
+            "spearman": 0.10632827210196276,
+            "pairwise_accuracy": 0.5430306013618836,
+            "pairwise_comparisons": 268158,
+            "prediction_summary": {
+              "mean": -0.06812477791655339,
+              "standard_deviation": 0.10354754662134506,
+              "minimum": -0.5402893833275083,
+              "maximum": 0.2607141636440098
+            }
+          }
+        },
+        "multitask_training": [
+          {
+            "seed": 17,
+            "training_loss": 0.27764497337199295,
+            "classification_loss": 0.32541591253340724,
+            "regression_loss": 0.5152022422636245,
+            "learned_task_weights": {
+              "classification": 2.1396734714508057,
+              "regression": 1.8636908531188965
+            },
+            "target_mean": -0.027357370650607754,
+            "target_standard_deviation": 1.1233193076759385
+          },
+          {
+            "seed": 29,
+            "training_loss": 0.2712835161599181,
+            "classification_loss": 0.3236621433033776,
+            "regression_loss": 0.514252487413473,
+            "learned_task_weights": {
+              "classification": 2.147848606109619,
+              "regression": 1.8685314655303955
+            },
+            "target_mean": -0.027357370650607754,
+            "target_standard_deviation": 1.1233193076759385
+          },
+          {
+            "seed": 43,
+            "training_loss": 0.2555398507804763,
+            "classification_loss": 0.3142614125317861,
+            "regression_loss": 0.5158117367723606,
+            "learned_task_weights": {
+              "classification": 2.140533685684204,
+              "regression": 1.8670719861984253
+            },
+            "target_mean": -0.027357370650607754,
+            "target_standard_deviation": 1.1233193076759385
+          }
+        ]
+      },
+      {
+        "fold": 3,
+        "train_rows": 22629,
+        "test_rows": 5666,
+        "train_channels": 313,
+        "test_channels": 77,
+        "train_video_ids_sha256": "7ff63c6c3718dd3cec2613b60ed4eea21dca9b8dbb6b6c65c08213cd10713f93",
+        "test_video_ids_sha256": "6bd12a051c06f1d624b7dee337bed5fee225bfa7712478d68f76f89b40a29c31",
+        "classification": {
+          "class_prior": {
+            "rows": 5666,
+            "accuracy": 0.2359689375220614,
+            "balanced_accuracy": 0.07692307692307693,
+            "macro_f1": 0.02937202737288415,
+            "weighted_f1": 0.09010151919662891,
+            "macro_ovr_roc_auc": 0.5,
+            "top_2_accuracy": 0.40557712672079066,
+            "log_loss": 2.228450831359444,
+            "multiclass_brier": 0.8675115797810213,
+            "expected_calibration_error": 0.001513938433570755,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                317,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                173,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                390,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                180,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                256,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                961,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                123,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                745,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                5,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                642,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1337,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                409,
+                0
+              ]
+            ],
+            "per_class": {
+              "Film & Animation [1]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 317
+              },
+              "Autos & Vehicles [2]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 173
+              },
+              "Music [10]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 390
+              },
+              "Sports [17]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 180
+              },
+              "Travel & Events [19]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 128
+              },
+              "Gaming [20]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 256
+              },
+              "People & Blogs [22]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 961
+              },
+              "Comedy [23]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 123
+              },
+              "Entertainment [24]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 745
+              },
+              "News & Politics [25]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 5
+              },
+              "Howto & Style [26]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 642
+              },
+              "Education [27]": {
+                "precision": 0.2359689375220614,
+                "recall": 1.0,
+                "f1-score": 0.3818363558474939,
+                "support": 1337
+              },
+              "Science & Technology [28]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 409
+              }
+            }
+          },
+          "logistic_regression": {
+            "rows": 5666,
+            "accuracy": 0.5038828097423226,
+            "balanced_accuracy": 0.5479131305830754,
+            "macro_f1": 0.48119569802788015,
+            "weighted_f1": 0.49682404925556967,
+            "macro_ovr_roc_auc": 0.8700263112427304,
+            "top_2_accuracy": 0.7437345570067067,
+            "log_loss": 1.6531095047317153,
+            "multiclass_brier": 0.6717593767147791,
+            "expected_calibration_error": 0.1602094045583971,
+            "confusion_matrix": [
+              [
+                252,
+                0,
+                6,
+                0,
+                1,
+                4,
+                1,
+                0,
+                43,
+                1,
+                0,
+                9,
+                0
+              ],
+              [
+                0,
+                141,
+                0,
+                0,
+                0,
+                3,
+                6,
+                0,
+                19,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                375,
+                0,
+                1,
+                0,
+                3,
+                1,
+                6,
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                148,
+                0,
+                0,
+                8,
+                0,
+                1,
+                1,
+                1,
+                20,
+                1
+              ],
+              [
+                0,
+                9,
+                0,
+                4,
+                74,
+                2,
+                22,
+                1,
+                12,
+                1,
+                1,
+                2,
+                0
+              ],
+              [
+                2,
+                0,
+                3,
+                5,
+                0,
+                195,
+                26,
+                0,
+                22,
+                0,
+                0,
+                2,
+                1
+              ],
+              [
+                23,
+                3,
+                69,
+                64,
+                43,
+                12,
+                342,
+                13,
+                41,
+                4,
+                86,
+                134,
+                127
+              ],
+              [
+                2,
+                2,
+                0,
+                3,
+                9,
+                7,
+                39,
+                5,
+                16,
+                0,
+                9,
+                14,
+                17
+              ],
+              [
+                261,
+                14,
+                4,
+                11,
+                20,
+                38,
+                82,
+                20,
+                180,
+                5,
+                59,
+                41,
+                10
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                2,
+                0,
+                2,
+                0
+              ],
+              [
+                16,
+                0,
+                4,
+                40,
+                11,
+                2,
+                273,
+                0,
+                15,
+                0,
+                271,
+                7,
+                3
+              ],
+              [
+                75,
+                0,
+                11,
+                48,
+                25,
+                18,
+                103,
+                29,
+                199,
+                18,
+                26,
+                706,
+                79
+              ],
+              [
+                3,
+                0,
+                0,
+                1,
+                6,
+                0,
+                62,
+                0,
+                25,
+                2,
+                46,
+                100,
+                164
+              ]
+            ],
+            "per_class": {
+              "Film & Animation [1]": {
+                "precision": 0.3968503937007874,
+                "recall": 0.7949526813880127,
+                "f1-score": 0.5294117647058824,
+                "support": 317
+              },
+              "Autos & Vehicles [2]": {
+                "precision": 0.834319526627219,
+                "recall": 0.815028901734104,
+                "f1-score": 0.8245614035087719,
+                "support": 173
+              },
+              "Music [10]": {
+                "precision": 0.7944915254237288,
+                "recall": 0.9615384615384616,
+                "f1-score": 0.8700696055684455,
+                "support": 390
+              },
+              "Sports [17]": {
+                "precision": 0.4567901234567901,
+                "recall": 0.8222222222222222,
+                "f1-score": 0.5873015873015873,
+                "support": 180
+              },
+              "Travel & Events [19]": {
+                "precision": 0.3894736842105263,
+                "recall": 0.578125,
+                "f1-score": 0.46540880503144655,
+                "support": 128
+              },
+              "Gaming [20]": {
+                "precision": 0.693950177935943,
+                "recall": 0.76171875,
+                "f1-score": 0.7262569832402235,
+                "support": 256
+              },
+              "People & Blogs [22]": {
+                "precision": 0.3536711478800414,
+                "recall": 0.3558792924037461,
+                "f1-score": 0.35477178423236516,
+                "support": 961
+              },
+              "Comedy [23]": {
+                "precision": 0.07246376811594203,
+                "recall": 0.04065040650406504,
+                "f1-score": 0.052083333333333336,
+                "support": 123
+              },
+              "Entertainment [24]": {
+                "precision": 0.3103448275862069,
+                "recall": 0.24161073825503357,
+                "f1-score": 0.27169811320754716,
+                "support": 745
+              },
+              "News & Politics [25]": {
+                "precision": 0.058823529411764705,
+                "recall": 0.4,
+                "f1-score": 0.10256410256410256,
+                "support": 5
+              },
+              "Howto & Style [26]": {
+                "precision": 0.5376984126984127,
+                "recall": 0.4221183800623053,
+                "f1-score": 0.47294938917975565,
+                "support": 642
+              },
+              "Education [27]": {
+                "precision": 0.6801541425818882,
+                "recall": 0.5280478683620045,
+                "f1-score": 0.5945263157894737,
+                "support": 1337
+              },
+              "Science & Technology [28]": {
+                "precision": 0.40694789081885857,
+                "recall": 0.40097799511002447,
+                "f1-score": 0.4039408866995074,
+                "support": 409
+              }
+            }
+          },
+          "multitask_shared_trunk": {
+            "rows": 5666,
+            "accuracy": 0.5381221320155313,
+            "balanced_accuracy": 0.5336376024516806,
+            "macro_f1": 0.5014034923655287,
+            "weighted_f1": 0.5345881719082465,
+            "macro_ovr_roc_auc": 0.8892641106216084,
+            "top_2_accuracy": 0.7725026473702788,
+            "log_loss": 1.5854193758607211,
+            "multiclass_brier": 0.6495910046868006,
+            "expected_calibration_error": 0.18784998260657615,
+            "confusion_matrix": [
+              [
+                211,
+                0,
+                5,
+                0,
+                0,
+                1,
+                1,
+                2,
+                84,
+                1,
+                0,
+                10,
+                2
+              ],
+              [
+                0,
+                146,
+                0,
+                0,
+                0,
+                3,
+                2,
+                0,
+                17,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                385,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                172,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                7,
+                0
+              ],
+              [
+                1,
+                4,
+                0,
+                1,
+                51,
+                0,
+                47,
+                1,
+                16,
+                0,
+                4,
+                2,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                0,
+                0,
+                213,
+                12,
+                0,
+                21,
+                0,
+                0,
+                2,
+                6
+              ],
+              [
+                17,
+                0,
+                68,
+                62,
+                19,
+                7,
+                447,
+                12,
+                42,
+                4,
+                64,
+                94,
+                125
+              ],
+              [
+                1,
+                2,
+                1,
+                3,
+                6,
+                9,
+                31,
+                5,
+                29,
+                0,
+                4,
+                9,
+                23
+              ],
+              [
+                246,
+                14,
+                4,
+                6,
+                13,
+                27,
+                96,
+                13,
+                234,
+                2,
+                36,
+                44,
+                10
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                4,
+                0
+              ],
+              [
+                3,
+                0,
+                0,
+                40,
+                8,
+                1,
+                271,
+                1,
+                8,
+                0,
+                279,
+                31,
+                0
+              ],
+              [
+                77,
+                0,
+                13,
+                48,
+                12,
+                9,
+                128,
+                27,
+                187,
+                6,
+                12,
+                716,
+                102
+              ],
+              [
+                10,
+                1,
+                0,
+                2,
+                4,
+                0,
+                89,
+                1,
+                6,
+                0,
+                13,
+                93,
+                190
+              ]
+            ],
+            "per_class": {
+              "Film & Animation [1]": {
+                "precision": 0.37082601054481545,
+                "recall": 0.6656151419558359,
+                "f1-score": 0.4762979683972912,
+                "support": 317
+              },
+              "Autos & Vehicles [2]": {
+                "precision": 0.874251497005988,
+                "recall": 0.8439306358381503,
+                "f1-score": 0.8588235294117647,
+                "support": 173
+              },
+              "Music [10]": {
+                "precision": 0.8071278825995807,
+                "recall": 0.9871794871794872,
+                "f1-score": 0.8881199538638985,
+                "support": 390
+              },
+              "Sports [17]": {
+                "precision": 0.5149700598802395,
+                "recall": 0.9555555555555556,
+                "f1-score": 0.669260700389105,
+                "support": 180
+              },
+              "Travel & Events [19]": {
+                "precision": 0.45132743362831856,
+                "recall": 0.3984375,
+                "f1-score": 0.42323651452282157,
+                "support": 128
+              },
+              "Gaming [20]": {
+                "precision": 0.7888888888888889,
+                "recall": 0.83203125,
+                "f1-score": 0.8098859315589354,
+                "support": 256
+              },
+              "People & Blogs [22]": {
+                "precision": 0.39768683274021355,
+                "recall": 0.46514047866805414,
+                "f1-score": 0.4287769784172662,
+                "support": 961
+              },
+              "Comedy [23]": {
+                "precision": 0.08064516129032258,
+                "recall": 0.04065040650406504,
+                "f1-score": 0.05405405405405406,
+                "support": 123
+              },
+              "Entertainment [24]": {
+                "precision": 0.3611111111111111,
+                "recall": 0.31409395973154364,
+                "f1-score": 0.33596554199569273,
+                "support": 745
+              },
+              "News & Politics [25]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 5
+              },
+              "Howto & Style [26]": {
+                "precision": 0.6674641148325359,
+                "recall": 0.43457943925233644,
+                "f1-score": 0.5264150943396226,
+                "support": 642
+              },
+              "Education [27]": {
+                "precision": 0.7075098814229249,
+                "recall": 0.5355272999252056,
+                "f1-score": 0.6096211153682418,
+                "support": 1337
+              },
+              "Science & Technology [28]": {
+                "precision": 0.4139433551198257,
+                "recall": 0.46454767726161367,
+                "f1-score": 0.4377880184331797,
+                "support": 409
+              }
+            }
+          }
+        },
+        "regression": {
+          "global_median": {
+            "rows": 5666,
+            "mae": 0.8193234731291017,
+            "rmse": 1.1331900031874664,
+            "r2": -0.0024938913556507014,
+            "spearman": null,
+            "pairwise_accuracy": 0.5,
+            "pairwise_comparisons": 268851,
+            "prediction_summary": {
+              "mean": -0.08150875627434864,
+              "standard_deviation": 1.3877787807814457e-17,
+              "minimum": -0.08150875627434866,
+              "maximum": -0.08150875627434866
+            }
+          },
+          "ridge_regression": {
+            "rows": 5666,
+            "mae": 0.8260316591007976,
+            "rmse": 1.1349286684976008,
+            "r2": -0.005572525124472705,
+            "spearman": 0.04305919449884214,
+            "pairwise_accuracy": 0.5188487303376219,
+            "pairwise_comparisons": 268851,
+            "prediction_summary": {
+              "mean": -0.020064572460142035,
+              "standard_deviation": 0.1627117241699035,
+              "minimum": -0.6126592755317688,
+              "maximum": 0.7580039501190186
+            }
+          },
+          "multitask_shared_trunk": {
+            "rows": 5666,
+            "mae": 0.8178107825028909,
+            "rmse": 1.1321180094364225,
+            "r2": -0.0005980771174649568,
+            "spearman": 0.06484410847188932,
+            "pairwise_accuracy": 0.5281438417562144,
+            "pairwise_comparisons": 268851,
+            "prediction_summary": {
+              "mean": -0.0861985627874509,
+              "standard_deviation": 0.11709254847438319,
+              "minimum": -0.7515258121965767,
+              "maximum": 0.22603108658556348
+            }
+          }
+        },
+        "multitask_training": [
+          {
+            "seed": 17,
+            "training_loss": 0.26239950890842195,
+            "classification_loss": 0.31584487243360115,
+            "regression_loss": 0.5170542054588498,
+            "learned_task_weights": {
+              "classification": 2.134039878845215,
+              "regression": 1.8593143224716187
+            },
+            "target_mean": -0.025201816377445608,
+            "target_standard_deviation": 1.133446245434871
+          },
+          {
+            "seed": 29,
+            "training_loss": 0.27658838326312857,
+            "classification_loss": 0.3229751255834217,
+            "regression_loss": 0.5165198670342216,
+            "learned_task_weights": {
+              "classification": 2.130279064178467,
+              "regression": 1.8639020919799805
+            },
+            "target_mean": -0.025201816377445608,
+            "target_standard_deviation": 1.133446245434871
+          },
+          {
+            "seed": 43,
+            "training_loss": 0.2644996210511951,
+            "classification_loss": 0.32027486152905793,
+            "regression_loss": 0.5135734942320871,
+            "learned_task_weights": {
+              "classification": 2.1365694999694824,
+              "regression": 1.869994878768921
+            },
+            "target_mean": -0.025201816377445608,
+            "target_standard_deviation": 1.133446245434871
+          }
+        ]
+      },
+      {
+        "fold": 4,
+        "train_rows": 22607,
+        "test_rows": 5688,
+        "train_channels": 314,
+        "test_channels": 76,
+        "train_video_ids_sha256": "1275fbb15febbabb8111d12a795b1f767eb75cdfa03f2056828846912a611562",
+        "test_video_ids_sha256": "42afc5a0c5681836fe281a5265874d5cf018567dfea01caee5ff73d0c25e9d2e",
+        "classification": {
+          "class_prior": {
+            "rows": 5688,
+            "accuracy": 0.23558368495077356,
+            "balanced_accuracy": 0.07692307692307693,
+            "macro_f1": 0.0293332165842126,
+            "weighted_f1": 0.08983555430678332,
+            "macro_ovr_roc_auc": 0.5,
+            "top_2_accuracy": 0.4050632911392405,
+            "log_loss": 2.2428486889595254,
+            "multiclass_brier": 0.8682242996054159,
+            "expected_calibration_error": 0.001997595183698103,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                328,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                125,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                393,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                179,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                124,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                249,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                964,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                129,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                744,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                63,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                643,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1340,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                407,
+                0
+              ]
+            ],
+            "per_class": {
+              "Film & Animation [1]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 328
+              },
+              "Autos & Vehicles [2]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 125
+              },
+              "Music [10]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 393
+              },
+              "Sports [17]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 179
+              },
+              "Travel & Events [19]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 124
+              },
+              "Gaming [20]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 249
+              },
+              "People & Blogs [22]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 964
+              },
+              "Comedy [23]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 129
+              },
+              "Entertainment [24]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 744
+              },
+              "News & Politics [25]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 63
+              },
+              "Howto & Style [26]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 643
+              },
+              "Education [27]": {
+                "precision": 0.23558368495077356,
+                "recall": 1.0,
+                "f1-score": 0.3813318155947638,
+                "support": 1340
+              },
+              "Science & Technology [28]": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 407
+              }
+            }
+          },
+          "logistic_regression": {
+            "rows": 5688,
+            "accuracy": 0.4757383966244726,
+            "balanced_accuracy": 0.5318924229461252,
+            "macro_f1": 0.4903622230049848,
+            "weighted_f1": 0.47782930447781513,
+            "macro_ovr_roc_auc": 0.8870781965412813,
+            "top_2_accuracy": 0.7139592123769339,
+            "log_loss": 1.6917113744570966,
+            "multiclass_brier": 0.7175939753568938,
+            "expected_calibration_error": 0.17459090045194833,
+            "confusion_matrix": [
+              [
+                185,
+                0,
+                1,
+                0,
+                3,
+                15,
+                5,
+                11,
+                73,
+                0,
+                15,
+                17,
+                3
+              ],
+              [
+                0,
+                120,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                334,
+                0,
+                0,
+                1,
+                5,
+                36,
+                3,
+                1,
+                0,
+                10,
+                3
+              ],
+              [
+                0,
+                1,
+                0,
+                125,
+                3,
+                0,
+                5,
+                0,
+                22,
+                3,
+                4,
+                15,
+                1
+              ],
+              [
+                0,
+                1,
+                1,
+                4,
+                76,
+                0,
+                13,
+                0,
+                27,
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                9,
+                0,
+                1,
+                5,
+                2,
+                65,
+                32,
+                4,
+                71,
+                1,
+                56,
+                1,
+                2
+              ],
+              [
+                7,
+                14,
+                7,
+                12,
+                226,
+                45,
+                309,
+                22,
+                103,
+                3,
+                108,
+                92,
+                16
+              ],
+              [
+                1,
+                0,
+                2,
+                0,
+                0,
+                1,
+                0,
+                79,
+                40,
+                0,
+                0,
+                6,
+                0
+              ],
+              [
+                158,
+                0,
+                4,
+                2,
+                27,
+                2,
+                47,
+                68,
+                159,
+                0,
+                23,
+                138,
+                116
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                1,
+                0,
+                8,
+                0,
+                44,
+                8
+              ],
+              [
+                3,
+                4,
+                2,
+                2,
+                6,
+                2,
+                166,
+                1,
+                40,
+                3,
+                400,
+                11,
+                3
+              ],
+              [
+                347,
+                0,
+                0,
+                4,
+                11,
+                15,
+                103,
+                19,
+                51,
+                5,
+                103,
+                588,
+                94
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                4,
+                3,
+                44,
+                40,
+                4,
+                2,
+                23,
+                27,
+                258
+              ]
+            ],
+            "per_class": {
+              "Film & Animation [1]": {
+                "precision": 0.26019690576652604,
+                "recall": 0.5640243902439024,
+                "f1-score": 0.35611164581328203,
+                "support": 328
+              },
+              "Autos & Vehicles [2]": {
+                "precision": 0.851063829787234,
+                "recall": 0.96,
+                "f1-score": 0.9022556390977443,
+                "support": 125
+              },
+              "Music [10]": {
+                "precision": 0.9488636363636364,
+                "recall": 0.8498727735368957,
+                "f1-score": 0.8966442953020134,
+                "support": 393
+              },
+              "Sports [17]": {
+                "precision": 0.8116883116883117,
+                "recall": 0.6983240223463687,
+                "f1-score": 0.7507507507507507,
+                "support": 179
+              },
+              "Travel & Events [19]": {
+                "precision": 0.2122905027932961,
+                "recall": 0.6129032258064516,
+                "f1-score": 0.3153526970954357,
+                "support": 124
+              },
+              "Gaming [20]": {
+                "precision": 0.436241610738255,
+                "recall": 0.26104417670682734,
+                "f1-score": 0.32663316582914576,
+                "support": 249
+              },
+              "People & Blogs [22]": {
+                "precision": 0.42270861833105333,
+                "recall": 0.32053941908713696,
+                "f1-score": 0.36460176991150445,
+                "support": 964
+              },
+              "Comedy [23]": {
+                "precision": 0.28113879003558717,
+                "recall": 0.6124031007751938,
+                "f1-score": 0.3853658536585366,
+                "support": 129
+              },
+              "Entertainment [24]": {
+                "precision": 0.26677852348993286,
+                "recall": 0.21370967741935484,
+                "f1-score": 0.2373134328358209,
+                "support": 744
+              },
+              "News & Politics [25]": {
+                "precision": 0.3076923076923077,
+                "recall": 0.12698412698412698,
+                "f1-score": 0.1797752808988764,
+                "support": 63
+              },
+              "Howto & Style [26]": {
+                "precision": 0.5449591280653951,
+                "recall": 0.6220839813374806,
+                "f1-score": 0.5809731299927379,
+                "support": 643
+              },
+              "Education [27]": {
+                "precision": 0.6195995785036881,
+                "recall": 0.4388059701492537,
+                "f1-score": 0.5137614678899083,
+                "support": 1340
+              },
+              "Science & Technology [28]": {
+                "precision": 0.5098814229249012,
+                "recall": 0.6339066339066339,
+                "f1-score": 0.5651697699890471,
+                "support": 407
+              }
+            }
+          },
+          "multitask_shared_trunk": {
+            "rows": 5688,
+            "accuracy": 0.539381153305204,
+            "balanced_accuracy": 0.5932095568010566,
+            "macro_f1": 0.5847971020159928,
+            "weighted_f1": 0.5429047459041471,
+            "macro_ovr_roc_auc": 0.9034666052460666,
+            "top_2_accuracy": 0.7659985935302391,
+            "log_loss": 1.5689226167681514,
+            "multiclass_brier": 0.6618602397017742,
+            "expected_calibration_error": 0.18905091835532056,
+            "confusion_matrix": [
+              [
+                182,
+                0,
+                1,
+                0,
+                3,
+                8,
+                11,
+                1,
+                100,
+                0,
+                9,
+                12,
+                1
+              ],
+              [
+                0,
+                123,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                371,
+                0,
+                0,
+                0,
+                11,
+                3,
+                2,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                154,
+                4,
+                1,
+                0,
+                0,
+                11,
+                1,
+                1,
+                7,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                57,
+                0,
+                28,
+                0,
+                35,
+                0,
+                0,
+                2,
+                1
+              ],
+              [
+                11,
+                0,
+                2,
+                4,
+                0,
+                95,
+                23,
+                2,
+                34,
+                0,
+                74,
+                3,
+                1
+              ],
+              [
+                6,
+                5,
+                7,
+                5,
+                197,
+                36,
+                375,
+                12,
+                90,
+                1,
+                110,
+                115,
+                5
+              ],
+              [
+                1,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                76,
+                47,
+                0,
+                0,
+                4,
+                0
+              ],
+              [
+                151,
+                0,
+                6,
+                2,
+                25,
+                2,
+                48,
+                27,
+                186,
+                0,
+                28,
+                161,
+                108
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                33,
+                4,
+                24,
+                1
+              ],
+              [
+                3,
+                1,
+                6,
+                1,
+                4,
+                0,
+                125,
+                1,
+                43,
+                1,
+                440,
+                13,
+                5
+              ],
+              [
+                303,
+                0,
+                0,
+                3,
+                7,
+                10,
+                118,
+                10,
+                27,
+                0,
+                50,
+                764,
+                48
+              ],
+              [
+                3,
+                0,
+                0,
+                3,
+                1,
+                1,
+                79,
+                4,
+                2,
+                1,
+                23,
+                78,
+                212
+              ]
+            ],
+            "per_class": {
+              "Film & Animation [1]": {
+                "precision": 0.27575757575757576,
+                "recall": 0.5548780487804879,
+                "f1-score": 0.3684210526315789,
+                "support": 328
+              },
+              "Autos & Vehicles [2]": {
+                "precision": 0.9534883720930233,
+                "recall": 0.984,
+                "f1-score": 0.968503937007874,
+                "support": 125
+              },
+              "Music [10]": {
+                "precision": 0.9416243654822335,
+                "recall": 0.9440203562340967,
+                "f1-score": 0.9428208386277002,
+                "support": 393
+              },
+              "Sports [17]": {
+                "precision": 0.8901734104046243,
+                "recall": 0.8603351955307262,
+                "f1-score": 0.875,
+                "support": 179
+              },
+              "Travel & Events [19]": {
+                "precision": 0.1912751677852349,
+                "recall": 0.4596774193548387,
+                "f1-score": 0.27014218009478674,
+                "support": 124
+              },
+              "Gaming [20]": {
+                "precision": 0.6209150326797386,
+                "recall": 0.3815261044176707,
+                "f1-score": 0.472636815920398,
+                "support": 249
+              },
+              "People & Blogs [22]": {
+                "precision": 0.45843520782396086,
+                "recall": 0.38900414937759337,
+                "f1-score": 0.4208754208754209,
+                "support": 964
+              },
+              "Comedy [23]": {
+                "precision": 0.5547445255474452,
+                "recall": 0.5891472868217055,
+                "f1-score": 0.5714285714285714,
+                "support": 129
+              },
+              "Entertainment [24]": {
+                "precision": 0.3217993079584775,
+                "recall": 0.25,
+                "f1-score": 0.2813918305597579,
+                "support": 744
+              },
+              "News & Politics [25]": {
+                "precision": 0.868421052631579,
+                "recall": 0.5238095238095238,
+                "f1-score": 0.6534653465346535,
+                "support": 63
+              },
+              "Howto & Style [26]": {
+                "precision": 0.5945945945945946,
+                "recall": 0.6842923794712286,
+                "f1-score": 0.6362979031091829,
+                "support": 643
+              },
+              "Education [27]": {
+                "precision": 0.6436394271272114,
+                "recall": 0.5701492537313433,
+                "f1-score": 0.6046695686584883,
+                "support": 1340
+              },
+              "Science & Technology [28]": {
+                "precision": 0.5535248041775457,
+                "recall": 0.5208845208845209,
+                "f1-score": 0.5367088607594936,
+                "support": 407
+              }
+            }
+          }
+        },
+        "regression": {
+          "global_median": {
+            "rows": 5688,
+            "mae": 0.7846956165892406,
+            "rmse": 1.0816057617530075,
+            "r2": -0.003729118007946175,
+            "spearman": null,
+            "pairwise_accuracy": 0.5,
+            "pairwise_comparisons": 269454,
+            "prediction_summary": {
+              "mean": -0.08188874546898839,
+              "standard_deviation": 2.7755575615628914e-17,
+              "minimum": -0.08188874546898836,
+              "maximum": -0.08188874546898836
+            }
+          },
+          "ridge_regression": {
+            "rows": 5688,
+            "mae": 0.7931662580167733,
+            "rmse": 1.0858289445687097,
+            "r2": -0.011582639635161707,
+            "spearman": 0.041654486044062446,
+            "pairwise_accuracy": 0.5298529619155774,
+            "pairwise_comparisons": 269454,
+            "prediction_summary": {
+              "mean": -0.03453520484548324,
+              "standard_deviation": 0.1824788180887065,
+              "minimum": -0.6901353597640991,
+              "maximum": 0.6721907258033752
+            }
+          },
+          "multitask_shared_trunk": {
+            "rows": 5688,
+            "mae": 0.7825342090336257,
+            "rmse": 1.0821161010916138,
+            "r2": -0.004676530307831328,
+            "spearman": 0.07375901156248219,
+            "pairwise_accuracy": 0.5311555961314361,
+            "pairwise_comparisons": 269454,
+            "prediction_summary": {
+              "mean": -0.11880353220101582,
+              "standard_deviation": 0.115727466787194,
+              "minimum": -0.6315530244214952,
+              "maximum": 0.20986646073655021
+            }
+          }
+        },
+        "multitask_training": [
+          {
+            "seed": 17,
+            "training_loss": 0.30787988914110165,
+            "classification_loss": 0.33678197751037003,
+            "regression_loss": 0.5156963161968271,
+            "learned_task_weights": {
+              "classification": 2.1041152477264404,
+              "regression": 1.864035725593567
+            },
+            "target_mean": -0.027473319059359114,
+            "target_standard_deviation": 1.146173019418506
+          },
+          {
+            "seed": 29,
+            "training_loss": 0.30320534522558623,
+            "classification_loss": 0.3337939531408597,
+            "regression_loss": 0.5172884734511012,
+            "learned_task_weights": {
+              "classification": 2.1118721961975098,
+              "regression": 1.8626692295074463
+            },
+            "target_mean": -0.027473319059359114,
+            "target_standard_deviation": 1.146173019418506
+          },
+          {
+            "seed": 43,
+            "training_loss": 0.30839850193639917,
+            "classification_loss": 0.33665748381438565,
+            "regression_loss": 0.5146377315703479,
+            "learned_task_weights": {
+              "classification": 2.083669662475586,
+              "regression": 1.871131420135498
+            },
+            "target_mean": -0.027473319059359114,
+            "target_standard_deviation": 1.146173019418506
+          }
+        ]
+      }
+    ]
+  },
+  "results": {
+    "classification": {
+      "class_prior": {
+        "rows": 28295,
+        "accuracy": 0.23717971373034105,
+        "balanced_accuracy": 0.07692307692307693,
+        "macro_f1": 0.029493845011184898,
+        "weighted_f1": 0.09093944231527845,
+        "macro_ovr_roc_auc": 0.4716701760453239,
+        "top_2_accuracy": 0.40745714790599047,
+        "log_loss": 2.230189280017969,
+        "multiclass_brier": 0.8667497030914912,
+        "expected_calibration_error": 3.155925084430411e-06,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1602,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            698,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1942,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            885,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            563,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1248,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4818,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            627,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3748,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            197,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3217,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6711,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2039,
+            0
+          ]
+        ],
+        "per_class": {
+          "Film & Animation [1]": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1602
+          },
+          "Autos & Vehicles [2]": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 698
+          },
+          "Music [10]": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1942
+          },
+          "Sports [17]": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 885
+          },
+          "Travel & Events [19]": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 563
+          },
+          "Gaming [20]": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1248
+          },
+          "People & Blogs [22]": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 4818
+          },
+          "Comedy [23]": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 627
+          },
+          "Entertainment [24]": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 3748
+          },
+          "News & Politics [25]": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 197
+          },
+          "Howto & Style [26]": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 3217
+          },
+          "Education [27]": {
+            "precision": 0.23717971373034105,
+            "recall": 1.0,
+            "f1-score": 0.38341998514540365,
+            "support": 6711
+          },
+          "Science & Technology [28]": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2039
+          }
+        }
+      },
+      "logistic_regression": {
+        "rows": 28295,
+        "accuracy": 0.48542145255345465,
+        "balanced_accuracy": 0.5602741430369086,
+        "macro_f1": 0.5006323228728936,
+        "weighted_f1": 0.48207180811945943,
+        "macro_ovr_roc_auc": 0.8832079741506502,
+        "top_2_accuracy": 0.7119985863226719,
+        "log_loss": 1.700397720205892,
+        "multiclass_brier": 0.7081777835678577,
+        "expected_calibration_error": 0.1813696513133062,
+        "confusion_matrix": [
+          [
+            898,
+            0,
+            11,
+            1,
+            6,
+            36,
+            21,
+            19,
+            332,
+            10,
+            22,
+            220,
+            26
+          ],
+          [
+            0,
+            571,
+            1,
+            0,
+            2,
+            7,
+            10,
+            22,
+            44,
+            3,
+            38,
+            0,
+            0
+          ],
+          [
+            14,
+            0,
+            1734,
+            0,
+            1,
+            8,
+            16,
+            67,
+            65,
+            1,
+            3,
+            25,
+            8
+          ],
+          [
+            2,
+            3,
+            1,
+            653,
+            4,
+            0,
+            26,
+            37,
+            49,
+            23,
+            24,
+            55,
+            8
+          ],
+          [
+            2,
+            12,
+            1,
+            8,
+            251,
+            3,
+            137,
+            9,
+            80,
+            1,
+            38,
+            16,
+            5
+          ],
+          [
+            27,
+            9,
+            5,
+            12,
+            4,
+            759,
+            91,
+            14,
+            163,
+            1,
+            61,
+            83,
+            19
+          ],
+          [
+            75,
+            53,
+            114,
+            93,
+            500,
+            111,
+            1322,
+            69,
+            288,
+            39,
+            1156,
+            533,
+            465
+          ],
+          [
+            10,
+            5,
+            7,
+            6,
+            10,
+            12,
+            46,
+            369,
+            106,
+            6,
+            10,
+            23,
+            17
+          ],
+          [
+            810,
+            100,
+            81,
+            105,
+            206,
+            107,
+            444,
+            235,
+            921,
+            20,
+            188,
+            324,
+            207
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            6,
+            6,
+            8,
+            110,
+            0,
+            55,
+            8
+          ],
+          [
+            27,
+            151,
+            6,
+            50,
+            51,
+            58,
+            754,
+            22,
+            133,
+            22,
+            1619,
+            204,
+            120
+          ],
+          [
+            658,
+            5,
+            25,
+            161,
+            99,
+            86,
+            474,
+            115,
+            448,
+            159,
+            400,
+            3429,
+            652
+          ],
+          [
+            21,
+            5,
+            4,
+            12,
+            11,
+            15,
+            177,
+            70,
+            105,
+            9,
+            98,
+            413,
+            1099
+          ]
+        ],
+        "per_class": {
+          "Film & Animation [1]": {
+            "precision": 0.35284872298624753,
+            "recall": 0.5605493133583022,
+            "f1-score": 0.43308415722208826,
+            "support": 1602
+          },
+          "Autos & Vehicles [2]": {
+            "precision": 0.6240437158469946,
+            "recall": 0.8180515759312321,
+            "f1-score": 0.707997520148791,
+            "support": 698
+          },
+          "Music [10]": {
+            "precision": 0.871356783919598,
+            "recall": 0.8928939237899073,
+            "f1-score": 0.8819938962360122,
+            "support": 1942
+          },
+          "Sports [17]": {
+            "precision": 0.5930971843778383,
+            "recall": 0.7378531073446327,
+            "f1-score": 0.6576032225579054,
+            "support": 885
+          },
+          "Travel & Events [19]": {
+            "precision": 0.21902268760907503,
+            "recall": 0.44582593250444047,
+            "f1-score": 0.29373902867173785,
+            "support": 563
+          },
+          "Gaming [20]": {
+            "precision": 0.6309226932668329,
+            "recall": 0.6081730769230769,
+            "f1-score": 0.6193390452876377,
+            "support": 1248
+          },
+          "People & Blogs [22]": {
+            "precision": 0.37514188422247446,
+            "recall": 0.27438771274387713,
+            "f1-score": 0.31695037161352196,
+            "support": 4818
+          },
+          "Comedy [23]": {
+            "precision": 0.35009487666034156,
+            "recall": 0.5885167464114832,
+            "f1-score": 0.43902439024390244,
+            "support": 627
+          },
+          "Entertainment [24]": {
+            "precision": 0.3358862144420131,
+            "recall": 0.24573105656350053,
+            "f1-score": 0.28382126348228043,
+            "support": 3748
+          },
+          "News & Politics [25]": {
+            "precision": 0.2722772277227723,
+            "recall": 0.5583756345177665,
+            "f1-score": 0.36605657237936773,
+            "support": 197
+          },
+          "Howto & Style [26]": {
+            "precision": 0.44271260596117035,
+            "recall": 0.5032639104755984,
+            "f1-score": 0.47105033459412277,
+            "support": 3217
+          },
+          "Education [27]": {
+            "precision": 0.6373605947955391,
+            "recall": 0.510952168082253,
+            "f1-score": 0.567198742866595,
+            "support": 6711
+          },
+          "Science & Technology [28]": {
+            "precision": 0.4172361427486712,
+            "recall": 0.538989700833742,
+            "f1-score": 0.47036165204365504,
+            "support": 2039
+          }
+        }
+      },
+      "multitask_shared_trunk": {
+        "rows": 28295,
+        "accuracy": 0.5352889203039406,
+        "balanced_accuracy": 0.6112839957600917,
+        "macro_f1": 0.5638765395895465,
+        "weighted_f1": 0.5309024616073802,
+        "macro_ovr_roc_auc": 0.898552021530347,
+        "top_2_accuracy": 0.747905990457678,
+        "log_loss": 1.6657440040317373,
+        "multiclass_brier": 0.6732887140647481,
+        "expected_calibration_error": 0.2011824414408369,
+        "confusion_matrix": [
+          [
+            897,
+            0,
+            10,
+            0,
+            4,
+            15,
+            19,
+            4,
+            353,
+            3,
+            15,
+            259,
+            23
+          ],
+          [
+            0,
+            618,
+            1,
+            2,
+            7,
+            5,
+            7,
+            8,
+            22,
+            0,
+            25,
+            1,
+            2
+          ],
+          [
+            10,
+            0,
+            1837,
+            0,
+            1,
+            5,
+            15,
+            12,
+            41,
+            1,
+            2,
+            15,
+            3
+          ],
+          [
+            2,
+            0,
+            0,
+            766,
+            4,
+            2,
+            6,
+            37,
+            18,
+            11,
+            6,
+            25,
+            8
+          ],
+          [
+            3,
+            5,
+            2,
+            2,
+            255,
+            0,
+            158,
+            5,
+            81,
+            0,
+            22,
+            26,
+            4
+          ],
+          [
+            30,
+            1,
+            3,
+            7,
+            5,
+            826,
+            63,
+            14,
+            110,
+            0,
+            82,
+            90,
+            17
+          ],
+          [
+            75,
+            40,
+            108,
+            75,
+            425,
+            59,
+            1689,
+            42,
+            281,
+            24,
+            1066,
+            491,
+            443
+          ],
+          [
+            12,
+            6,
+            7,
+            10,
+            7,
+            9,
+            36,
+            365,
+            119,
+            2,
+            4,
+            27,
+            23
+          ],
+          [
+            803,
+            116,
+            91,
+            106,
+            203,
+            60,
+            391,
+            126,
+            1079,
+            11,
+            161,
+            395,
+            206
+          ],
+          [
+            1,
+            3,
+            0,
+            1,
+            1,
+            1,
+            4,
+            3,
+            5,
+            134,
+            5,
+            36,
+            3
+          ],
+          [
+            9,
+            172,
+            7,
+            47,
+            20,
+            19,
+            654,
+            7,
+            118,
+            11,
+            1767,
+            273,
+            113
+          ],
+          [
+            643,
+            1,
+            25,
+            159,
+            55,
+            69,
+            517,
+            62,
+            427,
+            74,
+            347,
+            3762,
+            570
+          ],
+          [
+            36,
+            1,
+            6,
+            15,
+            6,
+            10,
+            204,
+            13,
+            75,
+            4,
+            46,
+            472,
+            1151
+          ]
+        ],
+        "per_class": {
+          "Film & Animation [1]": {
+            "precision": 0.3558111860372868,
+            "recall": 0.5599250936329588,
+            "f1-score": 0.43512005821004124,
+            "support": 1602
+          },
+          "Autos & Vehicles [2]": {
+            "precision": 0.6417445482866043,
+            "recall": 0.8853868194842407,
+            "f1-score": 0.7441300421432872,
+            "support": 698
+          },
+          "Music [10]": {
+            "precision": 0.8760133524082022,
+            "recall": 0.9459320288362513,
+            "f1-score": 0.9096310968061402,
+            "support": 1942
+          },
+          "Sports [17]": {
+            "precision": 0.6436974789915967,
+            "recall": 0.8655367231638418,
+            "f1-score": 0.7383132530120482,
+            "support": 885
+          },
+          "Travel & Events [19]": {
+            "precision": 0.256797583081571,
+            "recall": 0.45293072824156305,
+            "f1-score": 0.3277634961439589,
+            "support": 563
+          },
+          "Gaming [20]": {
+            "precision": 0.7648148148148148,
+            "recall": 0.6618589743589743,
+            "f1-score": 0.7096219931271478,
+            "support": 1248
+          },
+          "People & Blogs [22]": {
+            "precision": 0.44884400744087166,
+            "recall": 0.350560398505604,
+            "f1-score": 0.3936604125393311,
+            "support": 4818
+          },
+          "Comedy [23]": {
+            "precision": 0.5229226361031518,
+            "recall": 0.5821371610845295,
+            "f1-score": 0.5509433962264151,
+            "support": 627
+          },
+          "Entertainment [24]": {
+            "precision": 0.39538292414803955,
+            "recall": 0.2878868729989328,
+            "f1-score": 0.3331789408676857,
+            "support": 3748
+          },
+          "News & Politics [25]": {
+            "precision": 0.48727272727272725,
+            "recall": 0.6802030456852792,
+            "f1-score": 0.5677966101694916,
+            "support": 197
+          },
+          "Howto & Style [26]": {
+            "precision": 0.4980270574971815,
+            "recall": 0.5492695057506994,
+            "f1-score": 0.5223946784922394,
+            "support": 3217
+          },
+          "Education [27]": {
+            "precision": 0.6406675749318801,
+            "recall": 0.5605721949038891,
+            "f1-score": 0.597949614559326,
+            "support": 6711
+          },
+          "Science & Technology [28]": {
+            "precision": 0.4485580670303975,
+            "recall": 0.5644923982344286,
+            "f1-score": 0.4998914223669924,
+            "support": 2039
+          }
+        }
+      },
+      "multitask_calibrated": {
+        "rows": 28295,
+        "accuracy": 0.5352889203039406,
+        "balanced_accuracy": 0.6112839957600917,
+        "macro_f1": 0.5638765395895465,
+        "weighted_f1": 0.5309024616073802,
+        "macro_ovr_roc_auc": 0.8986032711131658,
+        "top_2_accuracy": 0.747905990457678,
+        "log_loss": 1.383763322100054,
+        "multiclass_brier": 0.6228908942238709,
+        "expected_calibration_error": 0.04964231537875265,
+        "confusion_matrix": [
+          [
+            897,
+            0,
+            10,
+            0,
+            4,
+            15,
+            19,
+            4,
+            353,
+            3,
+            15,
+            259,
+            23
+          ],
+          [
+            0,
+            618,
+            1,
+            2,
+            7,
+            5,
+            7,
+            8,
+            22,
+            0,
+            25,
+            1,
+            2
+          ],
+          [
+            10,
+            0,
+            1837,
+            0,
+            1,
+            5,
+            15,
+            12,
+            41,
+            1,
+            2,
+            15,
+            3
+          ],
+          [
+            2,
+            0,
+            0,
+            766,
+            4,
+            2,
+            6,
+            37,
+            18,
+            11,
+            6,
+            25,
+            8
+          ],
+          [
+            3,
+            5,
+            2,
+            2,
+            255,
+            0,
+            158,
+            5,
+            81,
+            0,
+            22,
+            26,
+            4
+          ],
+          [
+            30,
+            1,
+            3,
+            7,
+            5,
+            826,
+            63,
+            14,
+            110,
+            0,
+            82,
+            90,
+            17
+          ],
+          [
+            75,
+            40,
+            108,
+            75,
+            425,
+            59,
+            1689,
+            42,
+            281,
+            24,
+            1066,
+            491,
+            443
+          ],
+          [
+            12,
+            6,
+            7,
+            10,
+            7,
+            9,
+            36,
+            365,
+            119,
+            2,
+            4,
+            27,
+            23
+          ],
+          [
+            803,
+            116,
+            91,
+            106,
+            203,
+            60,
+            391,
+            126,
+            1079,
+            11,
+            161,
+            395,
+            206
+          ],
+          [
+            1,
+            3,
+            0,
+            1,
+            1,
+            1,
+            4,
+            3,
+            5,
+            134,
+            5,
+            36,
+            3
+          ],
+          [
+            9,
+            172,
+            7,
+            47,
+            20,
+            19,
+            654,
+            7,
+            118,
+            11,
+            1767,
+            273,
+            113
+          ],
+          [
+            643,
+            1,
+            25,
+            159,
+            55,
+            69,
+            517,
+            62,
+            427,
+            74,
+            347,
+            3762,
+            570
+          ],
+          [
+            36,
+            1,
+            6,
+            15,
+            6,
+            10,
+            204,
+            13,
+            75,
+            4,
+            46,
+            472,
+            1151
+          ]
+        ],
+        "per_class": {
+          "Film & Animation [1]": {
+            "precision": 0.3558111860372868,
+            "recall": 0.5599250936329588,
+            "f1-score": 0.43512005821004124,
+            "support": 1602
+          },
+          "Autos & Vehicles [2]": {
+            "precision": 0.6417445482866043,
+            "recall": 0.8853868194842407,
+            "f1-score": 0.7441300421432872,
+            "support": 698
+          },
+          "Music [10]": {
+            "precision": 0.8760133524082022,
+            "recall": 0.9459320288362513,
+            "f1-score": 0.9096310968061402,
+            "support": 1942
+          },
+          "Sports [17]": {
+            "precision": 0.6436974789915967,
+            "recall": 0.8655367231638418,
+            "f1-score": 0.7383132530120482,
+            "support": 885
+          },
+          "Travel & Events [19]": {
+            "precision": 0.256797583081571,
+            "recall": 0.45293072824156305,
+            "f1-score": 0.3277634961439589,
+            "support": 563
+          },
+          "Gaming [20]": {
+            "precision": 0.7648148148148148,
+            "recall": 0.6618589743589743,
+            "f1-score": 0.7096219931271478,
+            "support": 1248
+          },
+          "People & Blogs [22]": {
+            "precision": 0.44884400744087166,
+            "recall": 0.350560398505604,
+            "f1-score": 0.3936604125393311,
+            "support": 4818
+          },
+          "Comedy [23]": {
+            "precision": 0.5229226361031518,
+            "recall": 0.5821371610845295,
+            "f1-score": 0.5509433962264151,
+            "support": 627
+          },
+          "Entertainment [24]": {
+            "precision": 0.39538292414803955,
+            "recall": 0.2878868729989328,
+            "f1-score": 0.3331789408676857,
+            "support": 3748
+          },
+          "News & Politics [25]": {
+            "precision": 0.48727272727272725,
+            "recall": 0.6802030456852792,
+            "f1-score": 0.5677966101694916,
+            "support": 197
+          },
+          "Howto & Style [26]": {
+            "precision": 0.4980270574971815,
+            "recall": 0.5492695057506994,
+            "f1-score": 0.5223946784922394,
+            "support": 3217
+          },
+          "Education [27]": {
+            "precision": 0.6406675749318801,
+            "recall": 0.5605721949038891,
+            "f1-score": 0.597949614559326,
+            "support": 6711
+          },
+          "Science & Technology [28]": {
+            "precision": 0.4485580670303975,
+            "recall": 0.5644923982344286,
+            "f1-score": 0.4998914223669924,
+            "support": 2039
+          }
+        }
+      }
+    },
+    "calibration": {
+      "method": "cross_fitted_temperature_scaling",
+      "sealed_temperature": 1.8856029769785696,
+      "fold_temperatures": [
+        1.9208825350803345,
+        1.8509713748018162,
+        1.8856029769785696,
+        1.9208825350803345,
+        1.9208825350803345
+      ],
+      "expected_calibration_error_before": 0.20118244089664591,
+      "expected_calibration_error_after": 0.04964231537875265,
+      "note": "Temperature preserves the ranking, so accuracy and macro F1 are unchanged. It only makes the published probability honest."
+    },
+    "regression": {
+      "global_median": {
+        "rows": 28295,
+        "mae": 0.8266868157444875,
+        "rmse": 1.1344780508080534,
+        "r2": -0.002411352381846976,
+        "spearman": -0.001848886663729086,
+        "pairwise_accuracy": 0.5,
+        "pairwise_comparisons": 1335987,
+        "prediction_summary": {
+          "mean": -0.08075686392867651,
+          "standard_deviation": 0.002953810855757219,
+          "minimum": -0.08530856945035181,
+          "maximum": -0.07751027393751225
+        }
+      },
+      "ridge_regression": {
+        "rows": 28295,
+        "mae": 0.8323822495717997,
+        "rmse": 1.1336329141439965,
+        "r2": -0.0009184032116020813,
+        "spearman": 0.05614127757554972,
+        "pairwise_accuracy": 0.5257626009833928,
+        "pairwise_comparisons": 1335987,
+        "prediction_summary": {
+          "mean": -0.023499488845345126,
+          "standard_deviation": 0.1617992176035553,
+          "minimum": -0.6901353597640991,
+          "maximum": 0.7580039501190186
+        }
+      },
+      "multitask_shared_trunk": {
+        "rows": 28295,
+        "mae": 0.8248284933023508,
+        "rmse": 1.1313957420615517,
+        "r2": 0.0030282309685274456,
+        "spearman": 0.07553514687727489,
+        "pairwise_accuracy": 0.5327738967519894,
+        "pairwise_comparisons": 1335987,
+        "prediction_summary": {
+          "mean": -0.09397306122130043,
+          "standard_deviation": 0.11320447566579221,
+          "minimum": -0.7515258121965767,
+          "maximum": 0.2646051151327964
+        }
+      }
+    },
+    "convention_gap": {
+      "enabled": true,
+      "targets": 24,
+      "mean_r2": 0.057912668557884815,
+      "median_r2": 0.04426317433147636,
+      "best_r2": 0.1705021651116666,
+      "per_target": {
+        "sal_coverage": {
+          "r2": 0.004455981951376753,
+          "spearman": 0.13609269129576435,
+          "mae": 0.019855374219017407,
+          "rows": 28295
+        },
+        "sal_gini": {
+          "r2": 0.0597904297300913,
+          "spearman": 0.26926788978437777,
+          "mae": 0.07385499136980486,
+          "rows": 28295
+        },
+        "sal_top_blob_frac": {
+          "r2": 0.028735918932861426,
+          "spearman": 0.18790660594849184,
+          "mae": 0.03210530254288995,
+          "rows": 28295
+        },
+        "sal_blob_count": {
+          "r2": 0.022610606527759813,
+          "spearman": 0.17352060547994042,
+          "mae": 0.16854936422200983,
+          "rows": 28295
+        },
+        "sal_second_blob_ratio": {
+          "r2": 0.0031347991481319726,
+          "spearman": 0.10192323174290992,
+          "mae": 0.2619173552241093,
+          "rows": 28295
+        },
+        "sal_centroid_offset": {
+          "r2": 3.0670940509236466e-05,
+          "spearman": 0.10139166296891092,
+          "mae": 0.14849014807713135,
+          "rows": 28295
+        },
+        "sal_centroid_thirds_affinity": {
+          "r2": 0.0026659158580011333,
+          "spearman": 0.09820097340707541,
+          "mae": 0.11491318028703064,
+          "rows": 28295
+        },
+        "fg_delta_e76": {
+          "r2": 0.015503102082532916,
+          "spearman": 0.1572498427926114,
+          "mae": 0.045724765117979176,
+          "rows": 28295
+        },
+        "fg_delta_lightness": {
+          "r2": 0.014311971083072472,
+          "spearman": 0.13502534540411157,
+          "mae": 0.060766787051867666,
+          "rows": 28295
+        },
+        "fg_delta_chroma": {
+          "r2": -0.00834838537117566,
+          "spearman": 0.12817031278991742,
+          "mae": 0.048378210830683804,
+          "rows": 28295
+        },
+        "fg_boundary_concentration": {
+          "r2": 0.005270789041771251,
+          "spearman": 0.09228389834662032,
+          "mae": 0.09904440517872867,
+          "rows": 28295
+        },
+        "legibility_ssim_120": {
+          "r2": 0.08534933858493676,
+          "spearman": 0.2833388135030103,
+          "mae": 0.0794080209191691,
+          "rows": 28295
+        },
+        "legibility_edge_retention": {
+          "r2": 0.10466906246958108,
+          "spearman": 0.3581925816654287,
+          "mae": 0.11950031600500453,
+          "rows": 28295
+        },
+        "clutter_jpeg_density": {
+          "r2": 0.0931816874649023,
+          "spearman": 0.3027450458341369,
+          "mae": 0.03786824650002992,
+          "rows": 28295
+        },
+        "clutter_region_count": {
+          "r2": 0.13958084109551427,
+          "spearman": 0.35562434699690243,
+          "mae": 0.17556696715638814,
+          "rows": 28295
+        },
+        "face_count": {
+          "r2": 0.13373855393702694,
+          "spearman": 0.40457711401711643,
+          "mae": 0.10852790015234973,
+          "rows": 28295
+        },
+        "face_max_area_frac": {
+          "r2": 0.12392807673622108,
+          "spearman": 0.3979930192113296,
+          "mae": 0.04373811599472545,
+          "rows": 28295
+        },
+        "face_center_offset": {
+          "r2": 0.0647434939268724,
+          "spearman": 0.2670661149437414,
+          "mae": 0.19045943315857672,
+          "rows": 28295
+        },
+        "face_confidence_max": {
+          "r2": 0.16326383834001734,
+          "spearman": 0.39600809541091214,
+          "mae": 0.3434021241334082,
+          "rows": 28295
+        },
+        "textd_box_count": {
+          "r2": 0.1705021651116666,
+          "spearman": 0.43937837070651886,
+          "mae": 0.17157567637519522,
+          "rows": 28295
+        },
+        "textd_area_frac": {
+          "r2": 0.1620480804914014,
+          "spearman": 0.449869102903576,
+          "mae": 0.09064349707216711,
+          "rows": 28295
+        },
+        "textd_max_height_frac": {
+          "r2": 0.07128319210860634,
+          "spearman": 0.29743551397752127,
+          "mae": 0.09120706600815705,
+          "rows": 28295
+        },
+        "textd_badge_collision": {
+          "r2": -0.0387072188945361,
+          "spearman": 0.04179951837030103,
+          "mae": 0.026945253530093895,
+          "rows": 28295
+        },
+        "textd_band_concentration": {
+          "r2": -0.03183886590790763,
+          "spearman": 0.0419313558847833,
+          "mae": 0.28353647345869815,
+          "rows": 28295
+        }
+      },
+      "method": "ridge_on_title_evidence_only",
+      "image_embedding_used": false,
+      "alpha": 100.0,
+      "pca_components": 64,
+      "input_names": [
+        "title_pca_0",
+        "title_pca_1",
+        "title_pca_2",
+        "title_pca_3",
+        "title_pca_4",
+        "title_pca_5",
+        "title_pca_6",
+        "title_pca_7",
+        "title_pca_8",
+        "title_pca_9",
+        "title_pca_10",
+        "title_pca_11",
+        "title_pca_12",
+        "title_pca_13",
+        "title_pca_14",
+        "title_pca_15",
+        "title_pca_16",
+        "title_pca_17",
+        "title_pca_18",
+        "title_pca_19",
+        "title_pca_20",
+        "title_pca_21",
+        "title_pca_22",
+        "title_pca_23",
+        "title_pca_24",
+        "title_pca_25",
+        "title_pca_26",
+        "title_pca_27",
+        "title_pca_28",
+        "title_pca_29",
+        "title_pca_30",
+        "title_pca_31",
+        "title_pca_32",
+        "title_pca_33",
+        "title_pca_34",
+        "title_pca_35",
+        "title_pca_36",
+        "title_pca_37",
+        "title_pca_38",
+        "title_pca_39",
+        "title_pca_40",
+        "title_pca_41",
+        "title_pca_42",
+        "title_pca_43",
+        "title_pca_44",
+        "title_pca_45",
+        "title_pca_46",
+        "title_pca_47",
+        "title_pca_48",
+        "title_pca_49",
+        "title_pca_50",
+        "title_pca_51",
+        "title_pca_52",
+        "title_pca_53",
+        "title_pca_54",
+        "title_pca_55",
+        "title_pca_56",
+        "title_pca_57",
+        "title_pca_58",
+        "title_pca_59",
+        "title_pca_60",
+        "title_pca_61",
+        "title_pca_62",
+        "title_pca_63",
+        "title.title_length",
+        "title.title_word_count",
+        "title.title_unique_word_ratio",
+        "title.title_caps_ratio",
+        "title.title_digit_count",
+        "title.title_question",
+        "title.title_exclamation",
+        "title.title_bracket"
+      ]
+    },
+    "channel_clustered_intervals": {
+      "method": "channel_clustered_bootstrap",
+      "note": "Rows within a channel are correlated, so intervals resample channels. Effective n is the channel count, not the row count.",
+      "classification_macro_f1": {
+        "low": 0.49320840241781266,
+        "high": 0.5975634822356203,
+        "resamples": 1000,
+        "channels": 390
+      },
+      "classification_balanced_accuracy": {
+        "low": 0.5448236574673289,
+        "high": 0.6485329921687539,
+        "resamples": 1000,
+        "channels": 390
+      },
+      "regression_r2": {
+        "low": -0.0019328333717051726,
+        "high": 0.0076755949140958285,
+        "resamples": 1000,
+        "channels": 390
+      },
+      "convention_gap_best_target_r2": {
+        "target": "textd_box_count",
+        "low": 0.11834058797183608,
+        "high": 0.21506747139973978,
+        "resamples": 1000,
+        "channels": 390
+      }
+    },
+    "joint_vs_single_task_baselines": {
+      "classification_macro_f1_difference_vs_logistic": 0.06324421671665292,
+      "regression_relative_mae_improvement_vs_ridge": 0.009074864671050885
+    }
+  },
+  "packaged_model": {
+    "created": true,
+    "research_only": true,
+    "model": {
+      "path": "artifacts/v5/multitask-model.pt",
+      "sha256": "b1ebd630e8889407f53759f389110d0e37f677fb4ad578de5d57325be19e69f0"
+    },
+    "preprocessor": {
+      "path": "artifacts/v5/multitask-preprocessor.joblib",
+      "sha256": "f8ff6e7488e793b104ae6754a719815b755bcd027c84cd005d0d5d7b7886c4ec"
+    },
+    "ensemble_seeds": [
+      17,
+      29,
+      43
+    ],
+    "calibration_temperature": 1.8856029769785696,
+    "convention_gap_included": true,
+    "convention_gap": {
+      "path": "artifacts/v5/convention-gap.joblib",
+      "sha256": "18076dad464531910ab4c41809fa1c8082207a26dc3287f943c68d6f2b6bd2ed"
+    }
+  },
+  "product_boundary": {
+    "active_v5_route_changed": false,
+    "public_prediction_enabled": false,
+    "category_output_role": "suggestion_requiring_creator_confirmation",
+    "regression_output_role": "offline_research_only"
+  },
+  "source_hashes": {
+    "artifacts/data/training_set.json": "f190523546efc41ebf95b01bf417ba420b81bc56f613f41aaee53b2dcb30a2fc",
+    "artifacts/data/enriched_videos.json": "e138161afcb8b0e2794323575315f2033cf0e236c6e9e90e7c089e66a3b3f775",
+    "artifacts/diagnostics/structural-cache.npz": "07e242d530642352342a5580ed5873e86ff7b64dec5ba4cb489454026a25f6e4",
+    "artifacts/v4/semantic-reference.npz": "013d87d6064279266f70f4a1d5818b786f4c33ea732f72d4996d1d246001388f",
+    "artifacts/v4/ocr-reference.npz": "7a89b2f90a86ac37f141ae4a317fe86f136e23afc8627cc6dedfb785a11f50e4",
+    "artifacts/v4/clip-embeddings.npz": "c7f67193a56ee6a68b61875565c73e1d8feb7c9588eed70e19d41ac90fa9d6c5",
+    "artifacts/v4/niche-rubric-reference.json": "7c8c1859a723d470d3bd29b71ea303072bfb24e06f04fa97c244e3f9f0e85acf",
+    "artifacts/v5/youtube-category-labels.json": "ba39707da769b16c0f23104dbacf9f47fd05eb7bdbf1d113a5d3f38d8c997544",
+    "config/v5/multitask.yaml": "31ae705163ebd054dcfaa700ffa0a88801932377065f0a4ac85c4ff23268b5fd"
+  }
+}

@@ -1,0 +1,397 @@
+{
+  "note": "Diagnostic only \u2014 not a release run. artifacts/models and artifacts/reports are untouched by this script.",
+  "generated_at": "2026-07-26T18:29:45.330327+08:00",
+  "anchored_to_trained_at": "2026-07-26T07:57:55.550646+00:00",
+  "sealed_macro_channel_auc": 0.5486,
+  "pre_registered_rule": {
+    "required_delta": 0.015,
+    "criterion": "paired delta >= +0.015 with CI95 excluding zero",
+    "observed_delta": -0.0013,
+    "ci95": [
+      -0.0075,
+      0.0046
+    ],
+    "excludes_zero": false,
+    "met": false
+  },
+  "arms": [
+    {
+      "name": "A. baseline 34 (reference)",
+      "note": "the shipped features",
+      "n_features": 34,
+      "macro_channel_auc": 0.5486,
+      "pooled_auc": 0.5451,
+      "channels_above_chance": 274,
+      "channels_evaluated": 413,
+      "ci95": [
+        0.5354,
+        0.5619
+      ],
+      "g6_pass": false
+    },
+    {
+      "name": "B. structural only (24)",
+      "note": "no original features",
+      "n_features": 24,
+      "macro_channel_auc": 0.542,
+      "pooled_auc": 0.5405,
+      "channels_above_chance": 267,
+      "channels_evaluated": 413
+    },
+    {
+      "name": "C. Tier-1 structural only",
+      "note": "saliency/figure-ground/legibility, no detectors",
+      "n_features": 15,
+      "macro_channel_auc": 0.5377,
+      "pooled_auc": 0.5373,
+      "channels_above_chance": 254,
+      "channels_evaluated": 413
+    },
+    {
+      "name": "D. Tier-2 detector only",
+      "note": "faces + text detection only",
+      "n_features": 9,
+      "macro_channel_auc": 0.5288,
+      "pooled_auc": 0.5283,
+      "channels_above_chance": 249,
+      "channels_evaluated": 413
+    },
+    {
+      "name": "E. baseline + structural",
+      "note": "the arm the pre-registered rule judges",
+      "n_features": 58,
+      "macro_channel_auc": 0.5471,
+      "pooled_auc": 0.5449,
+      "channels_above_chance": 270,
+      "channels_evaluated": 413,
+      "ci95": [
+        0.5329,
+        0.5604
+      ],
+      "g6_pass": false
+    }
+  ],
+  "subset_arms": [
+    {
+      "name": "F. baseline (same subset)",
+      "note": "",
+      "n_features": 34,
+      "macro_channel_auc": 0.5486,
+      "pooled_auc": 0.5441,
+      "channels_above_chance": 278,
+      "channels_evaluated": 413
+    },
+    {
+      "name": "G. baseline + structural + distinctiveness",
+      "note": "everything built so far",
+      "n_features": 96,
+      "macro_channel_auc": 0.5553,
+      "pooled_auc": 0.5556,
+      "channels_above_chance": 281,
+      "channels_evaluated": 413
+    }
+  ],
+  "everything_delta": {
+    "mean": 0.0067,
+    "ci95": [
+      -0.0021,
+      0.0157
+    ],
+    "excludes_zero": false
+  },
+  "gap_to_g6": 0.0329,
+  "univariate_structural": [
+    {
+      "feature": "legibility_ssim_120",
+      "univariate_macro_auc": 0.5426,
+      "higher_is_better": false
+    },
+    {
+      "feature": "clutter_jpeg_density",
+      "univariate_macro_auc": 0.5405,
+      "higher_is_better": true
+    },
+    {
+      "feature": "sal_gini",
+      "univariate_macro_auc": 0.5345,
+      "higher_is_better": false
+    },
+    {
+      "feature": "textd_area_frac",
+      "univariate_macro_auc": 0.5316,
+      "higher_is_better": true
+    },
+    {
+      "feature": "textd_max_height_frac",
+      "univariate_macro_auc": 0.5298,
+      "higher_is_better": true
+    },
+    {
+      "feature": "fg_boundary_concentration",
+      "univariate_macro_auc": 0.5271,
+      "higher_is_better": false
+    },
+    {
+      "feature": "sal_centroid_offset",
+      "univariate_macro_auc": 0.526,
+      "higher_is_better": true
+    },
+    {
+      "feature": "clutter_region_count",
+      "univariate_macro_auc": 0.5253,
+      "higher_is_better": true
+    },
+    {
+      "feature": "sal_blob_count",
+      "univariate_macro_auc": 0.5194,
+      "higher_is_better": true
+    },
+    {
+      "feature": "legibility_edge_retention",
+      "univariate_macro_auc": 0.517,
+      "higher_is_better": false
+    },
+    {
+      "feature": "sal_top_blob_frac",
+      "univariate_macro_auc": 0.5169,
+      "higher_is_better": false
+    },
+    {
+      "feature": "face_center_offset",
+      "univariate_macro_auc": 0.5115,
+      "higher_is_better": true
+    },
+    {
+      "feature": "sal_second_blob_ratio",
+      "univariate_macro_auc": 0.5108,
+      "higher_is_better": true
+    },
+    {
+      "feature": "sal_coverage",
+      "univariate_macro_auc": 0.5074,
+      "higher_is_better": false
+    },
+    {
+      "feature": "textd_box_count",
+      "univariate_macro_auc": 0.5074,
+      "higher_is_better": true
+    },
+    {
+      "feature": "face_max_area_frac",
+      "univariate_macro_auc": 0.5071,
+      "higher_is_better": true
+    },
+    {
+      "feature": "textd_badge_collision",
+      "univariate_macro_auc": 0.5071,
+      "higher_is_better": true
+    },
+    {
+      "feature": "fg_delta_lightness",
+      "univariate_macro_auc": 0.5061,
+      "higher_is_better": false
+    },
+    {
+      "feature": "sal_centroid_thirds_affinity",
+      "univariate_macro_auc": 0.5059,
+      "higher_is_better": false
+    },
+    {
+      "feature": "fg_delta_chroma",
+      "univariate_macro_auc": 0.5052,
+      "higher_is_better": true
+    },
+    {
+      "feature": "face_confidence_max",
+      "univariate_macro_auc": 0.5046,
+      "higher_is_better": true
+    },
+    {
+      "feature": "textd_band_concentration",
+      "univariate_macro_auc": 0.5027,
+      "higher_is_better": false
+    },
+    {
+      "feature": "fg_delta_e76",
+      "univariate_macro_auc": 0.5023,
+      "higher_is_better": false
+    },
+    {
+      "feature": "face_count",
+      "univariate_macro_auc": 0.5004,
+      "higher_is_better": true
+    }
+  ],
+  "univariate_baseline": [
+    {
+      "feature": "detail_energy",
+      "univariate_macro_auc": 0.5394,
+      "higher_is_better": true
+    },
+    {
+      "feature": "edge_density",
+      "univariate_macro_auc": 0.5376,
+      "higher_is_better": true
+    },
+    {
+      "feature": "brightness_mean",
+      "univariate_macro_auc": 0.534,
+      "higher_is_better": true
+    },
+    {
+      "feature": "title_caps_ratio",
+      "univariate_macro_auc": 0.5317,
+      "higher_is_better": true
+    },
+    {
+      "feature": "bright_pixel_frac",
+      "univariate_macro_auc": 0.5285,
+      "higher_is_better": true
+    },
+    {
+      "feature": "title_word_count",
+      "univariate_macro_auc": 0.5279,
+      "higher_is_better": true
+    },
+    {
+      "feature": "luma_third_spread",
+      "univariate_macro_auc": 0.5278,
+      "higher_is_better": false
+    },
+    {
+      "feature": "center_border_contrast",
+      "univariate_macro_auc": 0.5258,
+      "higher_is_better": false
+    },
+    {
+      "feature": "colorfulness",
+      "univariate_macro_auc": 0.5245,
+      "higher_is_better": true
+    },
+    {
+      "feature": "title_length",
+      "univariate_macro_auc": 0.5232,
+      "higher_is_better": true
+    },
+    {
+      "feature": "brightness_std",
+      "univariate_macro_auc": 0.5201,
+      "higher_is_better": true
+    },
+    {
+      "feature": "contrast_rms",
+      "univariate_macro_auc": 0.5199,
+      "higher_is_better": true
+    },
+    {
+      "feature": "dark_pixel_frac",
+      "univariate_macro_auc": 0.5195,
+      "higher_is_better": false
+    },
+    {
+      "feature": "text_region_count",
+      "univariate_macro_auc": 0.5181,
+      "higher_is_better": true
+    },
+    {
+      "feature": "title_allcaps_words",
+      "univariate_macro_auc": 0.5152,
+      "higher_is_better": true
+    },
+    {
+      "feature": "text_area_frac",
+      "univariate_macro_auc": 0.5123,
+      "higher_is_better": true
+    },
+    {
+      "feature": "title_has_bracket",
+      "univariate_macro_auc": 0.5118,
+      "higher_is_better": true
+    },
+    {
+      "feature": "saturation_std",
+      "univariate_macro_auc": 0.5113,
+      "higher_is_better": true
+    },
+    {
+      "feature": "title_avg_word_length",
+      "univariate_macro_auc": 0.5109,
+      "higher_is_better": false
+    },
+    {
+      "feature": "text_band_concentration",
+      "univariate_macro_auc": 0.51,
+      "higher_is_better": false
+    },
+    {
+      "feature": "title_digit_count",
+      "univariate_macro_auc": 0.5088,
+      "higher_is_better": true
+    },
+    {
+      "feature": "largest_skin_blob_frac",
+      "univariate_macro_auc": 0.5078,
+      "higher_is_better": true
+    },
+    {
+      "feature": "title_symbol_frac",
+      "univariate_macro_auc": 0.5072,
+      "higher_is_better": false
+    },
+    {
+      "feature": "skin_area_frac",
+      "univariate_macro_auc": 0.5071,
+      "higher_is_better": true
+    },
+    {
+      "feature": "vivid_pixel_frac",
+      "univariate_macro_auc": 0.5064,
+      "higher_is_better": true
+    },
+    {
+      "feature": "title_emoji_count",
+      "univariate_macro_auc": 0.5046,
+      "higher_is_better": false
+    },
+    {
+      "feature": "saturation_mean",
+      "univariate_macro_auc": 0.5037,
+      "higher_is_better": true
+    },
+    {
+      "feature": "warm_hue_frac",
+      "univariate_macro_auc": 0.5024,
+      "higher_is_better": true
+    },
+    {
+      "feature": "hue_entropy",
+      "univariate_macro_auc": 0.5022,
+      "higher_is_better": true
+    },
+    {
+      "feature": "skin_blob_count",
+      "univariate_macro_auc": 0.5022,
+      "higher_is_better": true
+    },
+    {
+      "feature": "dominant_color_frac",
+      "univariate_macro_auc": 0.5016,
+      "higher_is_better": true
+    },
+    {
+      "feature": "red_frac",
+      "univariate_macro_auc": 0.5009,
+      "higher_is_better": true
+    },
+    {
+      "feature": "title_has_question",
+      "univariate_macro_auc": 0.5006,
+      "higher_is_better": true
+    },
+    {
+      "feature": "title_has_exclamation",
+      "univariate_macro_auc": 0.5002,
+      "higher_is_better": false
+    }
+  ]
+}

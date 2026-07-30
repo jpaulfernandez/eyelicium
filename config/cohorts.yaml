@@ -1,0 +1,7 @@
+min_channel_videos: 15
+min_duration_seconds: 120
+max_duration_seconds: 7200
+cohort_window_days: 90
+top_percentile: 0.33
+bottom_percentile: 0.33
+heldout_split_ratio: 0.20

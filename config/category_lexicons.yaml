@@ -1,0 +1,24 @@
+tech:
+  keywords: ["tech", "review", "unboxing", "setup", "gadget", "smartphone", "laptop", "software", "ai", "hardware"]
+gaming:
+  keywords: ["gameplay", "walkthrough", "gaming", "playthrough", "esports", "streamer", "game", "mod", "guide", "highlights"]
+education:
+  keywords: ["tutorial", "how to", "explained", "course", "lesson", "science", "history", "learning", "guide", "lecture"]
+vlog:
+  keywords: ["vlog", "daily", "life", "family", "routine", "storytime", "day in my life", "personal", "travel", "vlogger"]
+entertainment:
+  keywords: ["reaction", "challenge", "prank", "comedy", "skit", "show", "funny", "top 10", "compilation", "viral"]
+news_politics:
+  keywords: ["news", "politics", "debate", "report", "analysis", "current events", "commentary", "economy", "election", "today"]
+beauty_fashion:
+  keywords: ["makeup", "skincare", "fashion", "haul", "outfit", "style", "beauty", "hair", "transform", "grwm"]
+food_cooking:
+  keywords: ["recipe", "cooking", "food", "bake", "chef", "tasting", "street food", "kitchen", "restaurant", "eat"]
+fitness_health:
+  keywords: ["workout", "fitness", "gym", "exercise", "health", "diet", "bodybuilding", "transformation", "calisthenics", "training"]
+travel_lifestyle:
+  keywords: ["travel", "explore", "adventure", "destination", "hotel", "vacation", "trip", "backpacking", "tour", "guide"]
+music_podcasts:
+  keywords: ["podcast", "interview", "episode", "music", "song", "album", "cover", "band", "discussion", "talk"]
+finance_business:
+  keywords: ["investing", "stocks", "crypto", "business", "money", "finance", "passive income", "real estate", "market", "wealth"]

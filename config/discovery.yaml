@@ -1,0 +1,23 @@
+core_categories:
+  - tech
+  - gaming
+  - education
+  - vlog
+  - entertainment
+  - news_politics
+  - beauty_fashion
+  - food_cooking
+  - fitness_health
+  - travel_lifestyle
+
+transfer_categories:
+  - music_podcasts
+  - finance_business
+
+targets:
+  core_per_category: 75
+  transfer_per_category: 50
+  core_hard_min: 50
+  transfer_hard_min: 35
+  max_videos_scanned_per_channel: 500
+  quota_reserve_limit: 500

@@ -1,0 +1,430 @@
+{
+  "schema_version": "thumbnail-signal-v5-category-taxonomy-v1",
+  "version": "5.0.0",
+  "created_at": "2026-07-27T15:06:38.758021+00:00",
+  "method": "channel_weighted_empirical_mixture",
+  "view_labels_used": false,
+  "performance_labels_used": false,
+  "minimum_rows": 500,
+  "minimum_channels": 8,
+  "modelled_official_categories": [
+    "1",
+    "2",
+    "10",
+    "17",
+    "19",
+    "20",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28"
+  ],
+  "official_category_titles": {
+    "1": "Film & Animation",
+    "2": "Autos & Vehicles",
+    "10": "Music",
+    "15": "Pets & Animals",
+    "17": "Sports",
+    "18": "Short Movies",
+    "19": "Travel & Events",
+    "20": "Gaming",
+    "21": "Videoblogging",
+    "22": "People & Blogs",
+    "23": "Comedy",
+    "24": "Entertainment",
+    "25": "News & Politics",
+    "26": "Howto & Style",
+    "27": "Education",
+    "28": "Science & Technology",
+    "29": "Nonprofits & Activism",
+    "30": "Movies",
+    "31": "Anime/Animation",
+    "32": "Action/Adventure",
+    "33": "Classics",
+    "34": "Comedy",
+    "35": "Documentary",
+    "36": "Drama",
+    "37": "Family",
+    "38": "Foreign",
+    "39": "Horror",
+    "40": "Sci-Fi/Fantasy",
+    "41": "Thriller",
+    "42": "Shorts",
+    "43": "Shows",
+    "44": "Trailers"
+  },
+  "categories": {
+    "tech": {
+      "label": "Technology",
+      "rows": 1742,
+      "channels": 20,
+      "supported": true,
+      "unsupported_reason": null,
+      "dominant_channel_share": 0.0735,
+      "mixture": {
+        "28": 0.597192,
+        "22": 0.3,
+        "24": 0.095798,
+        "26": 0.004262,
+        "27": 0.002747
+      },
+      "mixture_labels": {
+        "28": "Science & Technology",
+        "22": "People & Blogs",
+        "24": "Entertainment",
+        "26": "Howto & Style",
+        "27": "Education"
+      },
+      "primary_official_category": "28"
+    },
+    "gaming": {
+      "label": "Gaming",
+      "rows": 933,
+      "channels": 10,
+      "supported": true,
+      "unsupported_reason": null,
+      "dominant_channel_share": 0.1383,
+      "mixture": {
+        "20": 0.981005,
+        "24": 0.018995
+      },
+      "mixture_labels": {
+        "20": "Gaming",
+        "24": "Entertainment"
+      },
+      "primary_official_category": "20"
+    },
+    "education": {
+      "label": "Education",
+      "rows": 6352,
+      "channels": 88,
+      "supported": true,
+      "unsupported_reason": null,
+      "dominant_channel_share": 0.0205,
+      "mixture": {
+        "27": 0.585988,
+        "24": 0.150037,
+        "28": 0.082011,
+        "22": 0.062838,
+        "1": 0.045455,
+        "23": 0.025982,
+        "17": 0.011364,
+        "25": 0.011364,
+        "26": 0.010471,
+        "19": 0.009205,
+        "20": 0.005287
+      },
+      "mixture_labels": {
+        "27": "Education",
+        "24": "Entertainment",
+        "28": "Science & Technology",
+        "22": "People & Blogs",
+        "1": "Film & Animation",
+        "23": "Comedy",
+        "17": "Sports",
+        "25": "News & Politics",
+        "26": "Howto & Style",
+        "19": "Travel & Events",
+        "20": "Gaming"
+      },
+      "primary_official_category": "27"
+    },
+    "vlog": {
+      "label": "Vlog",
+      "rows": 2629,
+      "channels": 37,
+      "supported": true,
+      "unsupported_reason": null,
+      "dominant_channel_share": 0.0472,
+      "mixture": {
+        "26": 0.402291,
+        "2": 0.240786,
+        "22": 0.187961,
+        "24": 0.11925,
+        "20": 0.027027,
+        "27": 0.022685
+      },
+      "mixture_labels": {
+        "26": "Howto & Style",
+        "2": "Autos & Vehicles",
+        "22": "People & Blogs",
+        "24": "Entertainment",
+        "20": "Gaming",
+        "27": "Education"
+      },
+      "primary_official_category": "26"
+    },
+    "entertainment": {
+      "label": "Entertainment",
+      "rows": 4056,
+      "channels": 57,
+      "supported": true,
+      "unsupported_reason": null,
+      "dominant_channel_share": 0.0318,
+      "mixture": {
+        "1": 0.314237,
+        "24": 0.208964,
+        "27": 0.174368,
+        "23": 0.15734,
+        "22": 0.080923,
+        "26": 0.052818,
+        "20": 0.008083,
+        "25": 0.002285,
+        "19": 0.000481,
+        "10": 0.000297,
+        "2": 0.000204
+      },
+      "mixture_labels": {
+        "1": "Film & Animation",
+        "24": "Entertainment",
+        "27": "Education",
+        "23": "Comedy",
+        "22": "People & Blogs",
+        "26": "Howto & Style",
+        "20": "Gaming",
+        "25": "News & Politics",
+        "19": "Travel & Events",
+        "10": "Music",
+        "2": "Autos & Vehicles"
+      },
+      "primary_official_category": "1"
+    },
+    "news_politics": {
+      "label": "News and politics",
+      "rows": 398,
+      "channels": 6,
+      "supported": false,
+      "unsupported_reason": "This category does not yet have enough measured channels for a fair category comparison.",
+      "dominant_channel_share": 0.309,
+      "mixture": {
+        "25": 0.333333,
+        "27": 0.333333,
+        "20": 0.166667,
+        "10": 0.122222,
+        "23": 0.044444
+      },
+      "mixture_labels": {
+        "25": "News & Politics",
+        "27": "Education",
+        "20": "Gaming",
+        "10": "Music",
+        "23": "Comedy"
+      },
+      "primary_official_category": "25"
+    },
+    "beauty_fashion": {
+      "label": "Beauty and fashion",
+      "rows": 148,
+      "channels": 2,
+      "supported": false,
+      "unsupported_reason": "This category does not yet have enough measured channels for a fair category comparison.",
+      "dominant_channel_share": 0.8514,
+      "mixture": {
+        "26": 0.52381,
+        "22": 0.349206,
+        "1": 0.111111,
+        "24": 0.011905,
+        "19": 0.003968
+      },
+      "mixture_labels": {
+        "26": "Howto & Style",
+        "22": "People & Blogs",
+        "1": "Film & Animation",
+        "24": "Entertainment",
+        "19": "Travel & Events"
+      },
+      "primary_official_category": "26"
+    },
+    "food_cooking": {
+      "label": "Food and cooking",
+      "rows": 2532,
+      "channels": 38,
+      "supported": true,
+      "unsupported_reason": null,
+      "dominant_channel_share": 0.0509,
+      "mixture": {
+        "26": 0.480017,
+        "22": 0.366565,
+        "27": 0.078947,
+        "24": 0.074202,
+        "2": 0.000269
+      },
+      "mixture_labels": {
+        "26": "Howto & Style",
+        "22": "People & Blogs",
+        "27": "Education",
+        "24": "Entertainment",
+        "2": "Autos & Vehicles"
+      },
+      "primary_official_category": "26"
+    },
+    "fitness_health": {
+      "label": "Fitness and health",
+      "rows": 1205,
+      "channels": 17,
+      "supported": true,
+      "unsupported_reason": null,
+      "dominant_channel_share": 0.1079,
+      "mixture": {
+        "17": 0.654348,
+        "24": 0.117647,
+        "27": 0.117647,
+        "22": 0.066176,
+        "26": 0.023897,
+        "28": 0.020284
+      },
+      "mixture_labels": {
+        "17": "Sports",
+        "24": "Entertainment",
+        "27": "Education",
+        "22": "People & Blogs",
+        "26": "Howto & Style",
+        "28": "Science & Technology"
+      },
+      "primary_official_category": "17"
+    },
+    "travel_lifestyle": {
+      "label": "Travel and lifestyle",
+      "rows": 4119,
+      "channels": 53,
+      "supported": true,
+      "unsupported_reason": null,
+      "dominant_channel_share": 0.0316,
+      "mixture": {
+        "22": 0.346063,
+        "24": 0.204929,
+        "19": 0.153298,
+        "26": 0.152953,
+        "27": 0.111857,
+        "28": 0.023222,
+        "20": 0.006951,
+        "25": 0.000726
+      },
+      "mixture_labels": {
+        "22": "People & Blogs",
+        "24": "Entertainment",
+        "19": "Travel & Events",
+        "26": "Howto & Style",
+        "27": "Education",
+        "28": "Science & Technology",
+        "20": "Gaming",
+        "25": "News & Politics"
+      },
+      "primary_official_category": "22"
+    },
+    "music_podcasts": {
+      "label": "Music and podcasts",
+      "rows": 2296,
+      "channels": 38,
+      "supported": true,
+      "unsupported_reason": null,
+      "dominant_channel_share": 0.0557,
+      "mixture": {
+        "10": 0.772909,
+        "22": 0.130994,
+        "24": 0.092752,
+        "1": 0.001196,
+        "17": 0.001074,
+        "19": 0.000537,
+        "28": 0.000537
+      },
+      "mixture_labels": {
+        "10": "Music",
+        "22": "People & Blogs",
+        "24": "Entertainment",
+        "1": "Film & Animation",
+        "17": "Sports",
+        "19": "Travel & Events",
+        "28": "Science & Technology"
+      },
+      "primary_official_category": "10"
+    },
+    "finance_business": {
+      "label": "Finance and business",
+      "rows": 1488,
+      "channels": 20,
+      "supported": true,
+      "unsupported_reason": null,
+      "dominant_channel_share": 0.0874,
+      "mixture": {
+        "27": 0.657073,
+        "26": 0.148732,
+        "22": 0.051667,
+        "25": 0.050847,
+        "28": 0.05,
+        "24": 0.040833,
+        "1": 0.000847
+      },
+      "mixture_labels": {
+        "27": "Education",
+        "26": "Howto & Style",
+        "22": "People & Blogs",
+        "25": "News & Politics",
+        "28": "Science & Technology",
+        "24": "Entertainment",
+        "1": "Film & Animation"
+      },
+      "primary_official_category": "27"
+    },
+    "general": {
+      "label": "General or not sure",
+      "rows": 27898,
+      "channels": 386,
+      "supported": true,
+      "unsupported_reason": null,
+      "dominant_channel_share": 0.0,
+      "mixture": {
+        "27": 0.229197,
+        "22": 0.163736,
+        "24": 0.133882,
+        "26": 0.128699,
+        "10": 0.078033,
+        "1": 0.057503,
+        "28": 0.056365,
+        "20": 0.033949,
+        "17": 0.031515,
+        "23": 0.029848,
+        "19": 0.023292,
+        "2": 0.023137,
+        "25": 0.010844
+      },
+      "mixture_labels": {
+        "27": "Education",
+        "22": "People & Blogs",
+        "24": "Entertainment",
+        "26": "Howto & Style",
+        "10": "Music",
+        "1": "Film & Animation",
+        "28": "Science & Technology",
+        "20": "Gaming",
+        "17": "Sports",
+        "23": "Comedy",
+        "19": "Travel & Events",
+        "2": "Autos & Vehicles",
+        "25": "News & Politics"
+      },
+      "primary_official_category": "27"
+    }
+  },
+  "sources": {
+    "framework_config": {
+      "path": "config/v5/framework.yaml",
+      "sha256": "234808b6232404bc26a5dcaf0d0c79d891d48235eb18c60bef497904a3540a37"
+    },
+    "training_rows": {
+      "path": "artifacts/data/training_set.json",
+      "sha256": "f190523546efc41ebf95b01bf417ba420b81bc56f613f41aaee53b2dcb30a2fc"
+    },
+    "category_labels": {
+      "path": "artifacts/v5/youtube-category-labels.json",
+      "sha256": "ba39707da769b16c0f23104dbacf9f47fd05eb7bdbf1d113a5d3f38d8c997544"
+    },
+    "multitask_evaluation": {
+      "path": "artifacts/v5/multitask-evaluation.json",
+      "sha256": "6fa5763f1b83c8762acf2db7b68e114e0e3aaee9caad421bc7410207f7136192"
+    }
+  }
+}

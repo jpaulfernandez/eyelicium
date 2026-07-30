@@ -1,0 +1,53 @@
+name: v4 quality ratchet
+
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Install uv
+        uses: astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b # v8.1.0
+        with:
+          enable-cache: true
+          python-version: "3.12"
+      - name: Install locked dependencies
+        run: uv sync --frozen
+      - name: Run backend quality ratchet
+        run: bash scripts/check_v4_quality.sh
+
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 11.8.0
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "20"
+          cache: pnpm
+      - name: Install locked dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Lint
+        working-directory: web
+        run: pnpm lint
+      - name: Type-check
+        working-directory: web
+        run: pnpm exec tsc --noEmit
+      - name: Build
+        working-directory: web
+        run: pnpm build
+      - name: Install browser
+        working-directory: web
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Run product and accessibility tests
+        working-directory: web
+        run: pnpm test:e2e

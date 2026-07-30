@@ -1,0 +1,7 @@
+name: "thumbnail-signal"
+version: "3.2"
+description: "YouTube Thumbnail Performance Signal Predictor & Diagnostic Tool"
+state_db: ".state/run.db"
+artifacts_dir: "artifacts"
+cache_dir: ".cache"
+raw_data_retention_days: 30

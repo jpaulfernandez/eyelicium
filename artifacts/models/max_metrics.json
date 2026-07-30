@@ -1,0 +1,10 @@
+{
+  "dataset_type": "MAXIMIZED_LIVE_YOUTUBE_DATA",
+  "estimated_quota_units_used": 8000,
+  "total_real_channels": 59,
+  "total_real_videos": 679,
+  "logistic_auc": 0.599,
+  "neural_scorer_auc": 0.647,
+  "pairwise_accuracy": 0.704,
+  "release_status": "APPROVED_PREDICTIVE"
+}

@@ -1,0 +1,50 @@
+spec_version: "5.0.0"
+current_phase: active
+product_source_of_truth: "v5.md"
+product_mode: "research_backed_category_review_with_experimental_multitask"
+requirements:
+  V5-001:
+    status: completed
+    evidence:
+      - "config/v5/framework.yaml"
+      - "config/v5/rubric.yaml"
+  V5-002:
+    status: completed
+    evidence:
+      - "artifacts/v5/category-rubric-reference.json"
+      - "artifacts/v5/category-reference.json"
+  V5-003:
+    status: completed
+    evidence:
+      - "src/thumbnail_signal/service/v5.py"
+      - "web/src/app/score/ScoreClient.tsx"
+  V5-004:
+    status: completed
+    evidence:
+      - "config/v5/multitask-runtime.yaml"
+      - "src/thumbnail_signal/v5/runtime.py"
+      - "web/src/components/v5/ExperimentalModelCheck.tsx"
+blockers: []
+next_command: "pnpm --dir web dev"
+releases:
+  v5:
+    status: active_framework_release
+    version: "5.0.0"
+    framework_review_available: true
+    performance_prediction_available: false
+    supervised_regression_used: false
+    supervised_classification_used: false
+    experimental_model_connected: true
+    experimental_classification_available: true
+    experimental_regression_available: true
+    experimental_regression_decision_grade: false
+    evidence:
+      - "artifacts/v5/implementation-manifest.json"
+      - "docs/v5-implementation-report.md"
+legacy_research:
+  v4_1:
+    status: archived_performance_experiment
+    version: "4.1.0"
+  v5_cold_start:
+    status: archived_failed_experiment
+    artifact: "artifacts/v5/release.json"

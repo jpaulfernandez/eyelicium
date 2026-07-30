@@ -1,0 +1,255 @@
+{
+  "note": "Diagnostic only \u2014 not a release run. artifacts/models and artifacts/reports are untouched by this script.",
+  "generated_at": "2026-07-26T17:32:33.657074+08:00",
+  "anchored_to_trained_at": "2026-07-26T07:57:55.550646+00:00",
+  "sealed_macro_channel_auc": 0.5486,
+  "construction": {
+    "min_prior_uploads": 5,
+    "trailing_window": 20,
+    "max_abs_z": 5.0,
+    "rows_kept": 40423,
+    "rows_total": 42488,
+    "channels": 413,
+    "summary_features": [
+      "dev_l2_trailing",
+      "dev_cosine_trailing",
+      "dev_mean_abs_z_trailing",
+      "dev_max_abs_z_trailing"
+    ]
+  },
+  "within_channel_variation": [
+    {
+      "feature": "title_emoji_count",
+      "within_channel_std_ratio": 0.4041
+    },
+    {
+      "feature": "title_allcaps_words",
+      "within_channel_std_ratio": 0.5021
+    },
+    {
+      "feature": "title_caps_ratio",
+      "within_channel_std_ratio": 0.5143
+    },
+    {
+      "feature": "bright_pixel_frac",
+      "within_channel_std_ratio": 0.5639
+    },
+    {
+      "feature": "title_has_exclamation",
+      "within_channel_std_ratio": 0.5842
+    },
+    {
+      "feature": "title_has_bracket",
+      "within_channel_std_ratio": 0.6354
+    },
+    {
+      "feature": "colorfulness",
+      "within_channel_std_ratio": 0.6402
+    },
+    {
+      "feature": "title_length",
+      "within_channel_std_ratio": 0.6459
+    },
+    {
+      "feature": "brightness_mean",
+      "within_channel_std_ratio": 0.6512
+    },
+    {
+      "feature": "dark_pixel_frac",
+      "within_channel_std_ratio": 0.6774
+    },
+    {
+      "feature": "title_digit_count",
+      "within_channel_std_ratio": 0.6781
+    },
+    {
+      "feature": "title_word_count",
+      "within_channel_std_ratio": 0.6853
+    },
+    {
+      "feature": "saturation_mean",
+      "within_channel_std_ratio": 0.7077
+    },
+    {
+      "feature": "vivid_pixel_frac",
+      "within_channel_std_ratio": 0.7221
+    },
+    {
+      "feature": "edge_density",
+      "within_channel_std_ratio": 0.7311
+    },
+    {
+      "feature": "detail_energy",
+      "within_channel_std_ratio": 0.7361
+    },
+    {
+      "feature": "title_has_question",
+      "within_channel_std_ratio": 0.7421
+    },
+    {
+      "feature": "title_symbol_frac",
+      "within_channel_std_ratio": 0.7518
+    },
+    {
+      "feature": "text_region_count",
+      "within_channel_std_ratio": 0.755
+    },
+    {
+      "feature": "skin_area_frac",
+      "within_channel_std_ratio": 0.7646
+    },
+    {
+      "feature": "brightness_std",
+      "within_channel_std_ratio": 0.7724
+    },
+    {
+      "feature": "contrast_rms",
+      "within_channel_std_ratio": 0.7724
+    },
+    {
+      "feature": "largest_skin_blob_frac",
+      "within_channel_std_ratio": 0.7821
+    },
+    {
+      "feature": "saturation_std",
+      "within_channel_std_ratio": 0.783
+    },
+    {
+      "feature": "warm_hue_frac",
+      "within_channel_std_ratio": 0.7956
+    },
+    {
+      "feature": "text_area_frac",
+      "within_channel_std_ratio": 0.8104
+    },
+    {
+      "feature": "hue_entropy",
+      "within_channel_std_ratio": 0.8147
+    },
+    {
+      "feature": "title_avg_word_length",
+      "within_channel_std_ratio": 0.8159
+    },
+    {
+      "feature": "luma_third_spread",
+      "within_channel_std_ratio": 0.8394
+    },
+    {
+      "feature": "red_frac",
+      "within_channel_std_ratio": 0.8441
+    },
+    {
+      "feature": "dominant_color_frac",
+      "within_channel_std_ratio": 0.8574
+    },
+    {
+      "feature": "skin_blob_count",
+      "within_channel_std_ratio": 0.8649
+    },
+    {
+      "feature": "text_band_concentration",
+      "within_channel_std_ratio": 0.8673
+    },
+    {
+      "feature": "center_border_contrast",
+      "within_channel_std_ratio": 0.874
+    }
+  ],
+  "arms": [
+    {
+      "name": "A. baseline 34 absolute (same subset)",
+      "causal": true,
+      "note": "reference arm \u2014 the shipped features on the reduced row set",
+      "n_features": 34,
+      "macro_channel_auc": 0.5486,
+      "pooled_auc": 0.5441,
+      "channels_above_chance": 278,
+      "channels_evaluated": 413,
+      "ci95": [
+        0.5347,
+        0.5619
+      ],
+      "g6_pass": false
+    },
+    {
+      "name": "B. absolute + 4 scalar distinctiveness",
+      "causal": true,
+      "note": "how far from the channel template, as summary distances",
+      "n_features": 38,
+      "macro_channel_auc": 0.5506,
+      "pooled_auc": 0.5475,
+      "channels_above_chance": 277,
+      "channels_evaluated": 413
+    },
+    {
+      "name": "C. 34 trailing-relative only (causal)",
+      "causal": true,
+      "note": "the label's own parameterisation: per-feature departure from template",
+      "n_features": 34,
+      "macro_channel_auc": 0.5517,
+      "pooled_auc": 0.5549,
+      "channels_above_chance": 278,
+      "channels_evaluated": 413
+    },
+    {
+      "name": "D. absolute + trailing-relative (causal)",
+      "causal": true,
+      "note": "both views together",
+      "n_features": 68,
+      "macro_channel_auc": 0.5527,
+      "pooled_auc": 0.5538,
+      "channels_above_chance": 276,
+      "channels_evaluated": 413,
+      "ci95": [
+        0.5384,
+        0.5656
+      ],
+      "g6_pass": false
+    },
+    {
+      "name": "E. 34 full-channel-relative (NON-causal)",
+      "causal": false,
+      "note": "temporal-artifact probe \u2014 uses future uploads, not shippable",
+      "n_features": 34,
+      "macro_channel_auc": 0.5532,
+      "pooled_auc": 0.5571,
+      "channels_above_chance": 284,
+      "channels_evaluated": 413
+    },
+    {
+      "name": "F. absolute + full-channel-relative (NON-causal)",
+      "causal": false,
+      "note": "temporal-artifact probe \u2014 uses future uploads, not shippable",
+      "n_features": 68,
+      "macro_channel_auc": 0.5523,
+      "pooled_auc": 0.5551,
+      "channels_above_chance": 279,
+      "channels_evaluated": 413
+    }
+  ],
+  "best_causal_arm": "D. absolute + trailing-relative (causal)",
+  "delta_vs_baseline": 0.0041,
+  "paired_delta_vs_baseline": {
+    "mean": 0.0041,
+    "ci95": [
+      -0.0031,
+      0.0113
+    ],
+    "excludes_zero": false
+  },
+  "temporal_artifact_probe": {
+    "best_causal": 0.5527,
+    "best_non_causal": 0.5532,
+    "paired_delta_mean": 0.0006,
+    "paired_delta_ci95": [
+      -0.0045,
+      0.0067
+    ],
+    "non_causal_advantage": false,
+    "order_alone_macro_auc": {
+      "upload_position": 0.5053,
+      "age_days": 0.5053
+    }
+  },
+  "gap_to_g6": 0.0273
+}

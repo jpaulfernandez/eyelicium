@@ -1,0 +1,466 @@
+{
+  "schema_version": "4.1.0",
+  "experiment_status": "RELEASED",
+  "evaluated_at": "2026-07-27T11:53:20.858441+08:00",
+  "evaluation_as_of": "2026-07-26T07:57:55.550646+00:00",
+  "rows": 28306,
+  "channels": 390,
+  "measurement_references": {
+    "structural": {
+      "available": true,
+      "artifact": "artifacts/diagnostics/structural-cache.npz"
+    },
+    "semantic": {
+      "available": true,
+      "artifact": "artifacts/v4/semantic-reference.npz"
+    },
+    "ocr": {
+      "available": true,
+      "artifact": "artifacts/v4/ocr-reference.npz"
+    },
+    "niche_scores": {
+      "available": true,
+      "artifact": "artifacts/v4/niche-rubric-reference.json"
+    }
+  },
+  "selected_model": {
+    "ablation": "adaptive_history_plus_relative_thumbnail",
+    "estimator": "ridge_lightgbm_huber_blend",
+    "ridge_alpha": 1000.0,
+    "model_settings": {
+      "prior_outcome_window": 20,
+      "relative_thumbnail_window": 20,
+      "history_estimator": {
+        "kind": "standard_scaler_plus_ridge",
+        "alpha": 1000.0,
+        "weight": 0.5
+      },
+      "adaptive_estimator": {
+        "kind": "lightgbm_huber",
+        "weight": 0.5,
+        "objective": "huber",
+        "n_estimators": 350,
+        "learning_rate": 0.025,
+        "max_depth": 4,
+        "num_leaves": 15,
+        "min_child_samples": 100,
+        "reg_lambda": 10.0,
+        "reg_alpha": 1.0,
+        "colsample_bytree": 0.9,
+        "random_state": 20260726
+      }
+    },
+    "one_standard_error": {
+      "selected": "adaptive_history_plus_relative_thumbnail",
+      "best_mean_model": "adaptive_history_plus_relative_thumbnail",
+      "one_standard_error_threshold": 0.8204911215075282,
+      "models": {
+        "channel_history_and_age": {
+          "mean_mae": 0.8278621617119679,
+          "standard_error": 0.014138420786596662
+        },
+        "channel_duration_category_title_topic": {
+          "mean_mae": 0.8575695113539364,
+          "standard_error": 0.015064884345777706
+        },
+        "baseline_plus_rubric": {
+          "mean_mae": 0.8580707149310589,
+          "standard_error": 0.01508408034331535
+        },
+        "baseline_plus_frozen_embeddings_and_interactions": {
+          "mean_mae": 0.8979704271031277,
+          "standard_error": 0.015275688568629809
+        },
+        "full_multimodal": {
+          "mean_mae": 0.8994722522729484,
+          "standard_error": 0.014060668763632265
+        },
+        "adaptive_history_plus_relative_thumbnail": {
+          "mean_mae": 0.8049729504030599,
+          "standard_error": 0.015518171104468258
+        }
+      }
+    },
+    "inference_bundle_published": true
+  },
+  "inference_bundle": {
+    "published": true,
+    "artifact": "artifacts/v4/inference-bundle.json",
+    "sha256": "6b2a793d269d9928b83b967843b2537a9c7612d20de1d7fbe386fdc188b8e835",
+    "schema_version": "thumbnail-signal-v4-adaptive-v1",
+    "model_version": "4.1.0"
+  },
+  "regimes": {
+    "entire_channels_held_out": {
+      "evaluated": true,
+      "passed": true,
+      "reason": "All paired gates passed.",
+      "metrics": {
+        "rows": 28306,
+        "channels": 390,
+        "regression": {
+          "baseline_mae": 0.8575684865685299,
+          "candidate_mae": 0.8049728069017396,
+          "relative_improvement": 0.061331171201551994,
+          "ci95": [
+            0.05659887630148024,
+            0.06612290753182866
+          ],
+          "excludes_zero": true
+        },
+        "ranking": {
+          "baseline_pairwise_accuracy": 0.56813468478983,
+          "candidate_pairwise_accuracy": 0.5987953303527074,
+          "baseline_pairs": 1336632,
+          "candidate_pairs": 1336632,
+          "candidate_ci95": [
+            0.5724339742713102,
+            0.5904378658975241
+          ],
+          "improvement": {
+            "baseline_pairwise_accuracy": 0.56813468478983,
+            "candidate_pairwise_accuracy": 0.5987953303527074,
+            "improvement": 0.030660645562877398,
+            "channel_mean_improvement": 0.014634645251897246,
+            "ci95": [
+              0.003121784449622274,
+              0.02534879300566674
+            ],
+            "lower_bound_exceeds_zero": true,
+            "pairs": 1336632,
+            "channels": 389
+          }
+        },
+        "calibration": {
+          "rows": 28306,
+          "baseline_brier": 0.6683459164340543,
+          "candidate_brier": 0.6355873783612703,
+          "candidate_ece": 0.009255160567697844
+        },
+        "candidate_prediction_summary": {
+          "mean": -0.054659831185283614,
+          "standard_deviation": 0.18909806888564207,
+          "minimum": -1.1572500350983912,
+          "maximum": 1.3394823391211366
+        }
+      },
+      "gates": {
+        "regression": {
+          "passed": true
+        },
+        "ranking": {
+          "passed": true
+        },
+        "calibration": {
+          "passed": true
+        },
+        "controls": {
+          "passed": true
+        },
+        "passed": true
+      }
+    },
+    "rolling_chronological": {
+      "evaluated": true,
+      "passed": true,
+      "reason": "All paired gates passed.",
+      "metrics": {
+        "rows": 21027,
+        "channels": 337,
+        "regression": {
+          "baseline_mae": 0.8269868116515967,
+          "candidate_mae": 0.78477646148052,
+          "relative_improvement": 0.051041140652264186,
+          "ci95": [
+            0.04537961969845512,
+            0.05656120915774745
+          ],
+          "excludes_zero": true
+        },
+        "ranking": {
+          "baseline_pairwise_accuracy": 0.5669132830049107,
+          "candidate_pairwise_accuracy": 0.596254580620691,
+          "baseline_pairs": 848957,
+          "candidate_pairs": 848957,
+          "candidate_ci95": [
+            0.5654027607238741,
+            0.5874785579969726
+          ],
+          "improvement": {
+            "baseline_pairwise_accuracy": 0.5669132830049107,
+            "candidate_pairwise_accuracy": 0.596254580620691,
+            "improvement": 0.029341297615780304,
+            "channel_mean_improvement": 0.01621379366474143,
+            "ci95": [
+              0.004120567028551649,
+              0.02754179933314513
+            ],
+            "lower_bound_exceeds_zero": true,
+            "pairs": 848957,
+            "channels": 334
+          }
+        },
+        "calibration": {
+          "rows": 16958,
+          "baseline_brier": 0.6606922117040682,
+          "candidate_brier": 0.63764151901243,
+          "candidate_ece": 0.01714233489045098
+        },
+        "candidate_prediction_summary": {
+          "mean": -0.05597589392395132,
+          "standard_deviation": 0.17547682200985695,
+          "minimum": -1.033180220702505,
+          "maximum": 1.0860718133387588
+        }
+      },
+      "gates": {
+        "regression": {
+          "passed": true
+        },
+        "ranking": {
+          "passed": true
+        },
+        "calibration": {
+          "passed": true
+        },
+        "controls": {
+          "passed": true
+        },
+        "passed": true
+      }
+    }
+  },
+  "outputs": {
+    "relative_lift": {
+      "available": true,
+      "gate_passed": true,
+      "reason": "The evaluation gates passed and the verified v4.1 bundle is published."
+    },
+    "classification_probability": {
+      "available": true,
+      "gate_passed": true,
+      "reason": "The evaluation gates passed and the verified v4.1 bundle is published."
+    },
+    "performance_ranking": {
+      "available": true,
+      "gate_passed": true,
+      "reason": "The evaluation gates passed and the verified v4.1 bundle is published."
+    }
+  },
+  "ablations": [
+    {
+      "name": "channel_history_and_age",
+      "features": 3,
+      "matrix_sha256": "6b2ee16c00e7e4b3c573f63d45f9a161a75ced81e283ffda8968b8d63d54470c",
+      "primary_fold_mae": [
+        0.7953445145238465,
+        0.8646786062739762,
+        0.7944864432433614,
+        0.8473188853912093,
+        0.8374823591274457
+      ],
+      "secondary_fold_mae": [
+        0.8354878444337164,
+        0.8299856804662802,
+        0.8222934871597594,
+        0.7996080922751887,
+        0.7573136863754192
+      ]
+    },
+    {
+      "name": "channel_duration_category_title_topic",
+      "features": 529,
+      "matrix_sha256": "ce0904cfb85e67b3c4e9fcc3aa585e83ae0647c47ef1338689137f50ab2139a8",
+      "primary_fold_mae": [
+        0.8180950988146812,
+        0.8887392639557389,
+        0.8239499258444176,
+        0.8787908410173982,
+        0.8782724271374466
+      ],
+      "secondary_fold_mae": [
+        0.8778144090953393,
+        0.8560835413570339,
+        0.8335729438084162,
+        0.8062225143106295,
+        0.7645902420165085
+      ]
+    },
+    {
+      "name": "baseline_plus_rubric",
+      "features": 537,
+      "matrix_sha256": "b17183abcff7a66a9b5b5d06df24ba07b6933ab6301f58b444c1b883419fc2fc",
+      "primary_fold_mae": [
+        0.8177369651357291,
+        0.8893329941150142,
+        0.82536329535881,
+        0.8803628353561647,
+        0.8775574846895765
+      ],
+      "secondary_fold_mae": [
+        0.8753407124659961,
+        0.8554257200695498,
+        0.8346537910061314,
+        0.8071726521728196,
+        0.7661574052193915
+      ]
+    },
+    {
+      "name": "baseline_plus_frozen_embeddings_and_interactions",
+      "features": 1553,
+      "matrix_sha256": "1155a1ab35cf699506a02f76f0da43db8f2b02996c46ee6a92a7ecbab3bddc7b",
+      "primary_fold_mae": [
+        0.8697081473890296,
+        0.9242231832710639,
+        0.8526142429801835,
+        0.9215287936445699,
+        0.9217777682307916
+      ],
+      "secondary_fold_mae": [
+        0.9556698082594697,
+        0.9001626449568655,
+        0.8744405205959807,
+        0.8297641793197654,
+        0.7912151420009915
+      ]
+    },
+    {
+      "name": "full_multimodal",
+      "features": 1585,
+      "matrix_sha256": "92eb0dac67117c0d1c7159e545c2a2a4d23fd84c790c111cd6a3f1d090a79335",
+      "primary_fold_mae": [
+        0.8710061968882674,
+        0.9249595749904072,
+        0.8597217517075715,
+        0.9215892689235067,
+        0.9200844688549894
+      ],
+      "secondary_fold_mae": [
+        0.9589167907767655,
+        0.901670106260794,
+        0.8747699509335,
+        0.8316220837223468,
+        0.792001286252481
+      ]
+    },
+    {
+      "name": "adaptive_history_plus_relative_thumbnail",
+      "features": 59,
+      "matrix_sha256": "d74171283352b0bbccfcd6c01e21f98a928ffb98a19c72baa34954ba645f8a83",
+      "primary_fold_mae": [
+        0.7678629371255784,
+        0.847334183386972,
+        0.7707477634708604,
+        0.824633749543916,
+        0.8142861184879734
+      ],
+      "secondary_fold_mae": [
+        0.808023963885493,
+        0.8082135883911707,
+        0.8011882086900791,
+        0.7792719873509395,
+        0.7294139065850789
+      ]
+    }
+  ],
+  "gates": {
+    "entire_channels_held_out": {
+      "regression": {
+        "passed": true
+      },
+      "ranking": {
+        "passed": true
+      },
+      "calibration": {
+        "passed": true
+      },
+      "controls": {
+        "passed": true
+      },
+      "passed": true
+    },
+    "rolling_chronological": {
+      "regression": {
+        "passed": true
+      },
+      "ranking": {
+        "passed": true
+      },
+      "calibration": {
+        "passed": true
+      },
+      "controls": {
+        "passed": true
+      },
+      "passed": true
+    }
+  },
+  "controls": {
+    "entire_channels_held_out": {
+      "image_shuffle": {
+        "evaluated": true,
+        "comparator": "matched_adaptive_history_without_thumbnail",
+        "incremental_mae_gain": -0.0002508235438047556,
+        "ci95": [
+          -0.0005536561853933578,
+          5.5847082147081125e-05
+        ],
+        "removes_gain": true,
+        "matrix_sha256": "bfbcc96c0909af822f01592154e10cb7de77ceb88636868c436b376f34b1d774",
+        "comparator_matrix_sha256": "4fdcf2769c6b9c4d66a408b7787b7f03f7ef8390089bdcadefa98e8f56f5ac45"
+      },
+      "title_image_mismatch": {
+        "evaluated": true,
+        "comparator": "selected_adaptive_with_correct_title_image_pair",
+        "incremental_mae_gain": -0.0005462362701564416,
+        "ci95": [
+          -0.0009115986426829936,
+          -0.00019141804822163253
+        ],
+        "removes_gain": true,
+        "matrix_sha256": "248b8060291341f7706259b1960923eeb2a07f3ecff73bb6f1c5c92854a299bc",
+        "comparator_matrix_sha256": "d74171283352b0bbccfcd6c01e21f98a928ffb98a19c72baa34954ba645f8a83"
+      }
+    },
+    "rolling_chronological": {
+      "image_shuffle": {
+        "evaluated": true,
+        "comparator": "matched_adaptive_history_without_thumbnail",
+        "incremental_mae_gain": -0.000874175993086357,
+        "ci95": [
+          -0.0013114582979618606,
+          -0.00039978184355472893
+        ],
+        "removes_gain": true,
+        "matrix_sha256": "bfbcc96c0909af822f01592154e10cb7de77ceb88636868c436b376f34b1d774",
+        "comparator_matrix_sha256": "4fdcf2769c6b9c4d66a408b7787b7f03f7ef8390089bdcadefa98e8f56f5ac45"
+      },
+      "title_image_mismatch": {
+        "evaluated": true,
+        "comparator": "selected_adaptive_with_correct_title_image_pair",
+        "incremental_mae_gain": -0.0009997974575386489,
+        "ci95": [
+          -0.001585348222264319,
+          -0.0004142859765442853
+        ],
+        "removes_gain": true,
+        "matrix_sha256": "248b8060291341f7706259b1960923eeb2a07f3ecff73bb6f1c5c92854a299bc",
+        "comparator_matrix_sha256": "d74171283352b0bbccfcd6c01e21f98a928ffb98a19c72baa34954ba645f8a83"
+      }
+    }
+  },
+  "artifact_hashes": {
+    "artifacts/data/training_set.json": "f190523546efc41ebf95b01bf417ba420b81bc56f613f41aaee53b2dcb30a2fc",
+    "artifacts/data/enriched_videos.json": "e138161afcb8b0e2794323575315f2033cf0e236c6e9e90e7c089e66a3b3f775",
+    "artifacts/diagnostics/structural-cache.npz": "07e242d530642352342a5580ed5873e86ff7b64dec5ba4cb489454026a25f6e4",
+    "artifacts/v4/semantic-reference.npz": "013d87d6064279266f70f4a1d5818b786f4c33ea732f72d4996d1d246001388f",
+    "artifacts/v4/ocr-reference.npz": "7a89b2f90a86ac37f141ae4a317fe86f136e23afc8627cc6dedfb785a11f50e4",
+    "artifacts/v4/clip-embeddings.npz": "c7f67193a56ee6a68b61875565c73e1d8feb7c9588eed70e19d41ac90fa9d6c5",
+    "artifacts/v4/niche-rubric-reference.json": "7c8c1859a723d470d3bd29b71ea303072bfb24e06f04fa97c244e3f9f0e85acf"
+  },
+  "config_hashes": {
+    "config/v4/empirical.yaml": "8dfa194886e067da1f35d9e239f40f035acd7d3afcadb7b53506ebaa6cba27ac",
+    "config/v4/rubric.yaml": "2cfdaf74bc40f4354664e1ce4dbc512248c2337a2ee0de34e5ec530122a17988",
+    "config/v4/hook-prompts.yaml": "aa87320fbd8ceffe1752b2581d59d075469b95b7738e35a75ed3a30226b6c825"
+  }
+}

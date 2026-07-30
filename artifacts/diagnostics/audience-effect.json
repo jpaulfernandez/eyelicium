@@ -1,0 +1,2955 @@
+{
+  "note": "Diagnostic only \u2014 not a release run. artifacts/models and artifacts/reports are untouched by this script.",
+  "generated_at": "2026-07-26T16:28:53.259470+08:00",
+  "anchored_to_trained_at": "2026-07-26T07:57:55.550646+00:00",
+  "thresholds": [
+    {
+      "min_median_views": 0,
+      "channels": 413,
+      "videos": 42488,
+      "macro_channel_auc": 0.5486,
+      "ci95": [
+        0.5354,
+        0.5619
+      ],
+      "channels_above_chance": 274,
+      "pooled_auc": 0.5451,
+      "g6_pass": false
+    },
+    {
+      "min_median_views": 1000,
+      "channels": 399,
+      "videos": 41261,
+      "macro_channel_auc": 0.5485,
+      "ci95": [
+        0.5355,
+        0.5608
+      ],
+      "channels_above_chance": 270,
+      "pooled_auc": 0.5438,
+      "g6_pass": false
+    },
+    {
+      "min_median_views": 5000,
+      "channels": 390,
+      "videos": 40259,
+      "macro_channel_auc": 0.5481,
+      "ci95": [
+        0.5357,
+        0.5614
+      ],
+      "channels_above_chance": 259,
+      "pooled_auc": 0.546,
+      "g6_pass": false
+    },
+    {
+      "min_median_views": 10000,
+      "channels": 380,
+      "videos": 39381,
+      "macro_channel_auc": 0.5517,
+      "ci95": [
+        0.5387,
+        0.5651
+      ],
+      "channels_above_chance": 261,
+      "pooled_auc": 0.548,
+      "g6_pass": false
+    }
+  ],
+  "spearman_logviews_vs_channel_auc": -0.0144,
+  "smallest_third_mean_auc": 0.5505,
+  "largest_third_mean_auc": 0.5319,
+  "baseline_per_channel": [
+    {
+      "channel": "UCiLWFj4QvURy63dYTiuqUrw",
+      "title": "Mecca El News Analysis of Current Events Comedy ++",
+      "auc": 0.445,
+      "videos": 40,
+      "median_views": 1.0
+    },
+    {
+      "channel": "UCKS5JdtlSlzHVV1zZ_FNVCA",
+      "title": "Daily life routine vlog",
+      "auc": 0.3333,
+      "videos": 11,
+      "median_views": 7.0
+    },
+    {
+      "channel": "UCupoDSN10cWeymVfS-mX3Bg",
+      "title": "smart phone unboxing",
+      "auc": 0.4375,
+      "videos": 24,
+      "median_views": 8.0
+    },
+    {
+      "channel": "UCixkC6q0aBgRa1OxcFvlCAw",
+      "title": "VideoMule AI - Tutorial Maker",
+      "auc": 0.3407,
+      "videos": 38,
+      "median_views": 132.5
+    },
+    {
+      "channel": "UCXH0aHbkq6qOmS7wr6WMQIw",
+      "title": "Best Gadgets",
+      "auc": 0.5239,
+      "videos": 124,
+      "median_views": 213.5
+    },
+    {
+      "channel": "UCTeETYn5U7OLimydjU657Jg",
+      "title": "Tabizzle Tech Reviews",
+      "auc": 0.6597,
+      "videos": 127,
+      "median_views": 250.0
+    },
+    {
+      "channel": "UCC-BC61xezXaFGSufYkf9ig",
+      "title": "DailyNet Stock Investing",
+      "auc": 0.4997,
+      "videos": 111,
+      "median_views": 401.0
+    },
+    {
+      "channel": "UCk5tiFqPvdjsl7yT4mmokmg",
+      "title": "Data Science Tutorials",
+      "auc": 0.7447,
+      "videos": 148,
+      "median_views": 451.5
+    },
+    {
+      "channel": "UCKwGxMLvzB33HiYuFgfrvfA",
+      "title": "EPIC TRAVEL DESTINATIONS",
+      "auc": 0.6095,
+      "videos": 44,
+      "median_views": 453.5
+    },
+    {
+      "channel": "UC2QQdHRaMtii4SKoGjIEuhQ",
+      "title": "Laptop Factory",
+      "auc": 0.8673,
+      "videos": 36,
+      "median_views": 571.5
+    },
+    {
+      "channel": "UCF01QZPHKcFqMGG-ngBqc1w",
+      "title": "My daily life vlogs",
+      "auc": 0.4857,
+      "videos": 107,
+      "median_views": 615.0
+    },
+    {
+      "channel": "UCJ_3s6ojxvsD57WbNyzebig",
+      "title": "Ai.Tutorial",
+      "auc": 0.6082,
+      "videos": 118,
+      "median_views": 807.0
+    },
+    {
+      "channel": "UCQg1T95yZ1J_z1nBAR6gb7Q",
+      "title": "Esports Highlights",
+      "auc": 0.4906,
+      "videos": 149,
+      "median_views": 867.0
+    },
+    {
+      "channel": "UCQzza0-D8IF_WbMj2WQSrFQ",
+      "title": "Programming Training",
+      "auc": 0.5317,
+      "videos": 150,
+      "median_views": 941.0
+    },
+    {
+      "channel": "UCYKy_qNm3BVnQ6wzq2CGHJg",
+      "title": "Best Trending Gadgets",
+      "auc": 0.6065,
+      "videos": 125,
+      "median_views": 1389.0
+    },
+    {
+      "channel": "UCEcvESl6itwIlIVgjLtvypw",
+      "title": "Tech News",
+      "auc": 0.4691,
+      "videos": 143,
+      "median_views": 1683.0
+    },
+    {
+      "channel": "UC3Lh8yZe1MD-jCIXhBcVtqQ",
+      "title": "Kaza LoL Esports Highlights",
+      "auc": 0.6341,
+      "videos": 135,
+      "median_views": 2643.0
+    },
+    {
+      "channel": "UC5Dyz7MH395_C7o-nUrzjUw",
+      "title": "POLITICAL SCIENCE TUTORIALS",
+      "auc": 0.2288,
+      "videos": 150,
+      "median_views": 2893.5
+    },
+    {
+      "channel": "UCDymsU285WckEtF-scvy8AQ",
+      "title": "The Property Funder Podcast",
+      "auc": 0.7908,
+      "videos": 84,
+      "median_views": 2935.0
+    },
+    {
+      "channel": "UCdGhqK_DWpRIKS45ICqN3eQ",
+      "title": "The Music Podcast for Kids!",
+      "auc": 0.5956,
+      "videos": 60,
+      "median_views": 3949.5
+    },
+    {
+      "channel": "UC0Rqs6pyPoGaMT5HFMFdslg",
+      "title": "Synthesia",
+      "auc": 0.5167,
+      "videos": 71,
+      "median_views": 4016.0
+    },
+    {
+      "channel": "UCKQlk5qRPu8ydlG-aZ3CRHQ",
+      "title": "One Song Podcast",
+      "auc": 0.6767,
+      "videos": 126,
+      "median_views": 4148.5
+    },
+    {
+      "channel": "UC-YXnRQ1xTtcp6Vl8HXZhVg",
+      "title": "Fitness Gym Workout Now!",
+      "auc": 0.4877,
+      "videos": 108,
+      "median_views": 4692.5
+    },
+    {
+      "channel": "UCNWQOscCZ3Gs24KNYUN_RxQ",
+      "title": "The Music Podcast",
+      "auc": 0.5928,
+      "videos": 76,
+      "median_views": 5837.0
+    },
+    {
+      "channel": "UCopsLJRAqOn7B2zGrp00A5A",
+      "title": "Sienna Hong",
+      "auc": 0.3939,
+      "videos": 43,
+      "median_views": 6115.0
+    },
+    {
+      "channel": "UC_EVEua8JBc7diG26WV02IA",
+      "title": "Gadget Sidekick",
+      "auc": 0.8069,
+      "videos": 110,
+      "median_views": 6447.0
+    },
+    {
+      "channel": "UC5fZv7bPcF5j2RsfO-9OiLA",
+      "title": "Investor's Business Daily",
+      "auc": 0.6314,
+      "videos": 98,
+      "median_views": 6875.0
+    },
+    {
+      "channel": "UCl0Cp1y2cFZP0PaT6MLXqhw",
+      "title": "Ngwe Zin Lin Lett",
+      "auc": 0.4416,
+      "videos": 53,
+      "median_views": 7838.0
+    },
+    {
+      "channel": "UCeB1WYVFJ5iPy8SZHIKjjjQ",
+      "title": "Vintage Car Revival",
+      "auc": 0.4361,
+      "videos": 121,
+      "median_views": 8163.0
+    },
+    {
+      "channel": "UCDUlDJcPPOOQK-3UrxEyhAQ",
+      "title": "Roberta's Gym",
+      "auc": 0.7014,
+      "videos": 87,
+      "median_views": 9701.0
+    },
+    {
+      "channel": "UC4WC-mR3Qs0vckNd5AIa6Rw",
+      "title": "MakeUp by Annalee",
+      "auc": 0.4582,
+      "videos": 147,
+      "median_views": 9821.0
+    },
+    {
+      "channel": "UCYOj9Efw8CgRWnvw1HBNNwg",
+      "title": "Filmalysis",
+      "auc": 0.351,
+      "videos": 86,
+      "median_views": 9855.0
+    },
+    {
+      "channel": "UC8-9mdGBP5dtxEKJM2E9bHA",
+      "title": "Workout 4D",
+      "auc": 0.6268,
+      "videos": 57,
+      "median_views": 9881.0
+    },
+    {
+      "channel": "UC1AKDrz2GvLxD29W9tow66g",
+      "title": "Taren's M\u014dTTIV Method",
+      "auc": 0.4416,
+      "videos": 150,
+      "median_views": 10365.0
+    },
+    {
+      "channel": "UCBy7D-Clp4eH-bF07E4c47A",
+      "title": "Mark Dumbleton",
+      "auc": 0.5016,
+      "videos": 133,
+      "median_views": 10484.0
+    },
+    {
+      "channel": "UC5eHcBk2-vlKi0S_fVkfiAA",
+      "title": "Jokes On Us",
+      "auc": 0.4983,
+      "videos": 145,
+      "median_views": 10552.0
+    },
+    {
+      "channel": "UCTZzI5aeG1pp511XUwKeBWA",
+      "title": "Chicken Man",
+      "auc": 0.4463,
+      "videos": 44,
+      "median_views": 10633.0
+    },
+    {
+      "channel": "UCz588a4Yn6B67378Ge6TCXg",
+      "title": "Daily Routine With Purnima",
+      "auc": 0.5096,
+      "videos": 137,
+      "median_views": 10877.0
+    },
+    {
+      "channel": "UC0RalGf69iYVBFteHInyJJg",
+      "title": "OPLOLReplay",
+      "auc": 0.4787,
+      "videos": 94,
+      "median_views": 11013.0
+    },
+    {
+      "channel": "UCX393Q04gmOredHmQAjcHbQ",
+      "title": "Alexandra's Kitchen",
+      "auc": 0.5815,
+      "videos": 141,
+      "median_views": 11176.0
+    },
+    {
+      "channel": "UCJwS5_acIxMV8MvQAATUvoA",
+      "title": "I\u2019m Carl",
+      "auc": 0.584,
+      "videos": 124,
+      "median_views": 11635.5
+    },
+    {
+      "channel": "UCB-hXAnF8U_KMAgtAUUC7Aw",
+      "title": "Teachings in Education",
+      "auc": 0.5,
+      "videos": 148,
+      "median_views": 11909.5
+    },
+    {
+      "channel": "UCrXT0_LYy9eKXbrpVTuCc5w",
+      "title": "Brady Hommel",
+      "auc": 0.5518,
+      "videos": 138,
+      "median_views": 11932.5
+    },
+    {
+      "channel": "UC0oK8s58FCWQUePi32hWhdw",
+      "title": "Totally Handy",
+      "auc": 0.2389,
+      "videos": 71,
+      "median_views": 12175.0
+    },
+    {
+      "channel": "UCYci7eyojhniI_zwZ6zhFYw",
+      "title": "HIGHLIGHT ESPORTS",
+      "auc": 0.4637,
+      "videos": 68,
+      "median_views": 12199.5
+    },
+    {
+      "channel": "UCK4hXj-qZWqCKAyK2RthPpA",
+      "title": "Muskaan Routine Vlog ",
+      "auc": 0.4804,
+      "videos": 120,
+      "median_views": 12991.0
+    },
+    {
+      "channel": "UCUquVhMVEJyvyUw2xnTLanA",
+      "title": "Mae Ceramics",
+      "auc": 0.577,
+      "videos": 92,
+      "median_views": 13603.0
+    },
+    {
+      "channel": "UCr0BMA5yu3AS0alkR7kYwEQ",
+      "title": "Heart of the Keys",
+      "auc": 0.2115,
+      "videos": 104,
+      "median_views": 14274.0
+    },
+    {
+      "channel": "UCxoDMG0tvaYO5Xobvtqw5nw",
+      "title": "Smile and Learn - English",
+      "auc": 0.3622,
+      "videos": 60,
+      "median_views": 14490.0
+    },
+    {
+      "channel": "UC7Z3pkWhWSNQjN9nJRcFHOw",
+      "title": "Top Gadgets",
+      "auc": 0.3915,
+      "videos": 139,
+      "median_views": 14660.0
+    },
+    {
+      "channel": "UCcV9-3qWAakfu78ZLTYCMNw",
+      "title": "Rachel Gania",
+      "auc": 0.7456,
+      "videos": 66,
+      "median_views": 14670.0
+    },
+    {
+      "channel": "UCUvUKGDBCqJzV4OwJkQWCHg",
+      "title": "King Arthur Baking Company",
+      "auc": 0.8628,
+      "videos": 84,
+      "median_views": 14673.0
+    },
+    {
+      "channel": "UCjVwBKqRh8ckPWhfD5UDKcg",
+      "title": "Lindie Botes",
+      "auc": 0.4767,
+      "videos": 70,
+      "median_views": 14877.5
+    },
+    {
+      "channel": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "IBM Technology",
+      "auc": 0.6565,
+      "videos": 128,
+      "median_views": 14929.5
+    },
+    {
+      "channel": "UC_kqgIRwOD3XCZXXr4B6bPQ",
+      "title": "DW Classical Music",
+      "auc": 0.5028,
+      "videos": 92,
+      "median_views": 15396.5
+    },
+    {
+      "channel": "UC-W2U1IZzeGm863V3SLRkng",
+      "title": "No Fluff Academy",
+      "auc": 0.5,
+      "videos": 25,
+      "median_views": 15483.0
+    },
+    {
+      "channel": "UCNcCYR5Oe11_wbjgsvFdXTA",
+      "title": "Taste Of Pinas",
+      "auc": 0.3876,
+      "videos": 52,
+      "median_views": 15788.0
+    },
+    {
+      "channel": "UCSfb9GmCA-kaZXzNkPWLh1Q",
+      "title": "Tiny House Design",
+      "auc": 0.4515,
+      "videos": 131,
+      "median_views": 15793.0
+    },
+    {
+      "channel": "UCIIcUq-DNRXGoADi8slTSyg",
+      "title": "BBC Maestro",
+      "auc": 0.4571,
+      "videos": 102,
+      "median_views": 16109.5
+    },
+    {
+      "channel": "UCZ9FHhcIR_qf6l8KOu2m4eA",
+      "title": "Colin James",
+      "auc": 0.4141,
+      "videos": 64,
+      "median_views": 16340.5
+    },
+    {
+      "channel": "UCt6CYWI2Krl8PPSwgunVwQg",
+      "title": "Yen Bonilla",
+      "auc": 0.4837,
+      "videos": 138,
+      "median_views": 16652.0
+    },
+    {
+      "channel": "UCHy4y-8z8J_qKJNnoSejeAA",
+      "title": "Teaching Mama",
+      "auc": 0.468,
+      "videos": 145,
+      "median_views": 17431.0
+    },
+    {
+      "channel": "UCIHNcPTSFTgB_XyPirorU0A",
+      "title": "Matt Shannon",
+      "auc": 0.5673,
+      "videos": 79,
+      "median_views": 17507.0
+    },
+    {
+      "channel": "UChv0G70cYOrLs2XYuRLdwpg",
+      "title": "The Sourdough Lady",
+      "auc": 0.4911,
+      "videos": 26,
+      "median_views": 17586.5
+    },
+    {
+      "channel": "UC8Y-jrV8oR3s2Ix4viDkZtA",
+      "title": "Food Network",
+      "auc": 0.5543,
+      "videos": 92,
+      "median_views": 18234.0
+    },
+    {
+      "channel": "UCIlVelUo0gceyZzPRlHVdEA",
+      "title": "Antidote Band Official",
+      "auc": 0.7,
+      "videos": 61,
+      "median_views": 18283.0
+    },
+    {
+      "channel": "UCY8J23P_GQHPoGh2XetHGdQ",
+      "title": "Helly's Simple Recipe",
+      "auc": 0.4281,
+      "videos": 145,
+      "median_views": 18338.0
+    },
+    {
+      "channel": "UC96-Yl8duwq6fGmLNBvmlMw",
+      "title": "Syts",
+      "auc": 0.6095,
+      "videos": 41,
+      "median_views": 18356.0
+    },
+    {
+      "channel": "UCZm4swrljYQj3CgC1pfgkAw",
+      "title": "The Pioneer Home ",
+      "auc": 0.6302,
+      "videos": 122,
+      "median_views": 18357.5
+    },
+    {
+      "channel": "UCnnOksyxFnRBGHK1ZyLRJGA",
+      "title": "This Messy Happy",
+      "auc": 0.5881,
+      "videos": 131,
+      "median_views": 18600.0
+    },
+    {
+      "channel": "UCTWbP-2W-_6mzWLg2oZmT7Q",
+      "title": "RetroGamingNow",
+      "auc": 0.6143,
+      "videos": 41,
+      "median_views": 18603.0
+    },
+    {
+      "channel": "UC7t6QJ4u8qF8pI-vibX-BUQ",
+      "title": "WORKOUT",
+      "auc": 0.5159,
+      "videos": 140,
+      "median_views": 18672.0
+    },
+    {
+      "channel": "UC7eaRqtonpyiYw0Pns0Au_g",
+      "title": "remhq",
+      "auc": 0.5395,
+      "videos": 110,
+      "median_views": 18762.0
+    },
+    {
+      "channel": "UCIOfh-DOunoYWuk2x1numKg",
+      "title": "Gela Mac",
+      "auc": 0.5283,
+      "videos": 42,
+      "median_views": 18953.0
+    },
+    {
+      "channel": "UCm7_e6inH4ve4PQiYv3M8Kg",
+      "title": "Beyond The Oak Woodworking",
+      "auc": 0.58,
+      "videos": 20,
+      "median_views": 19215.0
+    },
+    {
+      "channel": "UCAsrBI8L6i7764mpqulm53g",
+      "title": "Painting Portraits in Oils with Arthur Gain",
+      "auc": 0.6048,
+      "videos": 29,
+      "median_views": 19652.0
+    },
+    {
+      "channel": "UCxXvigD355ALunI2mg8VU0Q",
+      "title": "How To In 5 Minutes",
+      "auc": 0.5994,
+      "videos": 120,
+      "median_views": 19713.5
+    },
+    {
+      "channel": "UCDWRb8GFKtrRJN8X7Y7AGYg",
+      "title": "pilar maria",
+      "auc": 0.5516,
+      "videos": 55,
+      "median_views": 19749.0
+    },
+    {
+      "channel": "UC3SMD6xIFc4v2bDTRqb1VyA",
+      "title": "Life Is A Story",
+      "auc": 0.5237,
+      "videos": 133,
+      "median_views": 20016.0
+    },
+    {
+      "channel": "UCJ8K3O-n9Mdcxv0mtV4xdCw",
+      "title": "The Vanguard Wall Podcast",
+      "auc": 0.3226,
+      "videos": 125,
+      "median_views": 20740.0
+    },
+    {
+      "channel": "UCJ-Q3hFmYN-XnpS8JKY_G-w",
+      "title": "Footy on Nine",
+      "auc": 0.7561,
+      "videos": 86,
+      "median_views": 20811.0
+    },
+    {
+      "channel": "UCBMKymQczkDxCpE1R2vvA4Q",
+      "title": "Joshua Becker",
+      "auc": 0.7374,
+      "videos": 121,
+      "median_views": 20861.0
+    },
+    {
+      "channel": "UCPa0bvFsR1mbBpk5mIPFGLA",
+      "title": "Vincent Chan",
+      "auc": 0.9106,
+      "videos": 78,
+      "median_views": 20888.5
+    },
+    {
+      "channel": "UCaRak5TaHSILxHvwxWcLzkw",
+      "title": "Sugar Spun Run",
+      "auc": 0.4738,
+      "videos": 51,
+      "median_views": 20969.0
+    },
+    {
+      "channel": "UCv9ingiPmqKs6ejZV2Pt6Dw",
+      "title": "Shervin Shares",
+      "auc": 0.5355,
+      "videos": 61,
+      "median_views": 21190.0
+    },
+    {
+      "channel": "UCyGYUrC2IvaHWoX6dwEsrMA",
+      "title": "Mark Smith",
+      "auc": 0.4394,
+      "videos": 23,
+      "median_views": 21197.0
+    },
+    {
+      "channel": "UCVKZ9B3dsmzuHXzcaEm82VQ",
+      "title": "Pinoy Techdad",
+      "auc": 0.6524,
+      "videos": 105,
+      "median_views": 21227.0
+    },
+    {
+      "channel": "UChzGpLb-5lOcdyNtkbeL-qA",
+      "title": "Learn How to Sign",
+      "auc": 0.3382,
+      "videos": 143,
+      "median_views": 21274.0
+    },
+    {
+      "channel": "UCpmKjeQj6WCuHeBv2cVArLg",
+      "title": "Percepcar USA \ud83c\uddfa\ud83c\uddf8 ",
+      "auc": 0.7694,
+      "videos": 76,
+      "median_views": 21296.5
+    },
+    {
+      "channel": "UCvjCGQqOuBAILkxVAoGMlBw",
+      "title": "Nikon Europe",
+      "auc": 0.6494,
+      "videos": 75,
+      "median_views": 21513.0
+    },
+    {
+      "channel": "UC8c1ioTr-GoXoB7p5JydYkg",
+      "title": "Grant Bakes",
+      "auc": 0.6674,
+      "videos": 132,
+      "median_views": 22116.0
+    },
+    {
+      "channel": "UC5RByeSeEN_aGhg1fq0TQWA",
+      "title": "Maya Lee",
+      "auc": 0.5049,
+      "videos": 95,
+      "median_views": 23079.0
+    },
+    {
+      "channel": "UC_SbhS8Zw1bRzesOSdxLjnQ",
+      "title": "The KoolPals",
+      "auc": 0.718,
+      "videos": 57,
+      "median_views": 23153.0
+    },
+    {
+      "channel": "UCleEvOcQVTb5y2CeIixj0Gg",
+      "title": "Thomas Thorogood",
+      "auc": 0.5773,
+      "videos": 125,
+      "median_views": 23282.0
+    },
+    {
+      "channel": "UC4cDYr3WsGZ97YX73akt90A",
+      "title": "Gadget Tech Tips 2",
+      "auc": 0.6991,
+      "videos": 142,
+      "median_views": 23414.5
+    },
+    {
+      "channel": "UCshnHfTtQI0J7hLgsIn32LQ",
+      "title": "Paul Hollywood",
+      "auc": 0.5522,
+      "videos": 137,
+      "median_views": 23421.0
+    },
+    {
+      "channel": "UCGXfqzVEZr0XaZLWG3_HniA",
+      "title": "The Media Insider",
+      "auc": 0.5116,
+      "videos": 82,
+      "median_views": 23485.5
+    },
+    {
+      "channel": "UC0cd_-e49hZpWLH3UIwoWRA",
+      "title": "Professor Dave Explains",
+      "auc": 0.4988,
+      "videos": 140,
+      "median_views": 23495.0
+    },
+    {
+      "channel": "UCjpLdeHe7J64Pk9Ha5-EG7Q",
+      "title": "2 Worlds Collide Podcast",
+      "auc": 0.4566,
+      "videos": 130,
+      "median_views": 23816.0
+    },
+    {
+      "channel": "UCr_fqYBYxZLzo2DiyB2do-A",
+      "title": "elysse daVega",
+      "auc": 0.6494,
+      "videos": 64,
+      "median_views": 24293.5
+    },
+    {
+      "channel": "UCPqKi2hJgQjAJ-XAJzMT3VA",
+      "title": "Keep it Sweet Kitchen",
+      "auc": 0.4568,
+      "videos": 36,
+      "median_views": 24344.0
+    },
+    {
+      "channel": "UCLhZmW5XtcW0jGVTh3gCCHw",
+      "title": "TheKacperosEN",
+      "auc": 0.5029,
+      "videos": 139,
+      "median_views": 25634.0
+    },
+    {
+      "channel": "UCIZd6Z3shUYFzZH1KFVJSPA",
+      "title": "waddellwebisodes",
+      "auc": 0.503,
+      "videos": 118,
+      "median_views": 25890.5
+    },
+    {
+      "channel": "UCZGMjnFwrqPZRdLICyw26Qg",
+      "title": "alyanna ross",
+      "auc": 0.5832,
+      "videos": 133,
+      "median_views": 26549.0
+    },
+    {
+      "channel": "UCEPWaN-XiZqEQAPiwvBa3ng",
+      "title": "Tae Kim - Financial Tortoise",
+      "auc": 0.5829,
+      "videos": 148,
+      "median_views": 26650.0
+    },
+    {
+      "channel": "UCsi1icQ0MmDnRGnre5tN4Ow",
+      "title": "Sailing Jibsea",
+      "auc": 0.631,
+      "videos": 99,
+      "median_views": 26659.0
+    },
+    {
+      "channel": "UCGqQr5XRhcN4wBkVCEejQsQ",
+      "title": "Some Guy Who Knows Stuff",
+      "auc": 0.4394,
+      "videos": 102,
+      "median_views": 26754.0
+    },
+    {
+      "channel": "UChmo6Y7Y0Oned_Y3FdonWzA",
+      "title": "Brigette Laurie",
+      "auc": 0.5395,
+      "videos": 45,
+      "median_views": 26949.0
+    },
+    {
+      "channel": "UC8RsgHUHK_0sx81wBJqUnZA",
+      "title": "Sonya's Prep",
+      "auc": 0.6699,
+      "videos": 118,
+      "median_views": 26968.5
+    },
+    {
+      "channel": "UCqh8w-GY6v0vgwIn_iWt87A",
+      "title": "Andrew Marc David",
+      "auc": 0.5667,
+      "videos": 146,
+      "median_views": 27490.5
+    },
+    {
+      "channel": "UCr1k1sk6H2Wd_4Ku_l7Ax0w",
+      "title": "sofia manzano",
+      "auc": 0.4897,
+      "videos": 79,
+      "median_views": 27533.0
+    },
+    {
+      "channel": "UCL_v4tC26PvOFytV1_eEVSg",
+      "title": "Marko - WhiteBoard Finance",
+      "auc": 0.5234,
+      "videos": 136,
+      "median_views": 27688.5
+    },
+    {
+      "channel": "UCckKR1kDbRKXJArtGYh6drQ",
+      "title": "Live 8",
+      "auc": 0.619,
+      "videos": 71,
+      "median_views": 28161.0
+    },
+    {
+      "channel": "UCEc7koXK6HY4aOhw7u3N9Xg",
+      "title": "Teacher Aya Online Tutor",
+      "auc": 0.6007,
+      "videos": 143,
+      "median_views": 28176.0
+    },
+    {
+      "channel": "UC5DhEABQEFsIrUhNKNWuM9Q",
+      "title": "Specific Love Creations",
+      "auc": 0.5974,
+      "videos": 144,
+      "median_views": 28263.5
+    },
+    {
+      "channel": "UC-v54XQalOcx5yco3aTixrg",
+      "title": "Chigz Tech Reviews",
+      "auc": 0.4933,
+      "videos": 120,
+      "median_views": 28453.0
+    },
+    {
+      "channel": "UCKRp9QaI8QAzKUWp8nU0uhQ",
+      "title": "English Unleashed: The Podcast",
+      "auc": 0.4559,
+      "videos": 140,
+      "median_views": 28561.5
+    },
+    {
+      "channel": "UCIjGKyrdT4Gja0VLO40RlOw",
+      "title": "Metatron",
+      "auc": 0.5737,
+      "videos": 130,
+      "median_views": 28762.5
+    },
+    {
+      "channel": "UC7IXz9YMFoNY5lACIOVkO5w",
+      "title": "Jorman Home Designs",
+      "auc": 0.4077,
+      "videos": 51,
+      "median_views": 28909.0
+    },
+    {
+      "channel": "UC3CeAwrY7HhhytgbYhiJp4Q",
+      "title": "lulaloopsey",
+      "auc": 0.8106,
+      "videos": 99,
+      "median_views": 29106.0
+    },
+    {
+      "channel": "UCYwOOHF1BZ_hqPVnLnrT_fw",
+      "title": "Chill Dude Explains",
+      "auc": 0.5194,
+      "videos": 113,
+      "median_views": 29423.0
+    },
+    {
+      "channel": "UCZ1Oc-ZnlRAQyYY1XsQLd-A",
+      "title": "Mia Animation",
+      "auc": 0.5623,
+      "videos": 139,
+      "median_views": 29582.0
+    },
+    {
+      "channel": "UCnLpK6G1cSFtunEgs2TsCnw",
+      "title": "Pangolin Wildlife Photography",
+      "auc": 0.6676,
+      "videos": 38,
+      "median_views": 29976.0
+    },
+    {
+      "channel": "UCv8G-xZ_BBGufjbN6jbvLMQ",
+      "title": "Chocolate Sundaes Comedy",
+      "auc": 0.5052,
+      "videos": 126,
+      "median_views": 30098.0
+    },
+    {
+      "channel": "UCQKWCDl0BKMIAj-mrjLIySg",
+      "title": "Sylvia Kim",
+      "auc": 0.9105,
+      "videos": 39,
+      "median_views": 30145.0
+    },
+    {
+      "channel": "UCo1SVuhySkvvbMxWljBSY1g",
+      "title": "Expedition Drenched",
+      "auc": 0.6113,
+      "videos": 147,
+      "median_views": 30490.0
+    },
+    {
+      "channel": "UC2eAkGnSAo2PZZrcuutV2-g",
+      "title": "Car Restoration",
+      "auc": 0.5862,
+      "videos": 104,
+      "median_views": 30534.5
+    },
+    {
+      "channel": "UCvlVuntLjdURVD3b3Hx7kxw",
+      "title": "Dry Bar Comedy",
+      "auc": 0.4782,
+      "videos": 115,
+      "median_views": 30624.0
+    },
+    {
+      "channel": "UCWZwfV3ICOt3uEPpW6hYK4g",
+      "title": "AI Foundations",
+      "auc": 0.6337,
+      "videos": 148,
+      "median_views": 30699.5
+    },
+    {
+      "channel": "UCzKNn1SxrLobzWemQ9HItNA",
+      "title": "earMUSIC",
+      "auc": 0.6866,
+      "videos": 126,
+      "median_views": 31226.0
+    },
+    {
+      "channel": "UCAuUUnT6oDeKwE6v1NGQxug",
+      "title": "TED",
+      "auc": 0.4797,
+      "videos": 122,
+      "median_views": 31555.5
+    },
+    {
+      "channel": "UCqd2hbtE2N9fb0D2nTrLT1w",
+      "title": "Lowe's Home Improvement",
+      "auc": 0.5267,
+      "videos": 60,
+      "median_views": 31889.5
+    },
+    {
+      "channel": "UCsWLcxLC1B-MLCeIpYtPiMw",
+      "title": "BeardedVikingWoodWorks",
+      "auc": 0.7398,
+      "videos": 127,
+      "median_views": 31901.0
+    },
+    {
+      "channel": "UCBKhdILeDie8iLkap216g7g",
+      "title": "In Depth Tech Reviews",
+      "auc": 0.6017,
+      "videos": 144,
+      "median_views": 31979.0
+    },
+    {
+      "channel": "UCezJ2OMlEwVJ5tMitCYL6DQ",
+      "title": "Culinary Exploration",
+      "auc": 0.5505,
+      "videos": 126,
+      "median_views": 32013.0
+    },
+    {
+      "channel": "UCSE6bU26riJK7_tYmhubh7w",
+      "title": "Floberg Runs",
+      "auc": 0.5258,
+      "videos": 144,
+      "median_views": 32197.5
+    },
+    {
+      "channel": "UCq71kk9ucgkNapX3RCriKKw",
+      "title": "Kris Hui",
+      "auc": 0.4985,
+      "videos": 122,
+      "median_views": 32348.5
+    },
+    {
+      "channel": "UCoU0PYNZQXRhFrDdffDCVhQ",
+      "title": "Jan Wegener",
+      "auc": 0.4268,
+      "videos": 148,
+      "median_views": 32817.5
+    },
+    {
+      "channel": "UCK7tptUDHh-RYDsdxO1-5QQ",
+      "title": "The Wall Street Journal",
+      "auc": 0.7357,
+      "videos": 126,
+      "median_views": 33588.0
+    },
+    {
+      "channel": "UC_cznB5YZZmvAmeq7Y3EriQ",
+      "title": "Stated Clearly",
+      "auc": 0.8165,
+      "videos": 63,
+      "median_views": 34019.0
+    },
+    {
+      "channel": "UC9SLXh5V1bwFiS82DTRUx8A",
+      "title": "Austin Williams",
+      "auc": 0.5877,
+      "videos": 149,
+      "median_views": 34231.0
+    },
+    {
+      "channel": "UCQdI1zYa-0MvrGpCPNYj2CA",
+      "title": "Urban Planner Explained",
+      "auc": 0.6064,
+      "videos": 50,
+      "median_views": 35868.5
+    },
+    {
+      "channel": "UCKRZ3VMW6p1JzTJbHoXxfmA",
+      "title": "Joy of Languages. Italian",
+      "auc": 0.4576,
+      "videos": 83,
+      "median_views": 36046.0
+    },
+    {
+      "channel": "UCZgE8_DGeiw89xnvt_7BzyQ",
+      "title": "OneTake",
+      "auc": 0.4329,
+      "videos": 129,
+      "median_views": 36046.0
+    },
+    {
+      "channel": "UCa8g_5cRhATCMNMI7xlLJzQ",
+      "title": "Sulit Tech Reviews",
+      "auc": 0.6011,
+      "videos": 143,
+      "median_views": 37130.0
+    },
+    {
+      "channel": "UCcl83sSKVJpPLylAvXYTM7Q",
+      "title": "The Bread Code",
+      "auc": 0.609,
+      "videos": 121,
+      "median_views": 37643.0
+    },
+    {
+      "channel": "UCa1w8_QFAteJ0rSSw_FlhNw",
+      "title": "Big Bang Academy Kids",
+      "auc": 0.46,
+      "videos": 60,
+      "median_views": 37842.5
+    },
+    {
+      "channel": "UCSLClJLzdUMRMe0E4SPfc-w",
+      "title": "731 Woodworks",
+      "auc": 0.8156,
+      "videos": 100,
+      "median_views": 38116.0
+    },
+    {
+      "channel": "UCDkJEEIifDzR_2K2p9tnwYQ",
+      "title": "Tony & Chelsea Northrup",
+      "auc": 0.5393,
+      "videos": 121,
+      "median_views": 38187.0
+    },
+    {
+      "channel": "UCQxsahIsaO7_nDwVlFRMQiA",
+      "title": "Ludovico Einaudi",
+      "auc": 0.3717,
+      "videos": 67,
+      "median_views": 38547.0
+    },
+    {
+      "channel": "UC4QUrgCbDNfSf5LNHfX2MOA",
+      "title": "Smpl Builds",
+      "auc": 0.6446,
+      "videos": 118,
+      "median_views": 38653.5
+    },
+    {
+      "channel": "UCHO4SB8YuR5GOUkmy0D1VhA",
+      "title": "Abandoned Cars TV",
+      "auc": 0.4711,
+      "videos": 30,
+      "median_views": 38837.5
+    },
+    {
+      "channel": "UC9wMJIgU25UtMV3arDeHDyA",
+      "title": "Collative Learning",
+      "auc": 0.4113,
+      "videos": 147,
+      "median_views": 38960.0
+    },
+    {
+      "channel": "UCXv9Uldvn0NbB4SUhogZi1g",
+      "title": "Lauren I A Bright Moment",
+      "auc": 0.3967,
+      "videos": 112,
+      "median_views": 39002.5
+    },
+    {
+      "channel": "UCt4-LibfiYx9Knfcy60WQuw",
+      "title": "Hausgemachte Rezepte",
+      "auc": 0.451,
+      "videos": 149,
+      "median_views": 39074.0
+    },
+    {
+      "channel": "UCNHDt6E1ZpHY-YECxEWccUA",
+      "title": "Learning Time with Timmy",
+      "auc": 0.7028,
+      "videos": 100,
+      "median_views": 39149.0
+    },
+    {
+      "channel": "UCN-hOZFWCa3eDJ-tIbIUDJg",
+      "title": "Welder Plus",
+      "auc": 0.5328,
+      "videos": 130,
+      "median_views": 39238.0
+    },
+    {
+      "channel": "UC9Zp0PrjNbs4nwQNdkquRug",
+      "title": "Radiology Tutorials",
+      "auc": 0.5056,
+      "videos": 150,
+      "median_views": 39429.5
+    },
+    {
+      "channel": "UCaipqYFk8bhIs1Gyqmm_Yxg",
+      "title": "Design Seed",
+      "auc": 0.7814,
+      "videos": 43,
+      "median_views": 39569.0
+    },
+    {
+      "channel": "UCdfq8-581QVUtVsa8ChVnDQ",
+      "title": "Wish 107.5",
+      "auc": 0.4836,
+      "videos": 68,
+      "median_views": 39984.0
+    },
+    {
+      "channel": "UCNEivDpQhAGX6nbzpqPvLIg",
+      "title": "Yorkshire Car Restoration",
+      "auc": 0.5703,
+      "videos": 137,
+      "median_views": 40017.0
+    },
+    {
+      "channel": "UC7iCSSpCsNw34E1o0DwgJBA",
+      "title": "Gadget Tech Tips",
+      "auc": 0.5579,
+      "videos": 144,
+      "median_views": 40904.5
+    },
+    {
+      "channel": "UChE1ITybdxli24dHaO6TPEA",
+      "title": "Georgii Cherkin",
+      "auc": 0.3972,
+      "videos": 100,
+      "median_views": 41477.0
+    },
+    {
+      "channel": "UCZzfOkvfLKdKYEWAZ_Vc0zg",
+      "title": "Toddler Fun Learning",
+      "auc": 0.6987,
+      "videos": 80,
+      "median_views": 41706.0
+    },
+    {
+      "channel": "UCXcTkcC_H4XeDGfJ7rQGJaw",
+      "title": "Lucas Blue",
+      "auc": 0.5301,
+      "videos": 137,
+      "median_views": 41847.0
+    },
+    {
+      "channel": "UCESCdB5zKn5KAb8dG2Q2zdw",
+      "title": "Nicklas Rossner",
+      "auc": 0.6805,
+      "videos": 124,
+      "median_views": 42101.5
+    },
+    {
+      "channel": "UCvQECJukTDE2i6aCoMnS-Vg",
+      "title": "Big Think",
+      "auc": 0.7404,
+      "videos": 125,
+      "median_views": 42441.0
+    },
+    {
+      "channel": "UC2ZhayntpSMLKJL-weD6oHg",
+      "title": "Vladimir Volegov",
+      "auc": 0.6814,
+      "videos": 105,
+      "median_views": 42843.0
+    },
+    {
+      "channel": "UCcYz479zVIZ2JPSPaXHPKGA",
+      "title": "Chuck Black",
+      "auc": 0.4743,
+      "videos": 144,
+      "median_views": 43643.5
+    },
+    {
+      "channel": "UCh39IWu1XUSScEOuXCJ3J1A",
+      "title": "JASCOgoods",
+      "auc": 0.7902,
+      "videos": 84,
+      "median_views": 44619.0
+    },
+    {
+      "channel": "UCAlhR6RxXQux2LWok1cIL6w",
+      "title": "FilmSpeak",
+      "auc": 0.523,
+      "videos": 135,
+      "median_views": 45064.0
+    },
+    {
+      "channel": "UChp8olUFEI7K_4f5qEuL94A",
+      "title": "Toddler Learning Songs & Cartoons",
+      "auc": 0.6727,
+      "videos": 77,
+      "median_views": 45943.0
+    },
+    {
+      "channel": "UCkHdBeQ4DuvBXTahMYZVlMA",
+      "title": "Kenji Explains",
+      "auc": 0.5256,
+      "videos": 81,
+      "median_views": 46422.0
+    },
+    {
+      "channel": "UClYhOGHRF0jDXDA3qHjzDNg",
+      "title": "Design Will Save The World",
+      "auc": 0.533,
+      "videos": 67,
+      "median_views": 47449.0
+    },
+    {
+      "channel": "UC-vlZFFRyWKx-d3LpoAhNfg",
+      "title": "Ben Is Running",
+      "auc": 0.5203,
+      "videos": 124,
+      "median_views": 48114.0
+    },
+    {
+      "channel": "UC29yhIE03NOh8l3ILsMo5IQ",
+      "title": "Turn Studio",
+      "auc": 0.375,
+      "videos": 17,
+      "median_views": 48931.0
+    },
+    {
+      "channel": "UCLu1jSLRGzVgOsViFic42Gg",
+      "title": "HomeCookingShow",
+      "auc": 0.6411,
+      "videos": 96,
+      "median_views": 48960.0
+    },
+    {
+      "channel": "UCD23yCMHH9klNSACF4DqliA",
+      "title": "Jonathan Carson",
+      "auc": 0.9705,
+      "videos": 42,
+      "median_views": 49154.5
+    },
+    {
+      "channel": "UCR2uKe0PFh7GYcPHzBJAdKA",
+      "title": "Tails Jekel",
+      "auc": 0.4608,
+      "videos": 103,
+      "median_views": 51077.0
+    },
+    {
+      "channel": "UCCbHi1nC4la_zEsrTJZ-IuQ",
+      "title": "danie",
+      "auc": 0.5651,
+      "videos": 52,
+      "median_views": 51385.5
+    },
+    {
+      "channel": "UCVjsbqKtxkLt7bal4NWRjJQ",
+      "title": "The Take",
+      "auc": 0.6658,
+      "videos": 120,
+      "median_views": 51440.5
+    },
+    {
+      "channel": "UCX7dV4OPDSutwMUauSD5AAA",
+      "title": "The Running Channel",
+      "auc": 0.5365,
+      "videos": 48,
+      "median_views": 51547.0
+    },
+    {
+      "channel": "UCGTlkRdT-pDthfRwlMLil-g",
+      "title": "Shelby Sherritt",
+      "auc": 0.3135,
+      "videos": 71,
+      "median_views": 52074.0
+    },
+    {
+      "channel": "UCj7RsqS-tx7rTr36VbcsDfw",
+      "title": "Oriental Express PH",
+      "auc": 0.5519,
+      "videos": 43,
+      "median_views": 52555.0
+    },
+    {
+      "channel": "UCAu6iO8En48gGBcEzoUl-sA",
+      "title": "Micro Four Nerds",
+      "auc": 0.5042,
+      "videos": 135,
+      "median_views": 52978.0
+    },
+    {
+      "channel": "UChUi5Gm8w-S_d6dS31cFCnQ",
+      "title": "Steve Perry",
+      "auc": 0.6173,
+      "videos": 127,
+      "median_views": 53646.0
+    },
+    {
+      "channel": "UCpnyVXM0hAd6BAjSrmZ8GfQ",
+      "title": "The Writer's Block",
+      "auc": 0.5548,
+      "videos": 75,
+      "median_views": 54030.0
+    },
+    {
+      "channel": "UCb9sy84UQUOAL5To0IPotpw",
+      "title": "DIVE TALK",
+      "auc": 0.5605,
+      "videos": 147,
+      "median_views": 55012.0
+    },
+    {
+      "channel": "UCrhrgnyufxBDV9edSuzukDQ",
+      "title": "The Analyst",
+      "auc": 0.4743,
+      "videos": 150,
+      "median_views": 55053.5
+    },
+    {
+      "channel": "UCDy5K4UNhE3l9-3mu9V-d3A",
+      "title": "How People Make Money",
+      "auc": 0.3498,
+      "videos": 45,
+      "median_views": 55541.0
+    },
+    {
+      "channel": "UCst-F1upPxpie6i_jA6vpRw",
+      "title": "Mary Bautista",
+      "auc": 0.8233,
+      "videos": 99,
+      "median_views": 56129.0
+    },
+    {
+      "channel": "UCwcE-VxM65GPJj4eVma2GMw",
+      "title": "Lucky",
+      "auc": 0.4854,
+      "videos": 37,
+      "median_views": 56486.0
+    },
+    {
+      "channel": "UCxNlX8AUIh2nlLf4IL1DWzg",
+      "title": "The Vile Eye",
+      "auc": 0.6044,
+      "videos": 144,
+      "median_views": 56551.5
+    },
+    {
+      "channel": "UCSmwOCqzjnQksFn0t7ARkkw",
+      "title": "Jacob Koller / The Mad Arranger (Jacob Koller)",
+      "auc": 0.534,
+      "videos": 150,
+      "median_views": 58640.5
+    },
+    {
+      "channel": "UC6UbiyGEGkF5iuqKRsShCOg",
+      "title": "Valentina Lisitsa QOR Records Official channel",
+      "auc": 0.558,
+      "videos": 127,
+      "median_views": 59731.0
+    },
+    {
+      "channel": "UCoHhuummRZaIVX7bD4t2czg",
+      "title": "Professor Leonard",
+      "auc": 0.4999,
+      "videos": 150,
+      "median_views": 60692.0
+    },
+    {
+      "channel": "UCThXXIyRxNGpn1qc3Gxs5lQ",
+      "title": "Lena Danya",
+      "auc": 0.6301,
+      "videos": 103,
+      "median_views": 61664.0
+    },
+    {
+      "channel": "UCxAS_aK7sS2x_bqnlJHDSHw",
+      "title": "America's Test Kitchen",
+      "auc": 0.5154,
+      "videos": 79,
+      "median_views": 61782.0
+    },
+    {
+      "channel": "UCwpFTjvVii3iHzCi6pqqcRQ",
+      "title": "Kate Brock",
+      "auc": 0.5231,
+      "videos": 136,
+      "median_views": 62966.0
+    },
+    {
+      "channel": "UCIEv3lZ_tNXHzL3ox-_uUGQ",
+      "title": "Gordon Ramsay",
+      "auc": 0.6144,
+      "videos": 133,
+      "median_views": 65488.0
+    },
+    {
+      "channel": "UCUhDtHSihdI2isxcfh7nWgg",
+      "title": "Janitorial Writer",
+      "auc": 0.6942,
+      "videos": 110,
+      "median_views": 66441.0
+    },
+    {
+      "channel": "UCgMJGv4cQl8-q71AyFeFmtg",
+      "title": "ScreenCrush",
+      "auc": 0.78,
+      "videos": 120,
+      "median_views": 66452.0
+    },
+    {
+      "channel": "UCKRpNGoWuyFaCy3CC0OTYXA",
+      "title": "Oldtimer Restauration Werkstatt",
+      "auc": 0.5428,
+      "videos": 120,
+      "median_views": 66754.0
+    },
+    {
+      "channel": "UCtYLUTtgS3k1Fg4y5tAhLbw",
+      "title": "StatQuest with Josh Starmer",
+      "auc": 0.5236,
+      "videos": 129,
+      "median_views": 66809.0
+    },
+    {
+      "channel": "UCGLGVRO_9qDc8VDGGMTcUiQ",
+      "title": "Speak English With Tiffani",
+      "auc": 0.6142,
+      "videos": 145,
+      "median_views": 67600.0
+    },
+    {
+      "channel": "UCx9JiwPgJHy4cMThY4nmQmA",
+      "title": "Dani Connor Wild",
+      "auc": 0.5147,
+      "videos": 144,
+      "median_views": 68292.0
+    },
+    {
+      "channel": "UCe1IA5kmY578O_Qo7Skr-TQ",
+      "title": "Long Island Audit",
+      "auc": 0.6369,
+      "videos": 122,
+      "median_views": 68905.5
+    },
+    {
+      "channel": "UCIKptA3Cmt4Fen5TaNJtmRw",
+      "title": "HARTWELL THE WATCHER",
+      "auc": 0.5023,
+      "videos": 66,
+      "median_views": 70282.0
+    },
+    {
+      "channel": "UCtHm9ai5zSb-yfRnnUBopAg",
+      "title": "Just Josh",
+      "auc": 0.5679,
+      "videos": 143,
+      "median_views": 72189.0
+    },
+    {
+      "channel": "UCE63fBeQIoJ2P2mlBkQDchA",
+      "title": "Bryce Crawford Podcast",
+      "auc": 0.6837,
+      "videos": 58,
+      "median_views": 73213.0
+    },
+    {
+      "channel": "UCRaC_9WVNkT7D4XJrK713Mw",
+      "title": "Kiddos World TV",
+      "auc": 0.6327,
+      "videos": 36,
+      "median_views": 74618.5
+    },
+    {
+      "channel": "UCSXSKMi5Vkel_j6950Mnc6g",
+      "title": "Lofi Cinema",
+      "auc": 0.6154,
+      "videos": 26,
+      "median_views": 74640.0
+    },
+    {
+      "channel": "UCYSMmZnOy9LEy5jhEgMyddQ",
+      "title": "Allison Anderson",
+      "auc": 0.6187,
+      "videos": 150,
+      "median_views": 75007.0
+    },
+    {
+      "channel": "UCzqlzMvlYyWVxFcNMZYzE0g",
+      "title": "Consumer Tech Review",
+      "auc": 0.4366,
+      "videos": 108,
+      "median_views": 75301.0
+    },
+    {
+      "channel": "UC0TLvo891eEEM6HGC5ON7ug",
+      "title": "Akili and Me",
+      "auc": 0.5774,
+      "videos": 118,
+      "median_views": 76037.0
+    },
+    {
+      "channel": "UCiYjpuUaSfkvdZkmtDU7JRw",
+      "title": "MyOnlineTrainingHub",
+      "auc": 0.5186,
+      "videos": 130,
+      "median_views": 76506.5
+    },
+    {
+      "channel": "UCUj-tp2hyRWp_MacdEXiZdw",
+      "title": "Nicole Alba",
+      "auc": 0.6519,
+      "videos": 84,
+      "median_views": 76671.0
+    },
+    {
+      "channel": "UC-9wY4gVMkPGFvFcv63MhKw",
+      "title": "KRONELiveVEVO",
+      "auc": 0.5411,
+      "videos": 143,
+      "median_views": 77119.0
+    },
+    {
+      "channel": "UC7IcJI8PUf5Z3zKxnZvTBog",
+      "title": "The School of Life",
+      "auc": 0.6772,
+      "videos": 98,
+      "median_views": 78092.5
+    },
+    {
+      "channel": "UCpbpfcZfo-hoDAx2m1blFhg",
+      "title": "Blocks Universe",
+      "auc": 0.5082,
+      "videos": 118,
+      "median_views": 78651.5
+    },
+    {
+      "channel": "UCejaHizj8RLiP7bPDv6v0tg",
+      "title": "WhosTheVoss",
+      "auc": 0.5127,
+      "videos": 128,
+      "median_views": 79071.0
+    },
+    {
+      "channel": "UCbW3Pcp-8Gz9QMKALqlY5nQ",
+      "title": "EngFluent",
+      "auc": 0.6792,
+      "videos": 31,
+      "median_views": 81861.0
+    },
+    {
+      "channel": "UCOHRo0YPx8pgTzWa-5SZOZQ",
+      "title": "Rezept hub",
+      "auc": 0.5449,
+      "videos": 146,
+      "median_views": 82452.5
+    },
+    {
+      "channel": "UCO2HsAYUjqYGl-57OLuMeOg",
+      "title": "maeve",
+      "auc": 0.4631,
+      "videos": 51,
+      "median_views": 84096.0
+    },
+    {
+      "channel": "UCFaYVrisXbyfOUd6L7vj5kg",
+      "title": "Olle Nilsson",
+      "auc": 0.4691,
+      "videos": 110,
+      "median_views": 86307.0
+    },
+    {
+      "channel": "UC_eRv_Rzr671BaKFtpYSi4A",
+      "title": "Show It Better",
+      "auc": 0.4991,
+      "videos": 82,
+      "median_views": 88270.0
+    },
+    {
+      "channel": "UCUFoQUaVRt3MVFxqwPUMLCQ",
+      "title": "StudioBinder",
+      "auc": 0.5239,
+      "videos": 128,
+      "median_views": 89345.5
+    },
+    {
+      "channel": "UCcjhYlL1WRBjKaJsMH_h7Lg",
+      "title": "Epicurious",
+      "auc": 0.6886,
+      "videos": 120,
+      "median_views": 90539.5
+    },
+    {
+      "channel": "UCJHY9U2YJYlUdnhw5Wy-LUw",
+      "title": "The Regular Chef",
+      "auc": 0.4714,
+      "videos": 29,
+      "median_views": 91017.0
+    },
+    {
+      "channel": "UCX6b17PVsYBQ0ip5gyeme-Q",
+      "title": "CrashCourse",
+      "auc": 0.517,
+      "videos": 148,
+      "median_views": 92283.0
+    },
+    {
+      "channel": "UCIq1gMax9m-25lMGU8a4nsg",
+      "title": "Ran To Japan",
+      "auc": 0.5962,
+      "videos": 105,
+      "median_views": 94837.0
+    },
+    {
+      "channel": "UCqKiDBaeIA61KZxUqWHNb6w",
+      "title": "Neural Academy",
+      "auc": 0.4894,
+      "videos": 129,
+      "median_views": 95170.0
+    },
+    {
+      "channel": "UCWWq67D7TofEPq_eBiaYCWw",
+      "title": "Learn Online Video",
+      "auc": 0.5656,
+      "videos": 144,
+      "median_views": 95731.0
+    },
+    {
+      "channel": "UCcN3IuIAR6Fn74FWMQf6lFA",
+      "title": "Science ABC",
+      "auc": 0.4993,
+      "videos": 135,
+      "median_views": 95777.0
+    },
+    {
+      "channel": "UCsvUzBAxu2t5e_qOEr6iczQ",
+      "title": "Donna",
+      "auc": 0.6602,
+      "videos": 142,
+      "median_views": 98602.0
+    },
+    {
+      "channel": "UCYxsXxbjJO1YYa9yQ3lKC8w",
+      "title": "Luxury Travel Expert",
+      "auc": 0.4923,
+      "videos": 137,
+      "median_views": 98729.0
+    },
+    {
+      "channel": "UChYac7BwqtY2d2MznVFVHvg",
+      "title": "Sweetnotes Music Official",
+      "auc": 0.5307,
+      "videos": 137,
+      "median_views": 99388.0
+    },
+    {
+      "channel": "UCwQnoax3HWID1WOzZ4mqLPQ",
+      "title": "Cole Hastings",
+      "auc": 0.7678,
+      "videos": 133,
+      "median_views": 99570.0
+    },
+    {
+      "channel": "UCzCCsm1ry8no4j-gS6TgySQ",
+      "title": "Phily Bowden",
+      "auc": 0.7526,
+      "videos": 124,
+      "median_views": 101892.5
+    },
+    {
+      "channel": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "title": "Heavy Spoilers",
+      "auc": 0.5179,
+      "videos": 133,
+      "median_views": 101945.0
+    },
+    {
+      "channel": "UCtw7q4SyOeoCwM1i_3x8lDg",
+      "title": "Comedy Central Stand-Up",
+      "auc": 0.4107,
+      "videos": 93,
+      "median_views": 104990.0
+    },
+    {
+      "channel": "UCUCrJDIvNKHvkD605EwZKlg",
+      "title": "Summertime Gaming",
+      "auc": 0.4876,
+      "videos": 149,
+      "median_views": 107296.0
+    },
+    {
+      "channel": "UCNO66UYt0xSeEMw9d5v-37w",
+      "title": "Nine Degrees North",
+      "auc": 0.4614,
+      "videos": 72,
+      "median_views": 107634.5
+    },
+    {
+      "channel": "UCpsdDuWT90oVS0yo1cXFBOQ",
+      "title": "Screened",
+      "auc": 0.4381,
+      "videos": 80,
+      "median_views": 107836.5
+    },
+    {
+      "channel": "UC_dpB5SImaseMZpLu8s-r7w",
+      "title": "Blippi Wonders - Educational Cartoons for Kids",
+      "auc": 0.5251,
+      "videos": 55,
+      "median_views": 108837.0
+    },
+    {
+      "channel": "UClWCQNaggkMW7SDtS3BkEBg",
+      "title": "Entertainment Weekly",
+      "auc": 0.7694,
+      "videos": 46,
+      "median_views": 109390.0
+    },
+    {
+      "channel": "UCowY3YnF1GXivULgbtYgQGw",
+      "title": "Language of Earth",
+      "auc": 0.4159,
+      "videos": 116,
+      "median_views": 111010.0
+    },
+    {
+      "channel": "UCg_s1VNrLoV4cFsH9TKXnuw",
+      "title": "Supercuts Delight",
+      "auc": 0.4496,
+      "videos": 147,
+      "median_views": 111137.0
+    },
+    {
+      "channel": "UCdHK6g8ddMEcMu9B3LgeKYg",
+      "title": "Maple Leaf Learning",
+      "auc": 0.4743,
+      "videos": 148,
+      "median_views": 111315.5
+    },
+    {
+      "channel": "UCc7p7J9tem8-18oJ0JzYOGg",
+      "title": "The Evaluator",
+      "auc": 0.5908,
+      "videos": 150,
+      "median_views": 111763.0
+    },
+    {
+      "channel": "UCOajpsI8t3Eg-u-s2j_c-cQ",
+      "title": "MovieFlame",
+      "auc": 0.4298,
+      "videos": 135,
+      "median_views": 112029.0
+    },
+    {
+      "channel": "UCyD3sEJLC52UzR1wjtclsPw",
+      "title": "Into The Ordinary",
+      "auc": 0.5124,
+      "videos": 22,
+      "median_views": 113998.0
+    },
+    {
+      "channel": "UCRIZtPl9nb9RiXc9btSTQNw",
+      "title": "Food Wishes",
+      "auc": 0.4942,
+      "videos": 129,
+      "median_views": 114847.0
+    },
+    {
+      "channel": "UCpMcsdZf2KkAnfmxiq2MfMQ",
+      "title": "Arvin Ash",
+      "auc": 0.6046,
+      "videos": 51,
+      "median_views": 115040.0
+    },
+    {
+      "channel": "UC0b9UXJ5pI1bhsJxg8cLScg",
+      "title": "Blue Horizon",
+      "auc": 0.5374,
+      "videos": 150,
+      "median_views": 117980.5
+    },
+    {
+      "channel": "UCBB7sYb14uBtk8UqSQYc9-w",
+      "title": "Steve Ramsey - Woodworking for Mere Mortals",
+      "auc": 0.6791,
+      "videos": 84,
+      "median_views": 120397.0
+    },
+    {
+      "channel": "UCCqEeDAUf4Mg0GgEN658tkA",
+      "title": "Chris Stuckmann",
+      "auc": 0.352,
+      "videos": 144,
+      "median_views": 121080.0
+    },
+    {
+      "channel": "UChGJGhZ9SOOHvBB0Y4DOO_w",
+      "title": "Ryan's World",
+      "auc": 0.6966,
+      "videos": 53,
+      "median_views": 121752.0
+    },
+    {
+      "channel": "UCmTnPyBjbBXK2wB1F_YYY1A",
+      "title": "Matthew Peech",
+      "auc": 0.6443,
+      "videos": 82,
+      "median_views": 121955.5
+    },
+    {
+      "channel": "UC7MgijK9WL_EqCo1juUERwg",
+      "title": "Don't Tell Comedy",
+      "auc": 0.4567,
+      "videos": 99,
+      "median_views": 122529.0
+    },
+    {
+      "channel": "UCoTrrnpqNOqR_yhrv6KIHiA",
+      "title": "FEATR",
+      "auc": 0.7317,
+      "videos": 121,
+      "median_views": 123689.0
+    },
+    {
+      "channel": "UCFBpVaKCC0ajGps1vf0AgBg",
+      "title": "Humphrey Yang",
+      "auc": 0.7337,
+      "videos": 129,
+      "median_views": 124266.0
+    },
+    {
+      "channel": "UCiVWjDbSQMGFddqRwToBRbg",
+      "title": "Design Anthology",
+      "auc": 0.5982,
+      "videos": 102,
+      "median_views": 129032.5
+    },
+    {
+      "channel": "UC0YbFiLN8fcvtWC5Jtt1Vzw",
+      "title": "Funny Pet's Life",
+      "auc": 0.5058,
+      "videos": 139,
+      "median_views": 130319.0
+    },
+    {
+      "channel": "UCH6acC9jnug-mI4vdGvuDbA",
+      "title": "Simon d'Entremont",
+      "auc": 0.5636,
+      "videos": 141,
+      "median_views": 130627.0
+    },
+    {
+      "channel": "UCXuyuLGGWH7jzd6nIRJVi0A",
+      "title": "Baby Alive Dolls & Cartoons For Kids Official",
+      "auc": 0.4843,
+      "videos": 122,
+      "median_views": 130808.0
+    },
+    {
+      "channel": "UCH_VqR5rFFhgjZmM31xA3Ag",
+      "title": "Accented Cinema",
+      "auc": 0.4832,
+      "videos": 149,
+      "median_views": 131042.0
+    },
+    {
+      "channel": "UCFgG6CvZ33jjTq4AEk9efBg",
+      "title": "Dandelion Medical Animation",
+      "auc": 0.5866,
+      "videos": 142,
+      "median_views": 131226.5
+    },
+    {
+      "channel": "UCyqlbzLoYtpqDXwRI9Yh5LA",
+      "title": "BWB - Business With Brian",
+      "auc": 0.6864,
+      "videos": 89,
+      "median_views": 131348.0
+    },
+    {
+      "channel": "UC_0NfufarVw04vDfWFm8z_Q",
+      "title": "Adam\u2019s English Lessons \u00b7 engVid",
+      "auc": 0.5265,
+      "videos": 149,
+      "median_views": 134928.0
+    },
+    {
+      "channel": "UCdYB30EoOdp-syCtLF_mTgw",
+      "title": "Holdfast Alaska",
+      "auc": 0.4896,
+      "videos": 147,
+      "median_views": 135108.0
+    },
+    {
+      "channel": "UC8WAaaW2FnctRI9coYJoUdA",
+      "title": "City Planner Plays",
+      "auc": 0.5211,
+      "videos": 145,
+      "median_views": 135910.0
+    },
+    {
+      "channel": "UCgxg48_pay4R67s-7WOgWFA",
+      "title": "The Local Project",
+      "auc": 0.5491,
+      "videos": 134,
+      "median_views": 136367.5
+    },
+    {
+      "channel": "UCi9E1Hne0eutZHTEVnMTZ0Q",
+      "title": "Expedition Evans",
+      "auc": 0.553,
+      "videos": 126,
+      "median_views": 136769.0
+    },
+    {
+      "channel": "UCLMOEZmbHle1TNmU2n0r5PQ",
+      "title": "Mimi and Daddy - Kids Songs and Cartoons",
+      "auc": 0.5086,
+      "videos": 143,
+      "median_views": 139275.0
+    },
+    {
+      "channel": "UCivqxkEcyC9iyCoYB9H4gjw",
+      "title": "Aera ",
+      "auc": 0.5774,
+      "videos": 150,
+      "median_views": 139368.0
+    },
+    {
+      "channel": "UC1bwliGvJogr7cWK0nT2Eag",
+      "title": "MKIceAndFire",
+      "auc": 0.5752,
+      "videos": 139,
+      "median_views": 141403.0
+    },
+    {
+      "channel": "UCPbEcJyVcETaWrubYOg4UTw",
+      "title": "The Hindley Street Country Club",
+      "auc": 0.5533,
+      "videos": 60,
+      "median_views": 142095.0
+    },
+    {
+      "channel": "UCGrGpbYkr9fre1sMhHiLCPQ",
+      "title": "Como Kids TV - Cartoon Videos for Kids",
+      "auc": 0.5298,
+      "videos": 139,
+      "median_views": 143872.0
+    },
+    {
+      "channel": "UC4hQDT1yzyH0KeSKAPJqeMg",
+      "title": "Unbox Diaries",
+      "auc": 0.6673,
+      "videos": 148,
+      "median_views": 144662.0
+    },
+    {
+      "channel": "UCCvA0z4c_gJnlbCzvGtTX5w",
+      "title": "DIY Montreal",
+      "auc": 0.5527,
+      "videos": 97,
+      "median_views": 146593.0
+    },
+    {
+      "channel": "UCyGgRLbgcXjON9ZS5DaqMOQ",
+      "title": "Daria Callie",
+      "auc": 0.4412,
+      "videos": 62,
+      "median_views": 148916.0
+    },
+    {
+      "channel": "UCfZC7WR8oXmBKj-1bUMY-Pw",
+      "title": "overzealots",
+      "auc": 0.255,
+      "videos": 40,
+      "median_views": 151158.5
+    },
+    {
+      "channel": "UCC3MTX9_0JBzoKngECOX4Rw",
+      "title": "Lauren Landers Sailing",
+      "auc": 0.635,
+      "videos": 138,
+      "median_views": 153659.0
+    },
+    {
+      "channel": "UCNGIytL4kzna9zJzAHaoZ2g",
+      "title": "Internet Oddities",
+      "auc": 0.4585,
+      "videos": 45,
+      "median_views": 155331.0
+    },
+    {
+      "channel": "UCDXTQ8nWmx_EhZ2v-kp7QxA",
+      "title": "Ben Felix",
+      "auc": 0.5272,
+      "videos": 141,
+      "median_views": 158584.0
+    },
+    {
+      "channel": "UCS85PXHRkizrbGHBCe4tV3g",
+      "title": "Karsten Runquist",
+      "auc": 0.3114,
+      "videos": 149,
+      "median_views": 161854.0
+    },
+    {
+      "channel": "UCTvYEid8tmg0jqGPDkehc_Q",
+      "title": "Preppy Kitchen",
+      "auc": 0.5559,
+      "videos": 70,
+      "median_views": 162358.0
+    },
+    {
+      "channel": "UCuT0B27AxYqCPWMJixOOnMQ",
+      "title": "Tom Segura",
+      "auc": 0.4042,
+      "videos": 119,
+      "median_views": 162723.0
+    },
+    {
+      "channel": "UCZYTClx2T1of7BRZ86-8fow",
+      "title": "SciShow",
+      "auc": 0.594,
+      "videos": 137,
+      "median_views": 162738.0
+    },
+    {
+      "channel": "UCxoz4YfS4M3H3C57FD4jW4Q",
+      "title": "Science Time",
+      "auc": 0.3802,
+      "videos": 52,
+      "median_views": 167834.0
+    },
+    {
+      "channel": "UC8pY8FYkA4BXhhtqfw71MfA",
+      "title": "LudovicoEinaudiVEVO",
+      "auc": 0.5662,
+      "videos": 33,
+      "median_views": 170539.0
+    },
+    {
+      "channel": "UC07v1rZ4g6vxjoHRAoJZWHg",
+      "title": "OPEN SPACE",
+      "auc": 0.5197,
+      "videos": 83,
+      "median_views": 174496.0
+    },
+    {
+      "channel": "UCzbrXSSWChwaDBOC-06s-lQ",
+      "title": "Leah Halton",
+      "auc": 0.2429,
+      "videos": 29,
+      "median_views": 175454.0
+    },
+    {
+      "channel": "UCAeAB8ABXGoGMbXuYPmiu2A",
+      "title": "The Swedish Investor",
+      "auc": 0.4524,
+      "videos": 150,
+      "median_views": 175498.5
+    },
+    {
+      "channel": "UCLtREJY21xRfCuEKvdki1Kw",
+      "title": "H3 Podcast",
+      "auc": 0.6636,
+      "videos": 75,
+      "median_views": 175525.0
+    },
+    {
+      "channel": "UC1_8rTKqHNZC4JfpMHKY93g",
+      "title": "REMVEVO",
+      "auc": 0.4444,
+      "videos": 17,
+      "median_views": 176543.0
+    },
+    {
+      "channel": "UCmYPng4SEGkY0inhTfK5LTg",
+      "title": "Movie Overload",
+      "auc": 0.5315,
+      "videos": 114,
+      "median_views": 178475.5
+    },
+    {
+      "channel": "UCpj8mbqnM6BdOLinWLGeXLQ",
+      "title": "Johnathan Nielsen",
+      "auc": 0.225,
+      "videos": 79,
+      "median_views": 180332.0
+    },
+    {
+      "channel": "UCCYWagpWEequTwx61dYGT0w",
+      "title": "Gianmarco Soresi",
+      "auc": 0.2126,
+      "videos": 84,
+      "median_views": 180602.5
+    },
+    {
+      "channel": "UCZPqG0yh_xPm2AyLjffbDvw",
+      "title": "Ben Parkes",
+      "auc": 0.5886,
+      "videos": 149,
+      "median_views": 181627.0
+    },
+    {
+      "channel": "UCNpkJ9sQUkmXoFrXBwi7XxA",
+      "title": "The Sin Squad",
+      "auc": 0.4872,
+      "videos": 25,
+      "median_views": 182785.0
+    },
+    {
+      "channel": "UC7yRILFFJ2QZCykymr8LPwA",
+      "title": "New Rockstars",
+      "auc": 0.5837,
+      "videos": 122,
+      "median_views": 184185.0
+    },
+    {
+      "channel": "UCWznkz6wrxMOMC97WJT7Oqw",
+      "title": "Meike - Solo Female Travel",
+      "auc": 0.3956,
+      "videos": 30,
+      "median_views": 185757.0
+    },
+    {
+      "channel": "UCuPIHb2GWvr9uPAbZXaNP5g",
+      "title": "Nightmare Movies",
+      "auc": 0.5081,
+      "videos": 63,
+      "median_views": 187997.0
+    },
+    {
+      "channel": "UC65iOHIfKDesHEJDgzNHZsg",
+      "title": "Beeyond Ideas",
+      "auc": 0.6875,
+      "videos": 48,
+      "median_views": 188101.5
+    },
+    {
+      "channel": "UCTL6cN03Nf7Z7P-ZDNKuWfQ",
+      "title": "EastSide PH",
+      "auc": 0.4722,
+      "videos": 145,
+      "median_views": 194704.0
+    },
+    {
+      "channel": "UCbrSe4uBIeqJweOYnJAOsrw",
+      "title": "EverythingProfessor",
+      "auc": 0.4319,
+      "videos": 69,
+      "median_views": 199598.0
+    },
+    {
+      "channel": "UCVBErcpqaokOf4fI5j73K_w",
+      "title": "English with Emma \u00b7 engVid",
+      "auc": 0.573,
+      "videos": 131,
+      "median_views": 202016.0
+    },
+    {
+      "channel": "UC9eDYJu0NlveLrK64glOAHg",
+      "title": "Grissini Project",
+      "auc": 0.5113,
+      "videos": 73,
+      "median_views": 202103.0
+    },
+    {
+      "channel": "UCDpg-x8jI4T5Kk4h2jE00mQ",
+      "title": "Alluring Arctic",
+      "auc": 0.64,
+      "videos": 134,
+      "median_views": 202859.0
+    },
+    {
+      "channel": "UClQPk2WbC23z3eogxPbbOjw",
+      "title": "Jacob's Piano",
+      "auc": 0.3063,
+      "videos": 127,
+      "median_views": 210408.0
+    },
+    {
+      "channel": "UCScvHKXwQyyGXLsoyqF6iHw",
+      "title": "Janta Ka Reporter",
+      "auc": 0.5655,
+      "videos": 131,
+      "median_views": 211575.0
+    },
+    {
+      "channel": "UC8NFs-VWUsyuq4zaYVVMgCQ",
+      "title": "Scratch Garden",
+      "auc": 0.7148,
+      "videos": 32,
+      "median_views": 218269.0
+    },
+    {
+      "channel": "UC1zACndCursf-RTGr9YvQmQ",
+      "title": "ur mom ashley",
+      "auc": 0.7832,
+      "videos": 112,
+      "median_views": 219113.5
+    },
+    {
+      "channel": "UCw7GDURu1RIiGRG4sWloLXA",
+      "title": "Alex Bondoc",
+      "auc": 0.6014,
+      "videos": 148,
+      "median_views": 223159.0
+    },
+    {
+      "channel": "UCGc8ZVCsrR3dAuhvUbkbToQ",
+      "title": "City Beautiful",
+      "auc": 0.5618,
+      "videos": 140,
+      "median_views": 240436.5
+    },
+    {
+      "channel": "UCkfTm3HfC4Fqr5dTPJHc9Fg",
+      "title": "Maddie Borge",
+      "auc": 0.3384,
+      "videos": 81,
+      "median_views": 241165.0
+    },
+    {
+      "channel": "UCtu6CSE-BvaZUUGqW4tuEJA",
+      "title": "Just One More Thing",
+      "auc": 0.5875,
+      "videos": 31,
+      "median_views": 243354.0
+    },
+    {
+      "channel": "UCgqOzDzPe6Qzj-eZTNBgHsQ",
+      "title": "Rowvery Trinidad",
+      "auc": 0.4609,
+      "videos": 59,
+      "median_views": 243919.0
+    },
+    {
+      "channel": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+      "title": "National Geographic",
+      "auc": 0.5666,
+      "videos": 87,
+      "median_views": 246405.0
+    },
+    {
+      "channel": "UCYwJgbqfCBDC57vwE2S0pKQ",
+      "title": "DeRuster Garage",
+      "auc": 0.5278,
+      "videos": 101,
+      "median_views": 263189.0
+    },
+    {
+      "channel": "UCaQocIkdhh8TIi56LvLoViA",
+      "title": "Elliot Choy",
+      "auc": 0.5548,
+      "videos": 148,
+      "median_views": 264712.0
+    },
+    {
+      "channel": "UCtxkIdWKrCjdHmc3WE9Vxbw",
+      "title": "Brian Wiles",
+      "auc": 0.7255,
+      "videos": 75,
+      "median_views": 264732.0
+    },
+    {
+      "channel": "UC_zQ777U6YTyatP3P1wi3xw",
+      "title": "NEVER TOO SMALL",
+      "auc": 0.6711,
+      "videos": 76,
+      "median_views": 264962.5
+    },
+    {
+      "channel": "UCn2qOBTeRCHjqr-Mo-j0CBw",
+      "title": "MWA Woodworks",
+      "auc": 0.6078,
+      "videos": 92,
+      "median_views": 265917.0
+    },
+    {
+      "channel": "UCqdO39YlloDBxG5P28qATuA",
+      "title": "Ian Fujimoto",
+      "auc": 0.5455,
+      "videos": 43,
+      "median_views": 271339.0
+    },
+    {
+      "channel": "UCwD6cBY-5-83mnhYyzwEloQ",
+      "title": "It\u2019s Just Cinema",
+      "auc": 0.464,
+      "videos": 143,
+      "median_views": 286400.0
+    },
+    {
+      "channel": "UCBo9TLJiZ5HI5CXFsCxOhmA",
+      "title": "Gone with the Wynns",
+      "auc": 0.5648,
+      "videos": 146,
+      "median_views": 290842.5
+    },
+    {
+      "channel": "UCz9F9eEkt2KcLXZt--M6vjA",
+      "title": "Breanna Quan",
+      "auc": 0.704,
+      "videos": 71,
+      "median_views": 297929.0
+    },
+    {
+      "channel": "UCQpPo9BNwezg54N9hMFQp6Q",
+      "title": "Nischa",
+      "auc": 0.6781,
+      "videos": 97,
+      "median_views": 298484.0
+    },
+    {
+      "channel": "UCpqXJOEqGS-TCnazcHCo0rA",
+      "title": "theRadBrad",
+      "auc": 0.4544,
+      "videos": 143,
+      "median_views": 302820.0
+    },
+    {
+      "channel": "UCGTS2P29sBYuSQHxVhulikg",
+      "title": "Good Restore",
+      "auc": 0.5432,
+      "videos": 133,
+      "median_views": 305704.0
+    },
+    {
+      "channel": "UCgN5iCZ9h1-Eet9JgZ27Gvg",
+      "title": "Restore DIY",
+      "auc": 0.6003,
+      "videos": 97,
+      "median_views": 324115.0
+    },
+    {
+      "channel": "UCfdNM3NAhaBOXCafH7krzrA",
+      "title": "The Infographics Show",
+      "auc": 0.5205,
+      "videos": 131,
+      "median_views": 324173.0
+    },
+    {
+      "channel": "UCfcxY_xh3V6engDMFhxlqZA",
+      "title": "Big Tugg",
+      "auc": 0.395,
+      "videos": 125,
+      "median_views": 336147.0
+    },
+    {
+      "channel": "UCPtNQbM6N0tzc-E-wgq_KWA",
+      "title": "Language Learners Espa\u00f1ol",
+      "auc": 0.4933,
+      "videos": 60,
+      "median_views": 339733.5
+    },
+    {
+      "channel": "UCn5fhcGRrCvrmFibPbT6q1A",
+      "title": "Brian Lagerstrom ",
+      "auc": 0.555,
+      "videos": 147,
+      "median_views": 354753.0
+    },
+    {
+      "channel": "UCHJuQZuzapBh-CuhRYxIZrg",
+      "title": "Insider",
+      "auc": 0.7584,
+      "videos": 126,
+      "median_views": 355220.0
+    },
+    {
+      "channel": "UCsooa4yRKGN_zEE8iknghZA",
+      "title": "TED-Ed",
+      "auc": 0.5681,
+      "videos": 143,
+      "median_views": 355227.0
+    },
+    {
+      "channel": "UCKcQ7Jo2VAGHiPMfDwzeRUw",
+      "title": "ChuChuTV Learning with Surprise Eggs",
+      "auc": 0.4607,
+      "videos": 44,
+      "median_views": 357387.5
+    },
+    {
+      "channel": "UCIBIb5d2FAn9vuAk9klAh3Q",
+      "title": "SEOHEE TRAVEL",
+      "auc": 0.6096,
+      "videos": 85,
+      "median_views": 364431.0
+    },
+    {
+      "channel": "UC7EFWpvc1wYuUwrtZ_BLi9A",
+      "title": "KLT",
+      "auc": 0.5748,
+      "videos": 108,
+      "median_views": 409910.0
+    },
+    {
+      "channel": "UChKlSK39lLg8eZHIX0iVzLA",
+      "title": "DIY Creators",
+      "auc": 0.5249,
+      "videos": 138,
+      "median_views": 418514.5
+    },
+    {
+      "channel": "UCmMsCFzAufSYef6tA8h1hzQ",
+      "title": "You Should Know Podcast",
+      "auc": 0.6656,
+      "videos": 148,
+      "median_views": 424500.0
+    },
+    {
+      "channel": "UCUyvQV2JsICeLZP4c_h40kA",
+      "title": "Thomas Flight",
+      "auc": 0.5926,
+      "videos": 144,
+      "median_views": 428006.0
+    },
+    {
+      "channel": "UC7BhHN8NyMMru2RUygnDXSg",
+      "title": "Sciencephile the AI",
+      "auc": 0.6123,
+      "videos": 137,
+      "median_views": 434002.0
+    },
+    {
+      "channel": "UCBnZ16ahKA2DZ_T5W0FPUXg",
+      "title": "ChuChu TV Nursery Rhymes & Kids Songs",
+      "auc": 0.5559,
+      "videos": 61,
+      "median_views": 444037.0
+    },
+    {
+      "channel": "UCMp-IijEsFQ6PjF2DCzx6aQ",
+      "title": "MrDeified",
+      "auc": 0.6048,
+      "videos": 50,
+      "median_views": 445634.5
+    },
+    {
+      "channel": "UCvcRuX3hsuj-3HINkKwjgLA",
+      "title": "Joseph The Explorer",
+      "auc": 0.4217,
+      "videos": 148,
+      "median_views": 465197.5
+    },
+    {
+      "channel": "UCWTFGPpNQ0Ms6afXhaWDiRw",
+      "title": "Now You See It",
+      "auc": 0.4142,
+      "videos": 94,
+      "median_views": 470634.5
+    },
+    {
+      "channel": "UCMgbJL73cGG3TxmYafJw5hA",
+      "title": "Yakka Dee! \u2013 Toddler Learning",
+      "auc": 0.4553,
+      "videos": 140,
+      "median_views": 475832.5
+    },
+    {
+      "channel": "UC3K_V0FgEq_6SuA6X54z3GQ",
+      "title": "Mai Pham",
+      "auc": 0.5971,
+      "videos": 94,
+      "median_views": 487455.5
+    },
+    {
+      "channel": "UCh6C5LG14uZKmwCgGxf-nDQ",
+      "title": "CelineDionVEVO",
+      "auc": 0.529,
+      "videos": 148,
+      "median_views": 491844.5
+    },
+    {
+      "channel": "UCqal-8AqDFpsYwZwxs4TaHg",
+      "title": "Lincoln St. Woodworks",
+      "auc": 0.5753,
+      "videos": 61,
+      "median_views": 511765.0
+    },
+    {
+      "channel": "UCLNoXf8gq6vhwsrYp-l0J-Q",
+      "title": "Xiaomanyc \u5c0f\u9a6c\u5728\u7ebd\u7ea6",
+      "auc": 0.9116,
+      "videos": 81,
+      "median_views": 518328.0
+    },
+    {
+      "channel": "UCgv4dPk_qZNAbUW9WkuLPSA",
+      "title": "Atrioc",
+      "auc": 0.5885,
+      "videos": 149,
+      "median_views": 549343.0
+    },
+    {
+      "channel": "UCkRBu0K655809AdvDajyJJA",
+      "title": "Taste Show",
+      "auc": 0.5153,
+      "videos": 146,
+      "median_views": 580202.0
+    },
+    {
+      "channel": "UCH7gmEjOXoP48yinS908UVw",
+      "title": "Film Junkie",
+      "auc": 0.5227,
+      "videos": 23,
+      "median_views": 591639.0
+    },
+    {
+      "channel": "UCJkMlOu7faDgqh4PfzbpLdg",
+      "title": "Nerdwriter1",
+      "auc": 0.4869,
+      "videos": 145,
+      "median_views": 598579.0
+    },
+    {
+      "channel": "UCzoKvjXr87KFhDw7sWLWelw",
+      "title": "Restoration",
+      "auc": 0.5471,
+      "videos": 109,
+      "median_views": 611098.0
+    },
+    {
+      "channel": "UCzH5n3Ih5kgQoiDAQt2FwLw",
+      "title": "LifebyMikeG",
+      "auc": 0.4358,
+      "videos": 118,
+      "median_views": 612309.5
+    },
+    {
+      "channel": "UCVYamHliCI9rw1tHR1xbkfw",
+      "title": "Dave2D",
+      "auc": 0.4301,
+      "videos": 142,
+      "median_views": 670234.0
+    },
+    {
+      "channel": "UCErSSa3CaP_GJxmFpdjG9Jw",
+      "title": "Lessons from the Screenplay",
+      "auc": 0.4189,
+      "videos": 67,
+      "median_views": 675849.0
+    },
+    {
+      "channel": "UCFPHQpoMgjUSoiQskdJeT_A",
+      "title": "Ballerina Farm",
+      "auc": 0.3465,
+      "videos": 78,
+      "median_views": 681872.0
+    },
+    {
+      "channel": "UCNh35NtktYxumhyASfnF1dg",
+      "title": "Essen Recipes",
+      "auc": 0.6106,
+      "videos": 133,
+      "median_views": 704116.0
+    },
+    {
+      "channel": "UCxzGNqpo8_FFKZ_bOaQnYpw",
+      "title": "LiveVEVO",
+      "auc": 0.4248,
+      "videos": 35,
+      "median_views": 737487.0
+    },
+    {
+      "channel": "UC3sznuotAs2ohg_U__Jzj_Q",
+      "title": "The Film Theorists",
+      "auc": 0.6058,
+      "videos": 91,
+      "median_views": 739270.0
+    },
+    {
+      "channel": "UCDq5v10l4wkV5-ZBIJJFbzQ",
+      "title": "Ethan Chlebowski",
+      "auc": 0.6322,
+      "videos": 134,
+      "median_views": 741043.5
+    },
+    {
+      "channel": "UCCwfRj2zwwmPfphv4Hh9weQ",
+      "title": "throtl",
+      "auc": 0.712,
+      "videos": 50,
+      "median_views": 748814.0
+    },
+    {
+      "channel": "UCIVSqoHCUN1XdEpiVItxfoQ",
+      "title": "aCookieGod",
+      "auc": 0.4418,
+      "videos": 106,
+      "median_views": 749532.0
+    },
+    {
+      "channel": "UCNXvmGafmrtJ7VPSqjRRbwg",
+      "title": "Scary Interesting",
+      "auc": 0.542,
+      "videos": 147,
+      "median_views": 772211.0
+    },
+    {
+      "channel": "UCk_9hHaw0n1Vbbld6cXyh6A",
+      "title": "Brooklyn Duo",
+      "auc": 0.5465,
+      "videos": 150,
+      "median_views": 776091.0
+    },
+    {
+      "channel": "UCI9DUIgtRGHNH_HmSTcfUbA",
+      "title": "The Closer Look",
+      "auc": 0.5487,
+      "videos": 85,
+      "median_views": 812061.0
+    },
+    {
+      "channel": "UCUHW94eEFW7hkUMVaZz4eDg",
+      "title": "minutephysics",
+      "auc": 0.5829,
+      "videos": 138,
+      "median_views": 843439.5
+    },
+    {
+      "channel": "UCsaGKqPZnGp_7N80hcHySGQ",
+      "title": "Tasting History with Max Miller",
+      "auc": 0.5239,
+      "videos": 143,
+      "median_views": 850465.0
+    },
+    {
+      "channel": "UCqFzWxSCi39LnW1JKFR3efg",
+      "title": "Saturday Night Live",
+      "auc": 0.4609,
+      "videos": 143,
+      "median_views": 860864.0
+    },
+    {
+      "channel": "UC4tAgeVdaNB5vD_mBoxg50w",
+      "title": "Allrecipes",
+      "auc": 0.6183,
+      "videos": 90,
+      "median_views": 875391.0
+    },
+    {
+      "channel": "UCsBjURrPoezykLs9EqgamOA",
+      "title": "Fireship",
+      "auc": 0.5599,
+      "videos": 145,
+      "median_views": 894210.0
+    },
+    {
+      "channel": "UCGuiLc4BvsEpq5CsbvlHpdg",
+      "title": "Teeter Taught Animation - Learning Videos for Kids",
+      "auc": 0.4362,
+      "videos": 56,
+      "median_views": 953633.0
+    },
+    {
+      "channel": "UCdC2_Ejij_BxbNkHhzatEAw",
+      "title": "Fight Child Abuse",
+      "auc": 0.6349,
+      "videos": 42,
+      "median_views": 1004700.0
+    },
+    {
+      "channel": "UCVUSDq6-oSpWAAPUppHFtZQ",
+      "title": "John Malecki",
+      "auc": 0.5254,
+      "videos": 115,
+      "median_views": 1007740.0
+    },
+    {
+      "channel": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "title": "Peekaboo Kidz",
+      "auc": 0.512,
+      "videos": 144,
+      "median_views": 1111084.0
+    },
+    {
+      "channel": "UCXoCSxSbh2d5DAlA5FiyuOQ",
+      "title": "George Mavrakis",
+      "auc": 0.5929,
+      "videos": 108,
+      "median_views": 1116167.5
+    },
+    {
+      "channel": "UCnwUjPK7dXety-AJ4fNw_RQ",
+      "title": "The Paint Explainer",
+      "auc": 0.5614,
+      "videos": 148,
+      "median_views": 1191761.5
+    },
+    {
+      "channel": "UCdp4_l1vPmpN-gDbUwhaRUQ",
+      "title": "Branch Education",
+      "auc": 0.495,
+      "videos": 49,
+      "median_views": 1192303.0
+    },
+    {
+      "channel": "UCsTcErHg8oDvUnTzoqsYeNw",
+      "title": "Unbox Therapy",
+      "auc": 0.4712,
+      "videos": 134,
+      "median_views": 1215525.0
+    },
+    {
+      "channel": "UC2HNqPgeKtVr2gZmLeeIk3g",
+      "title": "Nick's Kitchen",
+      "auc": 0.6921,
+      "videos": 71,
+      "median_views": 1342759.0
+    },
+    {
+      "channel": "UCPTypnDNlOZVnD7MY30_YBw",
+      "title": "Eagles",
+      "auc": 0.5202,
+      "videos": 69,
+      "median_views": 1368188.0
+    },
+    {
+      "channel": "UCXIvAXVdbUDzIFhVwB9RR-g",
+      "title": "Sheriff Labrador - Kids Cartoon",
+      "auc": 0.4608,
+      "videos": 105,
+      "median_views": 1410286.0
+    },
+    {
+      "channel": "UCGnSHwhOAczNqhGDiYt0Q8g",
+      "title": "ryan trahan",
+      "auc": 0.5621,
+      "videos": 26,
+      "median_views": 1436253.0
+    },
+    {
+      "channel": "UC9FkeEFIGd9FXRfxpTltXYA",
+      "title": "Luke TheNotable",
+      "auc": 0.4266,
+      "videos": 38,
+      "median_views": 1495365.0
+    },
+    {
+      "channel": "UC7m88_dfniONQbHF7sxycqg",
+      "title": "Von Ordona",
+      "auc": 0.6098,
+      "videos": 104,
+      "median_views": 1621148.5
+    },
+    {
+      "channel": "UCjFqcJQXGZ6T6sxyFB-5i6A",
+      "title": "Every Frame a Painting",
+      "auc": 0.4948,
+      "videos": 34,
+      "median_views": 1802284.0
+    },
+    {
+      "channel": "UCyW-leqPXUunrXXxFjpZ7VA",
+      "title": "Animenz Piano Sheets",
+      "auc": 0.6324,
+      "videos": 150,
+      "median_views": 1824017.0
+    },
+    {
+      "channel": "UCpYye8D5fFMUPf9nSfgd4bA",
+      "title": "BabyBus - Preschool Songs & Learning Cartoons",
+      "auc": 0.4054,
+      "videos": 130,
+      "median_views": 1911238.0
+    },
+    {
+      "channel": "UCO9MhuWPeul6EwValZU-zLg",
+      "title": "RESTORATION KAMASUTRA",
+      "auc": 0.4362,
+      "videos": 73,
+      "median_views": 2222873.0
+    },
+    {
+      "channel": "UCPmCaKjzYF3pXYLfaRhacwA",
+      "title": "Kassia",
+      "auc": 0.6014,
+      "videos": 126,
+      "median_views": 2283023.0
+    },
+    {
+      "channel": "UCTDoMs01RIJdjwPUxFU7WRQ",
+      "title": "Restore Machines",
+      "auc": 0.5742,
+      "videos": 32,
+      "median_views": 2605110.5
+    },
+    {
+      "channel": "UChRlaISXbl2gECFAmDzxgzg",
+      "title": "Westen Champlin",
+      "auc": 0.5548,
+      "videos": 129,
+      "median_views": 2608958.0
+    },
+    {
+      "channel": "UChBEbMKI1eCcejTtmI32UEw",
+      "title": "Joshua Weissman",
+      "auc": 0.572,
+      "videos": 54,
+      "median_views": 3158185.0
+    },
+    {
+      "channel": "UCUJNWCiqMT_UudVRSSGZ3SA",
+      "title": "Travel Alone Idea",
+      "auc": 0.5556,
+      "videos": 30,
+      "median_views": 3226027.0
+    },
+    {
+      "channel": "UCsXVk37bltHxD1rDPwtNM8Q",
+      "title": "Kurzgesagt \u2013 In a Nutshell",
+      "auc": 0.7739,
+      "videos": 118,
+      "median_views": 3286831.0
+    },
+    {
+      "channel": "UCBJycsmduvYEL83R_U4JriQ",
+      "title": "Marques Brownlee",
+      "auc": 0.4283,
+      "videos": 115,
+      "median_views": 4317994.0
+    },
+    {
+      "channel": "UCbFGS5NZB0iI4eDIT_82t6Q",
+      "title": "Sharon Verma",
+      "auc": 0.6389,
+      "videos": 12,
+      "median_views": 4384776.0
+    },
+    {
+      "channel": "UCQTmZczX5kGRgaPIgpy6CyQ",
+      "title": "Max Amini",
+      "auc": 0.3053,
+      "videos": 122,
+      "median_views": 4957344.5
+    },
+    {
+      "channel": "UCPZUQqtVDmcjm4NY5FkzqLA",
+      "title": "Rousseau",
+      "auc": 0.3588,
+      "videos": 145,
+      "median_views": 5291605.0
+    },
+    {
+      "channel": "UC78cxCAcp7JfQPgKxYdyGrg",
+      "title": "emma chamberlain",
+      "auc": 0.5141,
+      "videos": 150,
+      "median_views": 5658561.5
+    },
+    {
+      "channel": "UCYqksDldZTkKmsrBb4OGJ9g",
+      "title": "Toddler Learning Videos For Kids - Lucas & Friends",
+      "auc": 0.5848,
+      "videos": 110,
+      "median_views": 7292260.5
+    },
+    {
+      "channel": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "title": "Veritasium",
+      "auc": 0.6243,
+      "videos": 127,
+      "median_views": 9273039.0
+    },
+    {
+      "channel": "UCK5Q72Uyo73uRPk8PmM2A3w",
+      "title": "Genevieve's Playhouse - Learning Videos for Kids",
+      "auc": 0.4427,
+      "videos": 117,
+      "median_views": 10644663.0
+    },
+    {
+      "channel": "UCvlE5gTbOvjiolFlEm-c_Ow",
+      "title": "Vlad and Niki",
+      "auc": 0.4773,
+      "videos": 128,
+      "median_views": 10740322.0
+    },
+    {
+      "channel": "UCLxAS02eWvfZK4icRNzWD_g",
+      "title": "Music Travel Love",
+      "auc": 0.5878,
+      "videos": 118,
+      "median_views": 14316643.0
+    }
+  ]
+}

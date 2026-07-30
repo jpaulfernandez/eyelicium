@@ -1,0 +1,19 @@
+encoders:
+  image:
+    model_id: "openai/clip-vit-base-patch32"
+    embedding_dim: 512
+  text:
+    model_id: "intfloat/multilingual-e5-small"
+    embedding_dim: 384
+    query_prefix: "query: "
+face_detector:
+  confidence_threshold: 0.50
+  nms_threshold: 0.30
+handcrafted_features:
+  - brightness
+  - contrast
+  - color_std
+  - aspect_ratio
+  - text_len
+  - ocr_word_count
+  - face_count

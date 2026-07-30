@@ -1,0 +1,12 @@
+candidates:
+  - name: "logistic_regression"
+    type: "sklearn"
+    params: {C: 1.0, max_iter: 1000}
+  - name: "lightgbm"
+    type: "lightgbm"
+    params: {n_estimators: 100, learning_rate: 0.05, num_leaves: 31}
+  - name: "neural_scorer"
+    type: "pytorch"
+    params: {hidden_dim: 256, lr: 0.001, epochs: 20, batch_size: 64}
+calibration:
+  method: "isotonic"

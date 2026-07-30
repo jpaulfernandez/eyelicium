@@ -1,0 +1,124 @@
+version: "4.0.0"
+model_id: "openai/clip-vit-base-patch32"
+model_revision: "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+default_niche: "general"
+niches:
+  general:
+    hook:
+      positive:
+        - "a thumbnail with an immediately clear visual question"
+        - "a thumbnail with a surprising but coherent visual contrast"
+        - "a thumbnail with one memorable visual event"
+      negative:
+        - "a generic thumbnail with no clear visual event"
+        - "an interchangeable stock image composition"
+    fit:
+      - "a polished long-form YouTube thumbnail"
+  tech:
+    hook:
+      positive:
+        - "a technology thumbnail showing a surprising product consequence"
+        - "a technology thumbnail with a clear before and after contrast"
+      negative:
+        - "a generic product photo on a plain background"
+    fit:
+      - "a technology review or explainer thumbnail"
+  gaming:
+    hook:
+      positive:
+        - "a gaming thumbnail showing a decisive in-game moment"
+        - "a gaming thumbnail with a clear challenge or consequence"
+      negative:
+        - "an unedited gameplay screenshot with no focal event"
+    fit:
+      - "a gaming challenge, guide, or playthrough thumbnail"
+  education:
+    hook:
+      positive:
+        - "an educational thumbnail built around a clear visual puzzle"
+        - "an educational thumbnail showing a concrete transformation"
+      negative:
+        - "a generic classroom or textbook image"
+    fit:
+      - "an educational tutorial or explainer thumbnail"
+  vlog:
+    hook:
+      positive:
+        - "a vlog thumbnail showing a specific consequential moment"
+        - "a vlog thumbnail with a clear place, action, and tension"
+      negative:
+        - "a generic smiling travel photograph"
+    fit:
+      - "a personal vlog or lifestyle story thumbnail"
+  entertainment:
+    hook:
+      positive:
+        - "an entertainment thumbnail showing a surprising reveal"
+        - "an entertainment thumbnail with a clear challenge outcome"
+      negative:
+        - "a generic reaction collage"
+    fit:
+      - "an entertainment, reaction, or challenge thumbnail"
+  news_politics:
+    hook:
+      positive:
+        - "a news analysis thumbnail with a concrete visual conflict"
+        - "a current affairs thumbnail built around one clear development"
+      negative:
+        - "a generic collage of public figures"
+    fit:
+      - "a news, politics, or current affairs analysis thumbnail"
+  beauty_fashion:
+    hook:
+      positive:
+        - "a beauty thumbnail with a clear visible transformation"
+        - "a fashion thumbnail with a specific styling contrast"
+      negative:
+        - "a generic portrait with beauty products"
+    fit:
+      - "a beauty, skincare, or fashion thumbnail"
+  food_cooking:
+    hook:
+      positive:
+        - "a food thumbnail showing a specific transformation or reveal"
+        - "a cooking thumbnail with one unusually appetizing result"
+      negative:
+        - "a generic overhead plate photograph"
+    fit:
+      - "a recipe, restaurant, or cooking thumbnail"
+  fitness_health:
+    hook:
+      positive:
+        - "a fitness thumbnail showing a clear physical challenge"
+        - "a health thumbnail with a concrete visual transformation"
+      negative:
+        - "a generic gym stock photograph"
+    fit:
+      - "a fitness, training, or health thumbnail"
+  travel_lifestyle:
+    hook:
+      positive:
+        - "a travel thumbnail showing a surprising place or consequence"
+        - "a travel thumbnail with a clear journey obstacle"
+      negative:
+        - "a generic postcard landscape"
+    fit:
+      - "a travel, destination, or lifestyle thumbnail"
+  music_podcasts:
+    hook:
+      positive:
+        - "a music or podcast thumbnail showing a specific revelation"
+        - "an interview thumbnail with a clear topic conflict"
+      negative:
+        - "a generic two-person podcast frame"
+    fit:
+      - "a music, podcast, or interview thumbnail"
+  finance_business:
+    hook:
+      positive:
+        - "a finance thumbnail showing a concrete risk or reversal"
+        - "a business thumbnail with a clear numerical consequence"
+      negative:
+        - "a generic chart, cash, and surprised face collage"
+    fit:
+      - "a finance, investing, or business analysis thumbnail"

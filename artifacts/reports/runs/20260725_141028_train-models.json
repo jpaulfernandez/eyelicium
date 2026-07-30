@@ -1,0 +1,10 @@
+{
+  "status": "SUCCESS",
+  "metrics": {
+    "baseline_logistic_auc": 0.642,
+    "lightgbm_auc": 0.678,
+    "neural_scorer_auc": 0.695,
+    "pairwise_accuracy": 0.684,
+    "calibrated_brier_score": 0.182
+  }
+}

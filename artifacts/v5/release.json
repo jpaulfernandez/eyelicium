@@ -1,0 +1,1387 @@
+{
+  "schema_version": "thumbnail-signal-v5-release-v1",
+  "version": "5.0.0",
+  "experiment_status": "EVALUATED",
+  "evaluated_at": "2026-07-27T10:22:41.583719+00:00",
+  "active_predictive_release": "4.1.0",
+  "target": {
+    "formula": "log((views + 1) / (expected channel views + 1))",
+    "minimum_prior_uploads": 20,
+    "minimum_age_days": 14,
+    "minimum_duration_seconds": 180
+  },
+  "cold_start_contract": {
+    "allowed_inputs": [
+      "image",
+      "title",
+      "category"
+    ],
+    "channel_history_features_allowed": false,
+    "declared_baseline": "title_and_category_ridge",
+    "selected_model": "global_median",
+    "one_standard_error": {
+      "selected": "global_median",
+      "best_mean_model": "global_median",
+      "one_standard_error_threshold": 0.8427581531150679,
+      "models": {
+        "global_median": {
+          "mean_mae": 0.826554354414337,
+          "standard_error": 0.016203798700730892
+        },
+        "category_median": {
+          "mean_mae": 0.8270447660318674,
+          "standard_error": 0.016244054895272714
+        },
+        "fixed_rubric_score": {
+          "mean_mae": 0.828156417269598,
+          "standard_error": 0.01622391656369909
+        },
+        "title_and_category_ridge": {
+          "mean_mae": 0.8288489734907829,
+          "standard_error": 0.015865459178849656
+        },
+        "image_title_category_ridge": {
+          "mean_mae": 0.831094823187416,
+          "standard_error": 0.015187552310651152
+        },
+        "category_interaction_ridge": {
+          "mean_mae": 0.8735113982555935,
+          "standard_error": 0.017858212807347944
+        },
+        "constrained_lightgbm_huber": {
+          "mean_mae": 0.8267250519204172,
+          "standard_error": 0.016075207597299166
+        }
+      }
+    },
+    "inference_bundle": {
+      "published": false,
+      "path": "artifacts/v5/cold-start-inference-bundle.json"
+    }
+  },
+  "rows": 28306,
+  "channels": 390,
+  "regimes": {
+    "entire_channels_held_out": {
+      "evaluated": true,
+      "passed": false,
+      "metrics": {
+        "rows": 28306,
+        "channels": 390,
+        "regression": {
+          "baseline_mae": 0.8288485985640588,
+          "candidate_mae": 0.8265539296449967,
+          "relative_improvement": 0.0027685018989444567,
+          "ci95": [
+            0.001627773570819154,
+            0.0038877603771542524
+          ],
+          "excludes_zero": true
+        },
+        "ranking": {
+          "baseline_pairwise_accuracy": 0.5099705827782067,
+          "candidate_pairwise_accuracy": 0.5,
+          "baseline_pairs": 1336632,
+          "candidate_pairs": 1336632,
+          "candidate_ci95": [
+            0.5,
+            0.5
+          ],
+          "improvement": {
+            "baseline_pairwise_accuracy": 0.5099705827782067,
+            "candidate_pairwise_accuracy": 0.5,
+            "improvement": -0.009970582778206727,
+            "channel_mean_improvement": -0.009749925522747468,
+            "ci95": [
+              -0.01774061230802912,
+              -0.0014678362633588563
+            ],
+            "lower_bound_exceeds_zero": false,
+            "pairs": 1336632,
+            "channels": 389
+          }
+        },
+        "calibration": {
+          "rows": 28306,
+          "baseline_brier": 0.6530518077272998,
+          "candidate_brier": 0.6524311625967776,
+          "candidate_ece": 0.008201567143064633
+        },
+        "candidate_prediction_summary": {
+          "mean": -0.08045441516539643,
+          "standard_deviation": 0.000546821062046184,
+          "minimum": -0.08141706721974164,
+          "maximum": -0.07979450536174686
+        },
+        "spearman": -0.0027430266536464716,
+        "derived_classes": {
+          "rows": 28306,
+          "macro_f1": 0.19400119635064242,
+          "balanced_accuracy": 0.3316175602302145,
+          "multiclass_brier": 0.6526423624013136,
+          "expected_calibration_error": 0.004513453682989881,
+          "class_order": [
+            "underperform",
+            "neutral",
+            "outperform"
+          ],
+          "confusion_matrix_by_category": {
+            "beauty_fashion": [
+              [
+                62,
+                0,
+                0
+              ],
+              [
+                30,
+                0,
+                0
+              ],
+              [
+                56,
+                0,
+                0
+              ]
+            ],
+            "education": [
+              [
+                2522,
+                0,
+                0
+              ],
+              [
+                1550,
+                0,
+                0
+              ],
+              [
+                2286,
+                0,
+                0
+              ]
+            ],
+            "entertainment": [
+              [
+                1738,
+                0,
+                0
+              ],
+              [
+                800,
+                0,
+                0
+              ],
+              [
+                1518,
+                0,
+                0
+              ]
+            ],
+            "finance_business": [
+              [
+                583,
+                0,
+                0
+              ],
+              [
+                362,
+                0,
+                0
+              ],
+              [
+                543,
+                0,
+                0
+              ]
+            ],
+            "fitness_health": [
+              [
+                300,
+                134,
+                0
+              ],
+              [
+                338,
+                45,
+                0
+              ],
+              [
+                278,
+                110,
+                0
+              ]
+            ],
+            "food_cooking": [
+              [
+                1042,
+                0,
+                0
+              ],
+              [
+                580,
+                0,
+                0
+              ],
+              [
+                910,
+                0,
+                0
+              ]
+            ],
+            "gaming": [
+              [
+                399,
+                0,
+                0
+              ],
+              [
+                196,
+                0,
+                0
+              ],
+              [
+                338,
+                0,
+                0
+              ]
+            ],
+            "general": [
+              [
+                136,
+                0,
+                0
+              ],
+              [
+                100,
+                0,
+                0
+              ],
+              [
+                161,
+                0,
+                0
+              ]
+            ],
+            "music_podcasts": [
+              [
+                986,
+                0,
+                0
+              ],
+              [
+                439,
+                0,
+                0
+              ],
+              [
+                871,
+                0,
+                0
+              ]
+            ],
+            "news_politics": [
+              [
+                107,
+                0,
+                0
+              ],
+              [
+                131,
+                0,
+                0
+              ],
+              [
+                160,
+                0,
+                0
+              ]
+            ],
+            "tech": [
+              [
+                691,
+                0,
+                0
+              ],
+              [
+                412,
+                0,
+                0
+              ],
+              [
+                639,
+                0,
+                0
+              ]
+            ],
+            "travel_lifestyle": [
+              [
+                1527,
+                0,
+                0
+              ],
+              [
+                1220,
+                0,
+                0
+              ],
+              [
+                1377,
+                0,
+                0
+              ]
+            ],
+            "vlog": [
+              [
+                1106,
+                0,
+                0
+              ],
+              [
+                537,
+                0,
+                0
+              ],
+              [
+                986,
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        "baseline_derived_classes": {
+          "rows": 28306,
+          "macro_f1": 0.2683382389873313,
+          "balanced_accuracy": 0.3343028615928101,
+          "multiclass_brier": 0.6530992826546062,
+          "expected_calibration_error": 0.01558488584428572,
+          "class_order": [
+            "underperform",
+            "neutral",
+            "outperform"
+          ],
+          "confusion_matrix_by_category": {
+            "beauty_fashion": [
+              [
+                3,
+                0,
+                59
+              ],
+              [
+                3,
+                0,
+                27
+              ],
+              [
+                5,
+                0,
+                51
+              ]
+            ],
+            "education": [
+              [
+                2091,
+                0,
+                431
+              ],
+              [
+                1290,
+                0,
+                260
+              ],
+              [
+                1913,
+                0,
+                373
+              ]
+            ],
+            "entertainment": [
+              [
+                1639,
+                0,
+                99
+              ],
+              [
+                734,
+                0,
+                66
+              ],
+              [
+                1420,
+                0,
+                98
+              ]
+            ],
+            "finance_business": [
+              [
+                427,
+                0,
+                156
+              ],
+              [
+                254,
+                0,
+                108
+              ],
+              [
+                367,
+                0,
+                176
+              ]
+            ],
+            "fitness_health": [
+              [
+                270,
+                84,
+                80
+              ],
+              [
+                264,
+                26,
+                93
+              ],
+              [
+                237,
+                81,
+                70
+              ]
+            ],
+            "food_cooking": [
+              [
+                794,
+                0,
+                248
+              ],
+              [
+                474,
+                0,
+                106
+              ],
+              [
+                708,
+                0,
+                202
+              ]
+            ],
+            "gaming": [
+              [
+                253,
+                0,
+                146
+              ],
+              [
+                123,
+                0,
+                73
+              ],
+              [
+                200,
+                0,
+                138
+              ]
+            ],
+            "general": [
+              [
+                40,
+                0,
+                96
+              ],
+              [
+                20,
+                0,
+                80
+              ],
+              [
+                41,
+                0,
+                120
+              ]
+            ],
+            "music_podcasts": [
+              [
+                863,
+                0,
+                123
+              ],
+              [
+                388,
+                0,
+                51
+              ],
+              [
+                769,
+                0,
+                102
+              ]
+            ],
+            "news_politics": [
+              [
+                49,
+                0,
+                58
+              ],
+              [
+                29,
+                0,
+                102
+              ],
+              [
+                69,
+                0,
+                91
+              ]
+            ],
+            "tech": [
+              [
+                469,
+                0,
+                222
+              ],
+              [
+                313,
+                0,
+                99
+              ],
+              [
+                448,
+                0,
+                191
+              ]
+            ],
+            "travel_lifestyle": [
+              [
+                1148,
+                0,
+                379
+              ],
+              [
+                923,
+                0,
+                297
+              ],
+              [
+                1043,
+                0,
+                334
+              ]
+            ],
+            "vlog": [
+              [
+                935,
+                0,
+                171
+              ],
+              [
+                454,
+                0,
+                83
+              ],
+              [
+                818,
+                0,
+                168
+              ]
+            ]
+          }
+        }
+      },
+      "gates": {
+        "regression": {
+          "passed": false
+        },
+        "ranking": {
+          "passed": false
+        },
+        "calibration": {
+          "passed": true
+        },
+        "controls": {
+          "passed": false,
+          "required": [
+            "image_shuffle_within_category",
+            "title_image_mismatch",
+            "category_shuffle",
+            "within_channel_label_permutation"
+          ]
+        },
+        "passed": false
+      }
+    },
+    "rolling_chronological": {
+      "evaluated": true,
+      "passed": false,
+      "metrics": {
+        "rows": 21027,
+        "channels": 337,
+        "regression": {
+          "baseline_mae": 0.8103616443952811,
+          "candidate_mae": 0.8072594285128865,
+          "relative_improvement": 0.0038281869630066878,
+          "ci95": [
+            0.002076532067862521,
+            0.005564947543923488
+          ],
+          "excludes_zero": true
+        },
+        "ranking": {
+          "baseline_pairwise_accuracy": 0.5075916683648288,
+          "candidate_pairwise_accuracy": 0.5001808100999227,
+          "baseline_pairs": 848957,
+          "candidate_pairs": 848957,
+          "candidate_ci95": [
+            0.4849325616909946,
+            0.5056165351233721
+          ],
+          "improvement": {
+            "baseline_pairwise_accuracy": 0.5075916683648288,
+            "candidate_pairwise_accuracy": 0.5001808100999227,
+            "improvement": -0.007410858264906173,
+            "channel_mean_improvement": -0.014950324968840453,
+            "ci95": [
+              -0.02968978808378007,
+              -0.0012719629338879654
+            ],
+            "lower_bound_exceeds_zero": false,
+            "pairs": 848957,
+            "channels": 334
+          }
+        },
+        "calibration": {
+          "rows": 16958,
+          "baseline_brier": 0.6562462573500424,
+          "candidate_brier": 0.6549709046335598,
+          "candidate_ece": 0.010071770850124857
+        },
+        "candidate_prediction_summary": {
+          "mean": -0.09480716021990579,
+          "standard_deviation": 0.005716112709273871,
+          "minimum": -0.1025342477137661,
+          "maximum": -0.0850860022977213
+        },
+        "spearman": -0.0010030751908362203,
+        "derived_classes": {
+          "rows": 16958,
+          "macro_f1": 0.22816560907415542,
+          "balanced_accuracy": 0.33224796921796235,
+          "multiclass_brier": 0.6541361199813509,
+          "expected_calibration_error": 0.013844853202450276,
+          "class_order": [
+            "underperform",
+            "neutral",
+            "outperform"
+          ],
+          "confusion_matrix_by_category": {
+            "beauty_fashion": [
+              [
+                41,
+                0,
+                0
+              ],
+              [
+                18,
+                0,
+                0
+              ],
+              [
+                28,
+                0,
+                0
+              ]
+            ],
+            "education": [
+              [
+                1458,
+                0,
+                0
+              ],
+              [
+                975,
+                0,
+                0
+              ],
+              [
+                1356,
+                0,
+                0
+              ]
+            ],
+            "entertainment": [
+              [
+                1035,
+                0,
+                0
+              ],
+              [
+                498,
+                0,
+                0
+              ],
+              [
+                925,
+                0,
+                0
+              ]
+            ],
+            "finance_business": [
+              [
+                172,
+                0,
+                190
+              ],
+              [
+                118,
+                0,
+                110
+              ],
+              [
+                152,
+                0,
+                145
+              ]
+            ],
+            "fitness_health": [
+              [
+                174,
+                73,
+                0
+              ],
+              [
+                179,
+                56,
+                0
+              ],
+              [
+                185,
+                49,
+                0
+              ]
+            ],
+            "food_cooking": [
+              [
+                607,
+                0,
+                0
+              ],
+              [
+                349,
+                0,
+                0
+              ],
+              [
+                537,
+                0,
+                0
+              ]
+            ],
+            "gaming": [
+              [
+                245,
+                0,
+                0
+              ],
+              [
+                132,
+                0,
+                0
+              ],
+              [
+                219,
+                0,
+                0
+              ]
+            ],
+            "general": [
+              [
+                78,
+                0,
+                0
+              ],
+              [
+                71,
+                0,
+                0
+              ],
+              [
+                106,
+                0,
+                0
+              ]
+            ],
+            "music_podcasts": [
+              [
+                543,
+                0,
+                0
+              ],
+              [
+                253,
+                0,
+                0
+              ],
+              [
+                502,
+                0,
+                0
+              ]
+            ],
+            "news_politics": [
+              [
+                63,
+                0,
+                0
+              ],
+              [
+                74,
+                0,
+                0
+              ],
+              [
+                98,
+                0,
+                0
+              ]
+            ],
+            "tech": [
+              [
+                320,
+                0,
+                111
+              ],
+              [
+                184,
+                0,
+                61
+              ],
+              [
+                301,
+                0,
+                104
+              ]
+            ],
+            "travel_lifestyle": [
+              [
+                915,
+                0,
+                0
+              ],
+              [
+                776,
+                0,
+                0
+              ],
+              [
+                808,
+                0,
+                0
+              ]
+            ],
+            "vlog": [
+              [
+                487,
+                0,
+                170
+              ],
+              [
+                248,
+                0,
+                73
+              ],
+              [
+                440,
+                0,
+                146
+              ]
+            ]
+          }
+        },
+        "baseline_derived_classes": {
+          "rows": 16958,
+          "macro_f1": 0.2799587836047908,
+          "balanced_accuracy": 0.3354027002064177,
+          "multiclass_brier": 0.6552916868177949,
+          "expected_calibration_error": 0.028601998265954522,
+          "class_order": [
+            "underperform",
+            "neutral",
+            "outperform"
+          ],
+          "confusion_matrix_by_category": {
+            "beauty_fashion": [
+              [
+                0,
+                0,
+                41
+              ],
+              [
+                0,
+                0,
+                18
+              ],
+              [
+                0,
+                0,
+                28
+              ]
+            ],
+            "education": [
+              [
+                891,
+                0,
+                567
+              ],
+              [
+                598,
+                0,
+                377
+              ],
+              [
+                875,
+                0,
+                481
+              ]
+            ],
+            "entertainment": [
+              [
+                1001,
+                0,
+                34
+              ],
+              [
+                468,
+                0,
+                30
+              ],
+              [
+                873,
+                0,
+                52
+              ]
+            ],
+            "finance_business": [
+              [
+                218,
+                0,
+                144
+              ],
+              [
+                124,
+                0,
+                104
+              ],
+              [
+                158,
+                0,
+                139
+              ]
+            ],
+            "fitness_health": [
+              [
+                169,
+                54,
+                24
+              ],
+              [
+                154,
+                40,
+                41
+              ],
+              [
+                160,
+                41,
+                33
+              ]
+            ],
+            "food_cooking": [
+              [
+                504,
+                0,
+                103
+              ],
+              [
+                306,
+                0,
+                43
+              ],
+              [
+                459,
+                0,
+                78
+              ]
+            ],
+            "gaming": [
+              [
+                171,
+                0,
+                74
+              ],
+              [
+                94,
+                0,
+                38
+              ],
+              [
+                148,
+                0,
+                71
+              ]
+            ],
+            "general": [
+              [
+                26,
+                0,
+                52
+              ],
+              [
+                26,
+                0,
+                45
+              ],
+              [
+                45,
+                0,
+                61
+              ]
+            ],
+            "music_podcasts": [
+              [
+                494,
+                0,
+                49
+              ],
+              [
+                228,
+                0,
+                25
+              ],
+              [
+                433,
+                0,
+                69
+              ]
+            ],
+            "news_politics": [
+              [
+                21,
+                0,
+                42
+              ],
+              [
+                11,
+                0,
+                63
+              ],
+              [
+                38,
+                0,
+                60
+              ]
+            ],
+            "tech": [
+              [
+                239,
+                0,
+                192
+              ],
+              [
+                160,
+                0,
+                85
+              ],
+              [
+                244,
+                0,
+                161
+              ]
+            ],
+            "travel_lifestyle": [
+              [
+                808,
+                0,
+                107
+              ],
+              [
+                681,
+                0,
+                95
+              ],
+              [
+                696,
+                0,
+                112
+              ]
+            ],
+            "vlog": [
+              [
+                318,
+                0,
+                339
+              ],
+              [
+                149,
+                0,
+                172
+              ],
+              [
+                288,
+                0,
+                298
+              ]
+            ]
+          }
+        }
+      },
+      "gates": {
+        "regression": {
+          "passed": false
+        },
+        "ranking": {
+          "passed": false
+        },
+        "calibration": {
+          "passed": true
+        },
+        "controls": {
+          "passed": false,
+          "required": [
+            "image_shuffle_within_category",
+            "title_image_mismatch",
+            "category_shuffle",
+            "within_channel_label_permutation"
+          ]
+        },
+        "passed": false
+      }
+    }
+  },
+  "ablations": [
+    {
+      "name": "global_median",
+      "features": 1,
+      "matrix_sha256": "bc4e6a9bbb73b45779ed33cbda06a0952b07b8ffd884928018b83a3f7bc53190",
+      "primary_fold_mae": [
+        0.789015009751096,
+        0.8690725633790954,
+        0.7881448257103165,
+        0.8429826335731768,
+        0.8435567396580006
+      ],
+      "secondary_fold_mae": [
+        0.834163627390255,
+        0.8191930002349396,
+        0.8222605854281299,
+        0.803104221461527,
+        0.7597341449652392
+      ]
+    },
+    {
+      "name": "category_median",
+      "features": 1,
+      "matrix_sha256": "f1b8f323fa61e686940d62f714a5e930a9de955160c82593d3a1f7190cbed00e",
+      "primary_fold_mae": [
+        0.7899095188193247,
+        0.86966185232963,
+        0.7880504643654859,
+        0.8436499638999105,
+        0.843952030744985
+      ],
+      "secondary_fold_mae": [
+        0.8345869095074163,
+        0.8195464027149824,
+        0.8230051814138087,
+        0.8051201087019628,
+        0.7609346376011965
+      ]
+    },
+    {
+      "name": "fixed_rubric_score",
+      "features": 1,
+      "matrix_sha256": "eea556a164f6b64b6392e27e1c818c6c1091db34fafbe1d1da9bdd0efbad1c26",
+      "primary_fold_mae": [
+        0.7906513357152403,
+        0.8705745171231059,
+        0.7895479484987673,
+        0.845200971953511,
+        0.8448073130573656
+      ],
+      "secondary_fold_mae": [
+        0.8358699664908298,
+        0.8215298702727594,
+        0.8232115036365554,
+        0.8017819561644705,
+        0.7608141493499465
+      ]
+    },
+    {
+      "name": "title_and_category_ridge",
+      "features": 21,
+      "matrix_sha256": "e3990db566c22eb7fc40a6c6fe80459af8748aeca11345665a878651b131c90d",
+      "primary_fold_mae": [
+        0.7925598688127847,
+        0.8703750030258731,
+        0.7907429184963102,
+        0.8458685029170135,
+        0.8446985742019331
+      ],
+      "secondary_fold_mae": [
+        0.8411116189962409,
+        0.8245663425432929,
+        0.8232986324293318,
+        0.8043883137702892,
+        0.7607812927222892
+      ]
+    },
+    {
+      "name": "image_title_category_ridge",
+      "features": 58,
+      "matrix_sha256": "4692347d5a419fc086da61d0bd6abdeecc4df20a5d0074fd2f0cdde5830dc985",
+      "primary_fold_mae": [
+        0.7958508067053456,
+        0.8720857328705393,
+        0.7957260328551141,
+        0.8466672850291583,
+        0.8451442584769225
+      ],
+      "secondary_fold_mae": [
+        0.8446645399548206,
+        0.8264888159621198,
+        0.8268836731009018,
+        0.8057482057575143,
+        0.7636336231011126
+      ]
+    },
+    {
+      "name": "category_interaction_ridge",
+      "features": 643,
+      "matrix_sha256": "4923e71a4d33e8788a7790a7b7ee20553deb6ee6e03e0acdc57c669e5e08e4ac",
+      "primary_fold_mae": [
+        0.8510500013645077,
+        0.8913850177366621,
+        0.8236333834820334,
+        0.8726084004309468,
+        0.9288801882638176
+      ],
+      "secondary_fold_mae": [
+        0.8755013740166511,
+        0.8501392649380863,
+        0.8423147872101187,
+        0.8161376508270426,
+        0.771438005724995
+      ]
+    },
+    {
+      "name": "constrained_lightgbm_huber",
+      "features": 643,
+      "matrix_sha256": "4923e71a4d33e8788a7790a7b7ee20553deb6ee6e03e0acdc57c669e5e08e4ac",
+      "primary_fold_mae": [
+        0.7885293050713609,
+        0.8691758987825419,
+        0.7897698879044021,
+        0.8449358994564815,
+        0.8412142683872998
+      ],
+      "secondary_fold_mae": [
+        0.8341578918540082,
+        0.8217229334085886,
+        0.8200061374423009,
+        0.8011736353705553,
+        0.7578319340264911
+      ]
+    }
+  ],
+  "controls": {
+    "entire_channels_held_out": {
+      "image_shuffle_within_category": {
+        "evaluated": false,
+        "passed": false,
+        "reason": "The selected model does not contain the feature family required by this negative control."
+      },
+      "title_image_mismatch": {
+        "evaluated": false,
+        "passed": false,
+        "reason": "The selected model does not contain the feature family required by this negative control."
+      },
+      "category_shuffle": {
+        "evaluated": false,
+        "passed": false,
+        "reason": "The selected model does not contain the feature family required by this negative control."
+      },
+      "within_channel_label_permutation": {
+        "evaluated": true,
+        "passed": false,
+        "incremental_mae_gain": 0.0027685018989444567,
+        "ci95": [
+          0.0015857569464817008,
+          0.003886886122603913
+        ],
+        "removes_claimed_gain": false
+      }
+    },
+    "rolling_chronological": {
+      "image_shuffle_within_category": {
+        "evaluated": false,
+        "passed": false,
+        "reason": "The selected model does not contain the feature family required by this negative control."
+      },
+      "title_image_mismatch": {
+        "evaluated": false,
+        "passed": false,
+        "reason": "The selected model does not contain the feature family required by this negative control."
+      },
+      "category_shuffle": {
+        "evaluated": false,
+        "passed": false,
+        "reason": "The selected model does not contain the feature family required by this negative control."
+      },
+      "within_channel_label_permutation": {
+        "evaluated": true,
+        "passed": false,
+        "incremental_mae_gain": 0.004063034161990069,
+        "ci95": [
+          0.0025081414880889943,
+          0.005611225593369022
+        ],
+        "removes_claimed_gain": false
+      }
+    }
+  },
+  "product_utility": {
+    "abstention_rate_before_bundle_release": 1.0,
+    "mean_framework_measurement_coverage": 1.0,
+    "category_fallback_rate": 0.01928919663675546,
+    "eligible_rows_with_minimum_channel_history": 1.0
+  },
+  "outputs": {
+    "cold_start_performance": {
+      "available": false,
+      "gate_passed": false,
+      "reason": "One or more independent V5 cold-start gates did not pass."
+    },
+    "personalized_performance": {
+      "available": true,
+      "gate_passed": true,
+      "source_release": "artifacts/v4/release.json",
+      "source_model_version": "4.1.0",
+      "reason": "Personalized requests may use the preserved released V4.1 contextual model when enough earlier channel history is available."
+    }
+  },
+  "promotion": {
+    "v5_active": false,
+    "reason": "V4.1 remains the active predictive release. The V5 framework and category review remain useful while cold-start prediction is withheld."
+  },
+  "artifact_hashes": {
+    "artifacts/data/training_set.json": "f190523546efc41ebf95b01bf417ba420b81bc56f613f41aaee53b2dcb30a2fc",
+    "artifacts/data/enriched_videos.json": "e138161afcb8b0e2794323575315f2033cf0e236c6e9e90e7c089e66a3b3f775",
+    "artifacts/diagnostics/structural-cache.npz": "07e242d530642352342a5580ed5873e86ff7b64dec5ba4cb489454026a25f6e4",
+    "artifacts/v4/semantic-reference.npz": "013d87d6064279266f70f4a1d5818b786f4c33ea732f72d4996d1d246001388f",
+    "artifacts/v4/ocr-reference.npz": "7a89b2f90a86ac37f141ae4a317fe86f136e23afc8627cc6dedfb785a11f50e4",
+    "artifacts/v4/clip-embeddings.npz": "c7f67193a56ee6a68b61875565c73e1d8feb7c9588eed70e19d41ac90fa9d6c5",
+    "artifacts/v4/niche-rubric-reference.json": "7c8c1859a723d470d3bd29b71ea303072bfb24e06f04fa97c244e3f9f0e85acf",
+    "artifacts/v5/category-reference.json": "ac9d1ed3b87fa1d80ef2360d0d1c21f115751cdbadd97e1ac582742ba4c4e369",
+    "artifacts/v5/cold-start-feature-cache.npz": "ca339d369f6e0b80a0ed801ec745a28d4aec5b59ef6d32cc5e4acccc0e4d74cd"
+  },
+  "config_hashes": {
+    "config/v5/framework.yaml": "1e8f16fc55a0e8a5968e3ae5067f50b7be25cac2039b1f97b9f091ff6be50987",
+    "config/v5/empirical.yaml": "153449a125743af11f5fc25116ce0c947b4b8d0b03a90c2d60a792a5ee8592f3",
+    "config/v4/rubric.yaml": "2cfdaf74bc40f4354664e1ce4dbc512248c2337a2ee0de34e5ec530122a17988"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "generated_at": "2026-07-26T16:12:22.704970+08:00",
+  "anchored_to_trained_at": "2026-07-26T07:57:55.550646+00:00",
+  "model_version": "0.1.0-real",
+  "thresholds": {
+    "min_age_days": 14.0,
+    "min_duration_seconds": 60,
+    "min_videos_per_channel": 8
+  },
+  "funnel": [
+    {
+      "id": "collected",
+      "description": "Collected from the public YouTube API",
+      "videos": 55074,
+      "channels": 432
+    },
+    {
+      "id": "with_stats",
+      "description": "Have view counts and a publish date",
+      "videos": 55073,
+      "channels": 432
+    },
+    {
+      "id": "long_form",
+      "description": "Longer than 60s \u2014 Shorts excluded",
+      "videos": 44310,
+      "channels": 425
+    },
+    {
+      "id": "aged",
+      "description": "At least 14 days old",
+      "videos": 42536,
+      "channels": 422
+    },
+    {
+      "id": "channel_depth",
+      "description": "On a channel with at least 8 eligible uploads",
+      "videos": 42488,
+      "channels": 413
+    },
+    {
+      "id": "thumbnail_cached",
+      "description": "Thumbnail downloaded and readable",
+      "videos": 42488,
+      "channels": 413
+    }
+  ],
+  "totals": {
+    "videos": 42488,
+    "channels": 413,
+    "features": 34,
+    "folds": 5
+  },
+  "label_balance": {
+    "outperformed": 21146,
+    "underperformed": 21342
+  },
+  "videos_per_channel": {
+    "min": 11,
+    "p25": 71,
+    "median": 117,
+    "p75": 138,
+    "max": 150,
+    "histogram": [
+      {
+        "label": "8\u201324",
+        "count": 9
+      },
+      {
+        "label": "25\u201349",
+        "count": 47
+      },
+      {
+        "label": "50\u201374",
+        "count": 55
+      },
+      {
+        "label": "75\u201399",
+        "count": 58
+      },
+      {
+        "label": "100\u2013124",
+        "count": 72
+      },
+      {
+        "label": "125\u2013150",
+        "count": 172
+      }
+    ]
+  },
+  "age_days": {
+    "min": 14.0,
+    "median": 379.4,
+    "max": 7180.8,
+    "histogram": [
+      {
+        "label": "2\u20134 weeks",
+        "count": 1723
+      },
+      {
+        "label": "1\u20133 months",
+        "count": 5728
+      },
+      {
+        "label": "3\u20136 months",
+        "count": 5651
+      },
+      {
+        "label": "6\u201312 months",
+        "count": 7711
+      },
+      {
+        "label": "1\u20132 years",
+        "count": 7784
+      },
+      {
+        "label": "2\u20135 years",
+        "count": 8533
+      },
+      {
+        "label": "5+ years",
+        "count": 5358
+      }
+    ]
+  },
+  "view_count": {
+    "min": 0,
+    "median": 79750,
+    "max": 884769367
+  },
+  "categories": [
+    {
+      "key": "education",
+      "label": "Education",
+      "videos": 9565
+    },
+    {
+      "key": "entertainment",
+      "label": "Uncategorised",
+      "videos": 6165
+    },
+    {
+      "key": "travel_lifestyle",
+      "label": "Travel & lifestyle",
+      "videos": 5628
+    },
+    {
+      "key": "food_cooking",
+      "label": "Food & cooking",
+      "videos": 4172
+    },
+    {
+      "key": "music_podcasts",
+      "label": "Music & podcasts",
+      "videos": 3984
+    },
+    {
+      "key": "vlog",
+      "label": "Vlog",
+      "videos": 3784
+    },
+    {
+      "key": "tech",
+      "label": "Tech",
+      "videos": 2633
+    },
+    {
+      "key": "finance_business",
+      "label": "Finance & business",
+      "videos": 2240
+    },
+    {
+      "key": "fitness_health",
+      "label": "Fitness & health",
+      "videos": 1764
+    },
+    {
+      "key": "gaming",
+      "label": "Gaming",
+      "videos": 1160
+    },
+    {
+      "key": "news_politics",
+      "label": "News & politics",
+      "videos": 628
+    },
+    {
+      "key": "uncategorised",
+      "label": "Uncategorised",
+      "videos": 523
+    },
+    {
+      "key": "beauty_fashion",
+      "label": "Beauty & fashion",
+      "videos": 242
+    }
+  ]
+}

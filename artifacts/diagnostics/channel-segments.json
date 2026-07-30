@@ -1,0 +1,3951 @@
+{
+  "note": "Diagnostic only \u2014 not a release run. artifacts/models and artifacts/reports are untouched by this script.",
+  "generated_at": "2026-07-26T17:52:44.215717+08:00",
+  "anchored_to_trained_at": "2026-07-26T07:57:55.550646+00:00",
+  "reproduced_macro_channel_auc": 0.5486,
+  "channels_evaluated": 413,
+  "channels_above_chance": 274,
+  "segments": [
+    {
+      "variable": "template_variance",
+      "label": "By how much the channel's thumbnails vary (the hypothesis)",
+      "spearman": 0.0912,
+      "high_minus_low": 0.0289,
+      "marginal_intervals_separated": false,
+      "gap_ci95": [
+        0.0012,
+        0.0559
+      ],
+      "gap_excludes_zero": true,
+      "bands": {
+        "low": {
+          "n": 137,
+          "mean_auc": 0.5353,
+          "ci95": [
+            0.5166,
+            0.5542
+          ],
+          "median_template_variance": 0.619
+        },
+        "mid": {
+          "n": 137,
+          "mean_auc": 0.5461,
+          "ci95": [
+            0.5232,
+            0.5694
+          ],
+          "median_template_variance": 0.7279
+        },
+        "high": {
+          "n": 139,
+          "mean_auc": 0.5642,
+          "ci95": [
+            0.538,
+            0.5896
+          ],
+          "median_template_variance": 0.8357
+        }
+      }
+    },
+    {
+      "variable": "median_views",
+      "label": "By channel size (reference \u2014 already tested)",
+      "spearman": -0.0145,
+      "high_minus_low": -0.0186,
+      "marginal_intervals_separated": false,
+      "gap_ci95": [
+        -0.0471,
+        0.0086
+      ],
+      "gap_excludes_zero": false,
+      "bands": {
+        "low": {
+          "n": 137,
+          "mean_auc": 0.5506,
+          "ci95": [
+            0.5267,
+            0.5732
+          ],
+          "median_median_views": 18357.5
+        },
+        "mid": {
+          "n": 137,
+          "mean_auc": 0.5634,
+          "ci95": [
+            0.5414,
+            0.5845
+          ],
+          "median_median_views": 68292.0
+        },
+        "high": {
+          "n": 139,
+          "mean_auc": 0.532,
+          "ci95": [
+            0.511,
+            0.5543
+          ],
+          "median_median_views": 418514.5
+        }
+      }
+    },
+    {
+      "variable": "videos",
+      "label": "By number of uploads collected",
+      "spearman": -0.0239,
+      "high_minus_low": -0.0092,
+      "marginal_intervals_separated": false,
+      "gap_ci95": [
+        -0.0372,
+        0.0167
+      ],
+      "gap_excludes_zero": false,
+      "bands": {
+        "low": {
+          "n": 137,
+          "mean_auc": 0.5408,
+          "ci95": [
+            0.5128,
+            0.5674
+          ],
+          "median_videos": 54.0
+        },
+        "mid": {
+          "n": 137,
+          "mean_auc": 0.5737,
+          "ci95": [
+            0.5524,
+            0.595
+          ],
+          "median_videos": 116.0
+        },
+        "high": {
+          "n": 139,
+          "mean_auc": 0.5316,
+          "ci95": [
+            0.5152,
+            0.5455
+          ],
+          "median_videos": 144.0
+        }
+      }
+    }
+  ],
+  "by_provenance_tag": [
+    {
+      "category": "finance_business",
+      "channels": 20,
+      "mean_auc": 0.5995,
+      "ci95": [
+        0.5393,
+        0.6638
+      ],
+      "clears_g6_bar": true
+    },
+    {
+      "category": "tech",
+      "channels": 23,
+      "mean_auc": 0.574,
+      "ci95": [
+        0.5168,
+        0.6308
+      ],
+      "clears_g6_bar": false
+    },
+    {
+      "category": "fitness_health",
+      "channels": 17,
+      "mean_auc": 0.5631,
+      "ci95": [
+        0.5165,
+        0.6163
+      ],
+      "clears_g6_bar": false
+    },
+    {
+      "category": "travel_lifestyle",
+      "channels": 56,
+      "mean_auc": 0.5585,
+      "ci95": [
+        0.5295,
+        0.5905
+      ],
+      "clears_g6_bar": false
+    },
+    {
+      "category": "education",
+      "channels": 93,
+      "mean_auc": 0.5551,
+      "ci95": [
+        0.5266,
+        0.5827
+      ],
+      "clears_g6_bar": false
+    },
+    {
+      "category": "vlog",
+      "channels": 40,
+      "mean_auc": 0.5516,
+      "ci95": [
+        0.5108,
+        0.5956
+      ],
+      "clears_g6_bar": false
+    },
+    {
+      "category": "food_cooking",
+      "channels": 40,
+      "mean_auc": 0.5475,
+      "ci95": [
+        0.5104,
+        0.5861
+      ],
+      "clears_g6_bar": false
+    },
+    {
+      "category": "music_podcasts",
+      "channels": 41,
+      "mean_auc": 0.5323,
+      "ci95": [
+        0.4935,
+        0.5738
+      ],
+      "clears_g6_bar": false
+    },
+    {
+      "category": "entertainment",
+      "channels": 60,
+      "mean_auc": 0.5186,
+      "ci95": [
+        0.4848,
+        0.5536
+      ],
+      "clears_g6_bar": false
+    }
+  ],
+  "provenance_selection_check": {
+    "runs": 1000,
+    "null_max_mean": 0.58,
+    "null_max_p95": 0.6057,
+    "observed_max": 0.5995,
+    "p_value": 0.074
+  },
+  "per_channel": [
+    {
+      "channel": "UCD23yCMHH9klNSACF4DqliA",
+      "title": "Jonathan Carson",
+      "category": "education",
+      "auc": 0.9705215419501134,
+      "videos": 42,
+      "median_views": 49154.5,
+      "template_variance": 0.8357072026249714
+    },
+    {
+      "channel": "UCLNoXf8gq6vhwsrYp-l0J-Q",
+      "title": "Xiaomanyc \u5c0f\u9a6c\u5728\u7ebd\u7ea6",
+      "category": "education",
+      "auc": 0.9115853658536586,
+      "videos": 81,
+      "median_views": 518328.0,
+      "template_variance": 0.7276234431889247
+    },
+    {
+      "channel": "UCPa0bvFsR1mbBpk5mIPFGLA",
+      "title": "Vincent Chan",
+      "category": "finance_business",
+      "auc": 0.9105851413543721,
+      "videos": 78,
+      "median_views": 20888.5,
+      "template_variance": 0.7266315624127223
+    },
+    {
+      "channel": "UCQKWCDl0BKMIAj-mrjLIySg",
+      "title": "Sylvia Kim",
+      "category": "travel_lifestyle",
+      "auc": 0.9105263157894737,
+      "videos": 39,
+      "median_views": 30145.0,
+      "template_variance": 0.9100137743528185
+    },
+    {
+      "channel": "UC2QQdHRaMtii4SKoGjIEuhQ",
+      "title": "Laptop Factory",
+      "category": "tech",
+      "auc": 0.8672839506172839,
+      "videos": 36,
+      "median_views": 571.5,
+      "template_variance": 0.8040857556923737
+    },
+    {
+      "channel": "UCUvUKGDBCqJzV4OwJkQWCHg",
+      "title": "King Arthur Baking Company",
+      "category": "food_cooking",
+      "auc": 0.86281179138322,
+      "videos": 84,
+      "median_views": 14673.0,
+      "template_variance": 0.7977426566925779
+    },
+    {
+      "channel": "UCst-F1upPxpie6i_jA6vpRw",
+      "title": "Mary Bautista",
+      "category": "tech",
+      "auc": 0.823265306122449,
+      "videos": 99,
+      "median_views": 56129.0,
+      "template_variance": 0.8210870193022745
+    },
+    {
+      "channel": "UC_cznB5YZZmvAmeq7Y3EriQ",
+      "title": "Stated Clearly",
+      "category": "education",
+      "auc": 0.8165322580645161,
+      "videos": 63,
+      "median_views": 34019.0,
+      "template_variance": 0.857652149063468
+    },
+    {
+      "channel": "UCSLClJLzdUMRMe0E4SPfc-w",
+      "title": "731 Woodworks",
+      "category": "vlog",
+      "auc": 0.8156,
+      "videos": 100,
+      "median_views": 38116.0,
+      "template_variance": 0.7384170264313134
+    },
+    {
+      "channel": "UC3CeAwrY7HhhytgbYhiJp4Q",
+      "title": "lulaloopsey",
+      "category": "education",
+      "auc": 0.8106122448979591,
+      "videos": 99,
+      "median_views": 29106.0,
+      "template_variance": 0.7564243478113312
+    },
+    {
+      "channel": "UC_EVEua8JBc7diG26WV02IA",
+      "title": "Gadget Sidekick",
+      "category": "tech",
+      "auc": 0.8069421487603305,
+      "videos": 110,
+      "median_views": 6447.0,
+      "template_variance": 0.841621684427839
+    },
+    {
+      "channel": "UCDymsU285WckEtF-scvy8AQ",
+      "title": "The Property Funder Podcast",
+      "category": "music_podcasts",
+      "auc": 0.7908163265306123,
+      "videos": 84,
+      "median_views": 2935.0,
+      "template_variance": 0.5558278915451257
+    },
+    {
+      "channel": "UCh39IWu1XUSScEOuXCJ3J1A",
+      "title": "JASCOgoods",
+      "category": "vlog",
+      "auc": 0.7902494331065759,
+      "videos": 84,
+      "median_views": 44619.0,
+      "template_variance": 0.8513252542300997
+    },
+    {
+      "channel": "UC1zACndCursf-RTGr9YvQmQ",
+      "title": "ur mom ashley",
+      "category": "travel_lifestyle",
+      "auc": 0.7831632653061225,
+      "videos": 112,
+      "median_views": 219113.5,
+      "template_variance": 0.8214178296995008
+    },
+    {
+      "channel": "UCaipqYFk8bhIs1Gyqmm_Yxg",
+      "title": "Design Seed",
+      "category": "travel_lifestyle",
+      "auc": 0.7813852813852814,
+      "videos": 43,
+      "median_views": 39569.0,
+      "template_variance": 0.7971622313561306
+    },
+    {
+      "channel": "UCgMJGv4cQl8-q71AyFeFmtg",
+      "title": "ScreenCrush",
+      "category": "entertainment",
+      "auc": 0.78,
+      "videos": 120,
+      "median_views": 66452.0,
+      "template_variance": 0.805519309326596
+    },
+    {
+      "channel": "UCsXVk37bltHxD1rDPwtNM8Q",
+      "title": "Kurzgesagt \u2013 In a Nutshell",
+      "category": "education",
+      "auc": 0.77391554151106,
+      "videos": 118,
+      "median_views": 3286831.0,
+      "template_variance": 0.8003042173305366
+    },
+    {
+      "channel": "UCpmKjeQj6WCuHeBv2cVArLg",
+      "title": "Percepcar USA \ud83c\uddfa\ud83c\uddf8 ",
+      "category": "vlog",
+      "auc": 0.7693905817174516,
+      "videos": 76,
+      "median_views": 21296.5,
+      "template_variance": 0.769971098818647
+    },
+    {
+      "channel": "UClWCQNaggkMW7SDtS3BkEBg",
+      "title": "Entertainment Weekly",
+      "category": "entertainment",
+      "auc": 0.7693761814744802,
+      "videos": 46,
+      "median_views": 109390.0,
+      "template_variance": 0.7711143224327042
+    },
+    {
+      "channel": "UCwQnoax3HWID1WOzZ4mqLPQ",
+      "title": "Cole Hastings",
+      "category": "entertainment",
+      "auc": 0.7677521483491633,
+      "videos": 133,
+      "median_views": 99570.0,
+      "template_variance": 0.6950556876436307
+    },
+    {
+      "channel": "UCHJuQZuzapBh-CuhRYxIZrg",
+      "title": "Insider",
+      "category": "entertainment",
+      "auc": 0.7583774250440917,
+      "videos": 126,
+      "median_views": 355220.0,
+      "template_variance": 0.7311767439818324
+    },
+    {
+      "channel": "UCJ-Q3hFmYN-XnpS8JKY_G-w",
+      "title": "Footy on Nine",
+      "category": "education",
+      "auc": 0.7560843699296917,
+      "videos": 86,
+      "median_views": 20811.0,
+      "template_variance": 0.6890627993519911
+    },
+    {
+      "channel": "UCzCCsm1ry8no4j-gS6TgySQ",
+      "title": "Phily Bowden",
+      "category": "fitness_health",
+      "auc": 0.7526014568158168,
+      "videos": 124,
+      "median_views": 101892.5,
+      "template_variance": 0.7795477474891821
+    },
+    {
+      "channel": "UCcV9-3qWAakfu78ZLTYCMNw",
+      "title": "Rachel Gania",
+      "category": "beauty_fashion",
+      "auc": 0.7456382001836547,
+      "videos": 66,
+      "median_views": 14670.0,
+      "template_variance": 0.9500298017144824
+    },
+    {
+      "channel": "UCk5tiFqPvdjsl7yT4mmokmg",
+      "title": "Data Science Tutorials",
+      "category": "education",
+      "auc": 0.7447041636230826,
+      "videos": 148,
+      "median_views": 451.5,
+      "template_variance": 0.796609403301129
+    },
+    {
+      "channel": "UCvQECJukTDE2i6aCoMnS-Vg",
+      "title": "Big Think",
+      "category": "finance_business",
+      "auc": 0.7403993855606759,
+      "videos": 125,
+      "median_views": 42441.0,
+      "template_variance": 0.8377770033565445
+    },
+    {
+      "channel": "UCsWLcxLC1B-MLCeIpYtPiMw",
+      "title": "BeardedVikingWoodWorks",
+      "category": "vlog",
+      "auc": 0.7398313492063492,
+      "videos": 127,
+      "median_views": 31901.0,
+      "template_variance": 0.8940383233682779
+    },
+    {
+      "channel": "UCBMKymQczkDxCpE1R2vvA4Q",
+      "title": "Joshua Becker",
+      "category": "finance_business",
+      "auc": 0.737431693989071,
+      "videos": 121,
+      "median_views": 20861.0,
+      "template_variance": 0.6004741078897431
+    },
+    {
+      "channel": "UCK7tptUDHh-RYDsdxO1-5QQ",
+      "title": "The Wall Street Journal",
+      "category": "education",
+      "auc": 0.7357016880826405,
+      "videos": 126,
+      "median_views": 33588.0,
+      "template_variance": 0.7747684033540841
+    },
+    {
+      "channel": "UCFBpVaKCC0ajGps1vf0AgBg",
+      "title": "Humphrey Yang",
+      "category": "finance_business",
+      "auc": 0.7336538461538461,
+      "videos": 129,
+      "median_views": 124266.0,
+      "template_variance": 0.7391009655014601
+    },
+    {
+      "channel": "UCoTrrnpqNOqR_yhrv6KIHiA",
+      "title": "FEATR",
+      "category": "food_cooking",
+      "auc": 0.7316939890710382,
+      "videos": 121,
+      "median_views": 123689.0,
+      "template_variance": 0.8016111946305584
+    },
+    {
+      "channel": "UCtxkIdWKrCjdHmc3WE9Vxbw",
+      "title": "Brian Wiles",
+      "category": "education",
+      "auc": 0.7254623044096729,
+      "videos": 75,
+      "median_views": 264732.0,
+      "template_variance": 0.7910714926693402
+    },
+    {
+      "channel": "UC_SbhS8Zw1bRzesOSdxLjnQ",
+      "title": "The KoolPals",
+      "category": "entertainment",
+      "auc": 0.7179802955665024,
+      "videos": 57,
+      "median_views": 23153.0,
+      "template_variance": 0.7815207702658022
+    },
+    {
+      "channel": "UC8NFs-VWUsyuq4zaYVVMgCQ",
+      "title": "Scratch Garden",
+      "category": "education",
+      "auc": 0.71484375,
+      "videos": 32,
+      "median_views": 218269.0,
+      "template_variance": 0.8389332794473289
+    },
+    {
+      "channel": "UCCwfRj2zwwmPfphv4Hh9weQ",
+      "title": "throtl",
+      "category": "vlog",
+      "auc": 0.712,
+      "videos": 50,
+      "median_views": 748814.0,
+      "template_variance": 0.6657603918673193
+    },
+    {
+      "channel": "UCz9F9eEkt2KcLXZt--M6vjA",
+      "title": "Breanna Quan",
+      "category": "travel_lifestyle",
+      "auc": 0.703968253968254,
+      "videos": 71,
+      "median_views": 297929.0,
+      "template_variance": 0.5788666365538881
+    },
+    {
+      "channel": "UCNHDt6E1ZpHY-YECxEWccUA",
+      "title": "Learning Time with Timmy",
+      "category": "education",
+      "auc": 0.7028,
+      "videos": 100,
+      "median_views": 39149.0,
+      "template_variance": 0.7343104422877835
+    },
+    {
+      "channel": "UCDUlDJcPPOOQK-3UrxEyhAQ",
+      "title": "Roberta's Gym",
+      "category": "fitness_health",
+      "auc": 0.7013742071881607,
+      "videos": 87,
+      "median_views": 9701.0,
+      "template_variance": 0.7420017472247201
+    },
+    {
+      "channel": "UCIlVelUo0gceyZzPRlHVdEA",
+      "title": "Antidote Band Official",
+      "category": "music_podcasts",
+      "auc": 0.7,
+      "videos": 61,
+      "median_views": 18283.0,
+      "template_variance": 0.7024246651019944
+    },
+    {
+      "channel": "UC4cDYr3WsGZ97YX73akt90A",
+      "title": "Gadget Tech Tips 2",
+      "category": "tech",
+      "auc": 0.6990676453084705,
+      "videos": 142,
+      "median_views": 23414.5,
+      "template_variance": 0.7171860968994656
+    },
+    {
+      "channel": "UCZzfOkvfLKdKYEWAZ_Vc0zg",
+      "title": "Toddler Fun Learning",
+      "category": "education",
+      "auc": 0.69875,
+      "videos": 80,
+      "median_views": 41706.0,
+      "template_variance": 0.49733697029100954
+    },
+    {
+      "channel": "UChGJGhZ9SOOHvBB0Y4DOO_w",
+      "title": "Ryan's World",
+      "category": "education",
+      "auc": 0.6965811965811965,
+      "videos": 53,
+      "median_views": 121752.0,
+      "template_variance": 0.8608362395666922
+    },
+    {
+      "channel": "UCUhDtHSihdI2isxcfh7nWgg",
+      "title": "Janitorial Writer",
+      "category": "finance_business",
+      "auc": 0.6942148760330579,
+      "videos": 110,
+      "median_views": 66441.0,
+      "template_variance": 0.7401543559735891
+    },
+    {
+      "channel": "UC2HNqPgeKtVr2gZmLeeIk3g",
+      "title": "Nick's Kitchen",
+      "category": "food_cooking",
+      "auc": 0.692063492063492,
+      "videos": 71,
+      "median_views": 1342759.0,
+      "template_variance": 0.4012916097687444
+    },
+    {
+      "channel": "UCcjhYlL1WRBjKaJsMH_h7Lg",
+      "title": "Epicurious",
+      "category": "food_cooking",
+      "auc": 0.6886111111111111,
+      "videos": 120,
+      "median_views": 90539.5,
+      "template_variance": 0.8117619633311273
+    },
+    {
+      "channel": "UC65iOHIfKDesHEJDgzNHZsg",
+      "title": "Beeyond Ideas",
+      "category": "education",
+      "auc": 0.6875,
+      "videos": 48,
+      "median_views": 188101.5,
+      "template_variance": 0.7034957976405455
+    },
+    {
+      "channel": "UCzKNn1SxrLobzWemQ9HItNA",
+      "title": "earMUSIC",
+      "category": "music_podcasts",
+      "auc": 0.6865709246661628,
+      "videos": 126,
+      "median_views": 31226.0,
+      "template_variance": 0.9443868498453938
+    },
+    {
+      "channel": "UCyqlbzLoYtpqDXwRI9Yh5LA",
+      "title": "BWB - Business With Brian",
+      "category": "finance_business",
+      "auc": 0.6863636363636364,
+      "videos": 89,
+      "median_views": 131348.0,
+      "template_variance": 0.741766865155536
+    },
+    {
+      "channel": "UCE63fBeQIoJ2P2mlBkQDchA",
+      "title": "Bryce Crawford Podcast",
+      "category": "music_podcasts",
+      "auc": 0.6837098692033293,
+      "videos": 58,
+      "median_views": 73213.0,
+      "template_variance": 0.7611362403124599
+    },
+    {
+      "channel": "UC2ZhayntpSMLKJL-weD6oHg",
+      "title": "Vladimir Volegov",
+      "category": "entertainment",
+      "auc": 0.681422351233672,
+      "videos": 105,
+      "median_views": 42843.0,
+      "template_variance": 0.5827994864931654
+    },
+    {
+      "channel": "UCESCdB5zKn5KAb8dG2Q2zdw",
+      "title": "Nicklas Rossner",
+      "category": "fitness_health",
+      "auc": 0.6805411030176899,
+      "videos": 124,
+      "median_views": 42101.5,
+      "template_variance": 0.7649607378340806
+    },
+    {
+      "channel": "UCbW3Pcp-8Gz9QMKALqlY5nQ",
+      "title": "EngFluent",
+      "category": "education",
+      "auc": 0.6791666666666667,
+      "videos": 31,
+      "median_views": 81861.0,
+      "template_variance": 0.6488647663027676
+    },
+    {
+      "channel": "UCBB7sYb14uBtk8UqSQYc9-w",
+      "title": "Steve Ramsey - Woodworking for Mere Mortals",
+      "category": "vlog",
+      "auc": 0.6791383219954649,
+      "videos": 84,
+      "median_views": 120397.0,
+      "template_variance": 0.8006127601031165
+    },
+    {
+      "channel": "UCQpPo9BNwezg54N9hMFQp6Q",
+      "title": "Nischa",
+      "category": "finance_business",
+      "auc": 0.6781462585034014,
+      "videos": 97,
+      "median_views": 298484.0,
+      "template_variance": 0.6234502856734315
+    },
+    {
+      "channel": "UC7IcJI8PUf5Z3zKxnZvTBog",
+      "title": "The School of Life",
+      "category": "education",
+      "auc": 0.6772178259058725,
+      "videos": 98,
+      "median_views": 78092.5,
+      "template_variance": 0.8992538605069527
+    },
+    {
+      "channel": "UCKQlk5qRPu8ydlG-aZ3CRHQ",
+      "title": "One Song Podcast",
+      "category": "music_podcasts",
+      "auc": 0.6767447719828672,
+      "videos": 126,
+      "median_views": 4148.5,
+      "template_variance": 0.7348194376851905
+    },
+    {
+      "channel": "UChp8olUFEI7K_4f5qEuL94A",
+      "title": "Toddler Learning Songs & Cartoons",
+      "category": "education",
+      "auc": 0.6727395411605938,
+      "videos": 77,
+      "median_views": 45943.0,
+      "template_variance": 0.5143603873270215
+    },
+    {
+      "channel": "UC_zQ777U6YTyatP3P1wi3xw",
+      "title": "NEVER TOO SMALL",
+      "category": "travel_lifestyle",
+      "auc": 0.6710526315789473,
+      "videos": 76,
+      "median_views": 264962.5,
+      "template_variance": 0.6608838520706384
+    },
+    {
+      "channel": "UC8RsgHUHK_0sx81wBJqUnZA",
+      "title": "Sonya's Prep",
+      "category": "food_cooking",
+      "auc": 0.6699224360815857,
+      "videos": 118,
+      "median_views": 26968.5,
+      "template_variance": 0.8883437454990623
+    },
+    {
+      "channel": "UCnLpK6G1cSFtunEgs2TsCnw",
+      "title": "Pangolin Wildlife Photography",
+      "category": "travel_lifestyle",
+      "auc": 0.667590027700831,
+      "videos": 38,
+      "median_views": 29976.0,
+      "template_variance": 0.6334690940325416
+    },
+    {
+      "channel": "UC8c1ioTr-GoXoB7p5JydYkg",
+      "title": "Grant Bakes",
+      "category": "food_cooking",
+      "auc": 0.6673553719008265,
+      "videos": 132,
+      "median_views": 22116.0,
+      "template_variance": 0.7174069436144653
+    },
+    {
+      "channel": "UC4hQDT1yzyH0KeSKAPJqeMg",
+      "title": "Unbox Diaries",
+      "category": "tech",
+      "auc": 0.6672753834915998,
+      "videos": 148,
+      "median_views": 144662.0,
+      "template_variance": 0.7659001398612746
+    },
+    {
+      "channel": "UCVjsbqKtxkLt7bal4NWRjJQ",
+      "title": "The Take",
+      "category": "entertainment",
+      "auc": 0.6658333333333334,
+      "videos": 120,
+      "median_views": 51440.5,
+      "template_variance": 0.7423796655965993
+    },
+    {
+      "channel": "UCmMsCFzAufSYef6tA8h1hzQ",
+      "title": "You Should Know Podcast",
+      "category": "music_podcasts",
+      "auc": 0.6656318480642806,
+      "videos": 148,
+      "median_views": 424500.0,
+      "template_variance": 0.5359202399690177
+    },
+    {
+      "channel": "UCLtREJY21xRfCuEKvdki1Kw",
+      "title": "H3 Podcast",
+      "category": "music_podcasts",
+      "auc": 0.6635846372688478,
+      "videos": 75,
+      "median_views": 175525.0,
+      "template_variance": 0.6328425628514905
+    },
+    {
+      "channel": "UCsvUzBAxu2t5e_qOEr6iczQ",
+      "title": "Donna",
+      "category": "entertainment",
+      "auc": 0.6601864709383058,
+      "videos": 142,
+      "median_views": 98602.0,
+      "template_variance": 0.8314849707414578
+    },
+    {
+      "channel": "UCTeETYn5U7OLimydjU657Jg",
+      "title": "Tabizzle Tech Reviews",
+      "category": "None",
+      "auc": 0.6597222222222222,
+      "videos": 127,
+      "median_views": 250.0,
+      "template_variance": 0.9589653097904377
+    },
+    {
+      "channel": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "IBM Technology",
+      "category": "education",
+      "auc": 0.656494140625,
+      "videos": 128,
+      "median_views": 14929.5,
+      "template_variance": 0.6024884284671926
+    },
+    {
+      "channel": "UCVKZ9B3dsmzuHXzcaEm82VQ",
+      "title": "Pinoy Techdad",
+      "category": "tech",
+      "auc": 0.6523947750362845,
+      "videos": 105,
+      "median_views": 21227.0,
+      "template_variance": 0.8269184779008703
+    },
+    {
+      "channel": "UCUj-tp2hyRWp_MacdEXiZdw",
+      "title": "Nicole Alba",
+      "category": "finance_business",
+      "auc": 0.6519274376417233,
+      "videos": 84,
+      "median_views": 76671.0,
+      "template_variance": 0.7564554846024728
+    },
+    {
+      "channel": "UCr_fqYBYxZLzo2DiyB2do-A",
+      "title": "elysse daVega",
+      "category": "education",
+      "auc": 0.6494140625,
+      "videos": 64,
+      "median_views": 24293.5,
+      "template_variance": 0.7625220199076427
+    },
+    {
+      "channel": "UCvjCGQqOuBAILkxVAoGMlBw",
+      "title": "Nikon Europe",
+      "category": "travel_lifestyle",
+      "auc": 0.6493598862019915,
+      "videos": 75,
+      "median_views": 21513.0,
+      "template_variance": 0.8659713207252988
+    },
+    {
+      "channel": "UC4QUrgCbDNfSf5LNHfX2MOA",
+      "title": "Smpl Builds",
+      "category": "vlog",
+      "auc": 0.6446423441539787,
+      "videos": 118,
+      "median_views": 38653.5,
+      "template_variance": 0.7001095487310661
+    },
+    {
+      "channel": "UCmTnPyBjbBXK2wB1F_YYY1A",
+      "title": "Matthew Peech",
+      "category": "vlog",
+      "auc": 0.6442593694229625,
+      "videos": 82,
+      "median_views": 121955.5,
+      "template_variance": 0.7265592286908997
+    },
+    {
+      "channel": "UCLu1jSLRGzVgOsViFic42Gg",
+      "title": "HomeCookingShow",
+      "category": "food_cooking",
+      "auc": 0.6410590277777778,
+      "videos": 96,
+      "median_views": 48960.0,
+      "template_variance": 0.6547349233525636
+    },
+    {
+      "channel": "UCDpg-x8jI4T5Kk4h2jE00mQ",
+      "title": "Alluring Arctic",
+      "category": "travel_lifestyle",
+      "auc": 0.640008910670528,
+      "videos": 134,
+      "median_views": 202859.0,
+      "template_variance": 0.8447425289782439
+    },
+    {
+      "channel": "UCbFGS5NZB0iI4eDIT_82t6Q",
+      "title": "Sharon Verma",
+      "category": "entertainment",
+      "auc": 0.6388888888888888,
+      "videos": 12,
+      "median_views": 4384776.0,
+      "template_variance": 0.8400482321464097
+    },
+    {
+      "channel": "UCe1IA5kmY578O_Qo7Skr-TQ",
+      "title": "Long Island Audit",
+      "category": "news_politics",
+      "auc": 0.6369255576457942,
+      "videos": 122,
+      "median_views": 68905.5,
+      "template_variance": 0.6627829035999346
+    },
+    {
+      "channel": "UCC3MTX9_0JBzoKngECOX4Rw",
+      "title": "Lauren Landers Sailing",
+      "category": "travel_lifestyle",
+      "auc": 0.6349506406217181,
+      "videos": 138,
+      "median_views": 153659.0,
+      "template_variance": 0.8092986959767481
+    },
+    {
+      "channel": "UCdC2_Ejij_BxbNkHhzatEAw",
+      "title": "Fight Child Abuse",
+      "category": "education",
+      "auc": 0.6349206349206349,
+      "videos": 42,
+      "median_views": 1004700.0,
+      "template_variance": 0.677716284070764
+    },
+    {
+      "channel": "UC3Lh8yZe1MD-jCIXhBcVtqQ",
+      "title": "Kaza LoL Esports Highlights",
+      "category": "gaming",
+      "auc": 0.634108867427568,
+      "videos": 135,
+      "median_views": 2643.0,
+      "template_variance": 0.4860129509814527
+    },
+    {
+      "channel": "UCWZwfV3ICOt3uEPpW6hYK4g",
+      "title": "AI Foundations",
+      "category": "tech",
+      "auc": 0.6336742147552958,
+      "videos": 148,
+      "median_views": 30699.5,
+      "template_variance": 0.663520787608314
+    },
+    {
+      "channel": "UCRaC_9WVNkT7D4XJrK713Mw",
+      "title": "Kiddos World TV",
+      "category": "education",
+      "auc": 0.6327160493827161,
+      "videos": 36,
+      "median_views": 74618.5,
+      "template_variance": 0.569306251387731
+    },
+    {
+      "channel": "UCyW-leqPXUunrXXxFjpZ7VA",
+      "title": "Animenz Piano Sheets",
+      "category": "music_podcasts",
+      "auc": 0.6323555555555556,
+      "videos": 150,
+      "median_views": 1824017.0,
+      "template_variance": 0.5384080308528914
+    },
+    {
+      "channel": "UCDq5v10l4wkV5-ZBIJJFbzQ",
+      "title": "Ethan Chlebowski",
+      "category": "food_cooking",
+      "auc": 0.6322120739585654,
+      "videos": 134,
+      "median_views": 741043.5,
+      "template_variance": 0.652616411128343
+    },
+    {
+      "channel": "UC5fZv7bPcF5j2RsfO-9OiLA",
+      "title": "Investor's Business Daily",
+      "category": "finance_business",
+      "auc": 0.6314035818408996,
+      "videos": 98,
+      "median_views": 6875.0,
+      "template_variance": 0.6705638058886472
+    },
+    {
+      "channel": "UCsi1icQ0MmDnRGnre5tN4Ow",
+      "title": "Sailing Jibsea",
+      "category": "travel_lifestyle",
+      "auc": 0.6310204081632653,
+      "videos": 99,
+      "median_views": 26659.0,
+      "template_variance": 0.7791050472236964
+    },
+    {
+      "channel": "UCZm4swrljYQj3CgC1pfgkAw",
+      "title": "The Pioneer Home ",
+      "category": "food_cooking",
+      "auc": 0.6302069336199946,
+      "videos": 122,
+      "median_views": 18357.5,
+      "template_variance": 0.685866380898305
+    },
+    {
+      "channel": "UCThXXIyRxNGpn1qc3Gxs5lQ",
+      "title": "Lena Danya",
+      "category": "entertainment",
+      "auc": 0.6300904977375565,
+      "videos": 103,
+      "median_views": 61664.0,
+      "template_variance": 0.6553392757559489
+    },
+    {
+      "channel": "UC8-9mdGBP5dtxEKJM2E9bHA",
+      "title": "Workout 4D",
+      "category": "fitness_health",
+      "auc": 0.6268472906403941,
+      "videos": 57,
+      "median_views": 9881.0,
+      "template_variance": 0.6522744860426427
+    },
+    {
+      "channel": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "title": "Veritasium",
+      "category": "education",
+      "auc": 0.6242559523809523,
+      "videos": 127,
+      "median_views": 9273039.0,
+      "template_variance": 0.8556921382516591
+    },
+    {
+      "channel": "UCckKR1kDbRKXJArtGYh6drQ",
+      "title": "Live 8",
+      "category": "music_podcasts",
+      "auc": 0.6190476190476191,
+      "videos": 71,
+      "median_views": 28161.0,
+      "template_variance": 0.7109747664988754
+    },
+    {
+      "channel": "UCYSMmZnOy9LEy5jhEgMyddQ",
+      "title": "Allison Anderson",
+      "category": "travel_lifestyle",
+      "auc": 0.6186666666666667,
+      "videos": 150,
+      "median_views": 75007.0,
+      "template_variance": 0.7497759971089566
+    },
+    {
+      "channel": "UC4tAgeVdaNB5vD_mBoxg50w",
+      "title": "Allrecipes",
+      "category": "food_cooking",
+      "auc": 0.6182716049382716,
+      "videos": 90,
+      "median_views": 875391.0,
+      "template_variance": 0.565991510219237
+    },
+    {
+      "channel": "UChUi5Gm8w-S_d6dS31cFCnQ",
+      "title": "Steve Perry",
+      "category": "travel_lifestyle",
+      "auc": 0.6173115079365079,
+      "videos": 127,
+      "median_views": 53646.0,
+      "template_variance": 0.8414006669900904
+    },
+    {
+      "channel": "UCSXSKMi5Vkel_j6950Mnc6g",
+      "title": "Lofi Cinema",
+      "category": "entertainment",
+      "auc": 0.6153846153846154,
+      "videos": 26,
+      "median_views": 74640.0,
+      "template_variance": 0.7154902285216153
+    },
+    {
+      "channel": "UCIEv3lZ_tNXHzL3ox-_uUGQ",
+      "title": "Gordon Ramsay",
+      "category": "food_cooking",
+      "auc": 0.6144278606965174,
+      "videos": 133,
+      "median_views": 65488.0,
+      "template_variance": 0.6910648569799078
+    },
+    {
+      "channel": "UCTWbP-2W-_6mzWLg2oZmT7Q",
+      "title": "RetroGamingNow",
+      "category": "education",
+      "auc": 0.6142857142857143,
+      "videos": 41,
+      "median_views": 18603.0,
+      "template_variance": 0.8569143349757468
+    },
+    {
+      "channel": "UCGLGVRO_9qDc8VDGGMTcUiQ",
+      "title": "Speak English With Tiffani",
+      "category": "education",
+      "auc": 0.6141552511415526,
+      "videos": 145,
+      "median_views": 67600.0,
+      "template_variance": 0.6313170908403402
+    },
+    {
+      "channel": "UC7BhHN8NyMMru2RUygnDXSg",
+      "title": "Sciencephile the AI",
+      "category": "education",
+      "auc": 0.6123188405797102,
+      "videos": 137,
+      "median_views": 434002.0,
+      "template_variance": 0.8636613337022364
+    },
+    {
+      "channel": "UCo1SVuhySkvvbMxWljBSY1g",
+      "title": "Expedition Drenched",
+      "category": "travel_lifestyle",
+      "auc": 0.6112550907071455,
+      "videos": 147,
+      "median_views": 30490.0,
+      "template_variance": 0.9006060787300457
+    },
+    {
+      "channel": "UCNh35NtktYxumhyASfnF1dg",
+      "title": "Essen Recipes",
+      "category": "food_cooking",
+      "auc": 0.6105834464043419,
+      "videos": 133,
+      "median_views": 704116.0,
+      "template_variance": 0.661466580409801
+    },
+    {
+      "channel": "UC7m88_dfniONQbHF7sxycqg",
+      "title": "Von Ordona",
+      "category": "education",
+      "auc": 0.6098372781065089,
+      "videos": 104,
+      "median_views": 1621148.5,
+      "template_variance": 0.724404008684817
+    },
+    {
+      "channel": "UCIBIb5d2FAn9vuAk9klAh3Q",
+      "title": "SEOHEE TRAVEL",
+      "category": "travel_lifestyle",
+      "auc": 0.6096345514950167,
+      "videos": 85,
+      "median_views": 364431.0,
+      "template_variance": 0.7347078877797477
+    },
+    {
+      "channel": "UC96-Yl8duwq6fGmLNBvmlMw",
+      "title": "Syts",
+      "category": "music_podcasts",
+      "auc": 0.6095238095238096,
+      "videos": 41,
+      "median_views": 18356.0,
+      "template_variance": 0.8208938308481923
+    },
+    {
+      "channel": "UCKwGxMLvzB33HiYuFgfrvfA",
+      "title": "EPIC TRAVEL DESTINATIONS",
+      "category": "travel_lifestyle",
+      "auc": 0.609504132231405,
+      "videos": 44,
+      "median_views": 453.5,
+      "template_variance": 0.6045230064473812
+    },
+    {
+      "channel": "UCcl83sSKVJpPLylAvXYTM7Q",
+      "title": "The Bread Code",
+      "category": "food_cooking",
+      "auc": 0.6090163934426229,
+      "videos": 121,
+      "median_views": 37643.0,
+      "template_variance": 0.7699766610265444
+    },
+    {
+      "channel": "UCJ_3s6ojxvsD57WbNyzebig",
+      "title": "Ai.Tutorial",
+      "category": "tech",
+      "auc": 0.6081585751220914,
+      "videos": 118,
+      "median_views": 807.0,
+      "template_variance": 0.945837112735944
+    },
+    {
+      "channel": "UCn2qOBTeRCHjqr-Mo-j0CBw",
+      "title": "MWA Woodworks",
+      "category": "vlog",
+      "auc": 0.6077504725897921,
+      "videos": 92,
+      "median_views": 265917.0,
+      "template_variance": 0.7375787590283097
+    },
+    {
+      "channel": "UCYKy_qNm3BVnQ6wzq2CGHJg",
+      "title": "Best Trending Gadgets",
+      "category": "tech",
+      "auc": 0.6065028161802355,
+      "videos": 125,
+      "median_views": 1389.0,
+      "template_variance": 0.6303974968556744
+    },
+    {
+      "channel": "UCQdI1zYa-0MvrGpCPNYj2CA",
+      "title": "Urban Planner Explained",
+      "category": "news_politics",
+      "auc": 0.6064,
+      "videos": 50,
+      "median_views": 35868.5,
+      "template_variance": 0.4917808881765976
+    },
+    {
+      "channel": "UC3sznuotAs2ohg_U__Jzj_Q",
+      "title": "The Film Theorists",
+      "category": "entertainment",
+      "auc": 0.6057971014492753,
+      "videos": 91,
+      "median_views": 739270.0,
+      "template_variance": 0.8290472413237024
+    },
+    {
+      "channel": "UCMp-IijEsFQ6PjF2DCzx6aQ",
+      "title": "MrDeified",
+      "category": "education",
+      "auc": 0.6048,
+      "videos": 50,
+      "median_views": 445634.5,
+      "template_variance": 0.7640264638963453
+    },
+    {
+      "channel": "UCAsrBI8L6i7764mpqulm53g",
+      "title": "Painting Portraits in Oils with Arthur Gain",
+      "category": "entertainment",
+      "auc": 0.6047619047619047,
+      "videos": 29,
+      "median_views": 19652.0,
+      "template_variance": 0.7816621261580726
+    },
+    {
+      "channel": "UCpMcsdZf2KkAnfmxiq2MfMQ",
+      "title": "Arvin Ash",
+      "category": "education",
+      "auc": 0.6046153846153847,
+      "videos": 51,
+      "median_views": 115040.0,
+      "template_variance": 0.7866073441555921
+    },
+    {
+      "channel": "UCxNlX8AUIh2nlLf4IL1DWzg",
+      "title": "The Vile Eye",
+      "category": "entertainment",
+      "auc": 0.6043595679012346,
+      "videos": 144,
+      "median_views": 56551.5,
+      "template_variance": 0.8498732404952434
+    },
+    {
+      "channel": "UCBKhdILeDie8iLkap216g7g",
+      "title": "In Depth Tech Reviews",
+      "category": "None",
+      "auc": 0.6016589506172839,
+      "videos": 144,
+      "median_views": 31979.0,
+      "template_variance": 0.731582911697143
+    },
+    {
+      "channel": "UCPmCaKjzYF3pXYLfaRhacwA",
+      "title": "Kassia",
+      "category": "music_podcasts",
+      "auc": 0.6014109347442681,
+      "videos": 126,
+      "median_views": 2283023.0,
+      "template_variance": 0.5307866452883799
+    },
+    {
+      "channel": "UCw7GDURu1RIiGRG4sWloLXA",
+      "title": "Alex Bondoc",
+      "category": "travel_lifestyle",
+      "auc": 0.6013513513513513,
+      "videos": 148,
+      "median_views": 223159.0,
+      "template_variance": 0.6627577639168658
+    },
+    {
+      "channel": "UCa8g_5cRhATCMNMI7xlLJzQ",
+      "title": "Sulit Tech Reviews",
+      "category": "tech",
+      "auc": 0.6011345852895149,
+      "videos": 143,
+      "median_views": 37130.0,
+      "template_variance": 0.8353832477838086
+    },
+    {
+      "channel": "UCEc7koXK6HY4aOhw7u3N9Xg",
+      "title": "Teacher Aya Online Tutor",
+      "category": "education",
+      "auc": 0.6007433489827856,
+      "videos": 143,
+      "median_views": 28176.0,
+      "template_variance": 0.7964326327637868
+    },
+    {
+      "channel": "UCgN5iCZ9h1-Eet9JgZ27Gvg",
+      "title": "Restore DIY",
+      "category": "vlog",
+      "auc": 0.6003401360544217,
+      "videos": 97,
+      "median_views": 324115.0,
+      "template_variance": 0.7120702272352039
+    },
+    {
+      "channel": "UCxXvigD355ALunI2mg8VU0Q",
+      "title": "How To In 5 Minutes",
+      "category": "tech",
+      "auc": 0.5994444444444444,
+      "videos": 120,
+      "median_views": 19713.5,
+      "template_variance": 0.811723539197427
+    },
+    {
+      "channel": "UCiVWjDbSQMGFddqRwToBRbg",
+      "title": "Design Anthology",
+      "category": "travel_lifestyle",
+      "auc": 0.5982314494425222,
+      "videos": 102,
+      "median_views": 129032.5,
+      "template_variance": 0.6265631460618479
+    },
+    {
+      "channel": "UC5DhEABQEFsIrUhNKNWuM9Q",
+      "title": "Specific Love Creations",
+      "category": "vlog",
+      "auc": 0.5974151234567902,
+      "videos": 144,
+      "median_views": 28263.5,
+      "template_variance": 0.7997848548165356
+    },
+    {
+      "channel": "UC3K_V0FgEq_6SuA6X54z3GQ",
+      "title": "Mai Pham",
+      "category": "travel_lifestyle",
+      "auc": 0.5971027614305116,
+      "videos": 94,
+      "median_views": 487455.5,
+      "template_variance": 0.7899587845161107
+    },
+    {
+      "channel": "UCIq1gMax9m-25lMGU8a4nsg",
+      "title": "Ran To Japan",
+      "category": "fitness_health",
+      "auc": 0.5961538461538461,
+      "videos": 105,
+      "median_views": 94837.0,
+      "template_variance": 0.6573361894648291
+    },
+    {
+      "channel": "UCdGhqK_DWpRIKS45ICqN3eQ",
+      "title": "The Music Podcast for Kids!",
+      "category": "music_podcasts",
+      "auc": 0.5955555555555555,
+      "videos": 60,
+      "median_views": 3949.5,
+      "template_variance": 0.8800078598162698
+    },
+    {
+      "channel": "UCZYTClx2T1of7BRZ86-8fow",
+      "title": "SciShow",
+      "category": "education",
+      "auc": 0.5939897698209718,
+      "videos": 137,
+      "median_views": 162738.0,
+      "template_variance": 0.7999099352925718
+    },
+    {
+      "channel": "UCXoCSxSbh2d5DAlA5FiyuOQ",
+      "title": "George Mavrakis",
+      "category": "education",
+      "auc": 0.5929355281207133,
+      "videos": 108,
+      "median_views": 1116167.5,
+      "template_variance": 0.9514520661675165
+    },
+    {
+      "channel": "UCNWQOscCZ3Gs24KNYUN_RxQ",
+      "title": "The Music Podcast",
+      "category": "music_podcasts",
+      "auc": 0.592797783933518,
+      "videos": 76,
+      "median_views": 5837.0,
+      "template_variance": 0.6669655941842727
+    },
+    {
+      "channel": "UCUyvQV2JsICeLZP4c_h40kA",
+      "title": "Thomas Flight",
+      "category": "entertainment",
+      "auc": 0.5925925925925926,
+      "videos": 144,
+      "median_views": 428006.0,
+      "template_variance": 0.7900167281747611
+    },
+    {
+      "channel": "UCc7p7J9tem8-18oJ0JzYOGg",
+      "title": "The Evaluator",
+      "category": "education",
+      "auc": 0.5907555555555556,
+      "videos": 150,
+      "median_views": 111763.0,
+      "template_variance": 0.5082644924426983
+    },
+    {
+      "channel": "UCZPqG0yh_xPm2AyLjffbDvw",
+      "title": "Ben Parkes",
+      "category": "fitness_health",
+      "auc": 0.5886486486486486,
+      "videos": 149,
+      "median_views": 181627.0,
+      "template_variance": 0.7607230161619591
+    },
+    {
+      "channel": "UCgv4dPk_qZNAbUW9WkuLPSA",
+      "title": "Atrioc",
+      "category": "entertainment",
+      "auc": 0.5884684684684685,
+      "videos": 149,
+      "median_views": 549343.0,
+      "template_variance": 0.7735553160870273
+    },
+    {
+      "channel": "UCnnOksyxFnRBGHK1ZyLRJGA",
+      "title": "This Messy Happy",
+      "category": "fitness_health",
+      "auc": 0.5881118881118881,
+      "videos": 131,
+      "median_views": 18600.0,
+      "template_variance": 0.7963231091161496
+    },
+    {
+      "channel": "UCLxAS02eWvfZK4icRNzWD_g",
+      "title": "Music Travel Love",
+      "category": "music_podcasts",
+      "auc": 0.587762137316863,
+      "videos": 118,
+      "median_views": 14316643.0,
+      "template_variance": 0.6063362717147903
+    },
+    {
+      "channel": "UC9SLXh5V1bwFiS82DTRUx8A",
+      "title": "Austin Williams",
+      "category": "finance_business",
+      "auc": 0.5877477477477477,
+      "videos": 149,
+      "median_views": 34231.0,
+      "template_variance": 0.6293926312677961
+    },
+    {
+      "channel": "UCtu6CSE-BvaZUUGqW4tuEJA",
+      "title": "Just One More Thing",
+      "category": "entertainment",
+      "auc": 0.5875,
+      "videos": 31,
+      "median_views": 243354.0,
+      "template_variance": 0.754431215518364
+    },
+    {
+      "channel": "UCFgG6CvZ33jjTq4AEk9efBg",
+      "title": "Dandelion Medical Animation",
+      "category": "education",
+      "auc": 0.5865899623090657,
+      "videos": 142,
+      "median_views": 131226.5,
+      "template_variance": 0.9305325592220327
+    },
+    {
+      "channel": "UC2eAkGnSAo2PZZrcuutV2-g",
+      "title": "Car Restoration",
+      "category": "vlog",
+      "auc": 0.5861686390532544,
+      "videos": 104,
+      "median_views": 30534.5,
+      "template_variance": 0.6871898621586399
+    },
+    {
+      "channel": "UCYqksDldZTkKmsrBb4OGJ9g",
+      "title": "Toddler Learning Videos For Kids - Lucas & Friends",
+      "category": "education",
+      "auc": 0.584793388429752,
+      "videos": 110,
+      "median_views": 7292260.5,
+      "template_variance": 0.5532584165899088
+    },
+    {
+      "channel": "UCJwS5_acIxMV8MvQAATUvoA",
+      "title": "I\u2019m Carl",
+      "category": "entertainment",
+      "auc": 0.5840270551508845,
+      "videos": 124,
+      "median_views": 11635.5,
+      "template_variance": 0.9110879329914051
+    },
+    {
+      "channel": "UC7yRILFFJ2QZCykymr8LPwA",
+      "title": "New Rockstars",
+      "category": "entertainment",
+      "auc": 0.5837140553614619,
+      "videos": 122,
+      "median_views": 184185.0,
+      "template_variance": 0.7818776790259253
+    },
+    {
+      "channel": "UCZGMjnFwrqPZRdLICyw26Qg",
+      "title": "alyanna ross",
+      "category": "travel_lifestyle",
+      "auc": 0.5832202623247399,
+      "videos": 133,
+      "median_views": 26549.0,
+      "template_variance": 0.8063220282625349
+    },
+    {
+      "channel": "UCEPWaN-XiZqEQAPiwvBa3ng",
+      "title": "Tae Kim - Financial Tortoise",
+      "category": "finance_business",
+      "auc": 0.5829072315558802,
+      "videos": 148,
+      "median_views": 26650.0,
+      "template_variance": 0.5905235750532952
+    },
+    {
+      "channel": "UCUHW94eEFW7hkUMVaZz4eDg",
+      "title": "minutephysics",
+      "category": "education",
+      "auc": 0.5828607435412728,
+      "videos": 138,
+      "median_views": 843439.5,
+      "template_variance": 0.8776390791497564
+    },
+    {
+      "channel": "UCX393Q04gmOredHmQAjcHbQ",
+      "title": "Alexandra's Kitchen",
+      "category": "food_cooking",
+      "auc": 0.5814889336016097,
+      "videos": 141,
+      "median_views": 11176.0,
+      "template_variance": 0.7923672308506298
+    },
+    {
+      "channel": "UCm7_e6inH4ve4PQiYv3M8Kg",
+      "title": "Beyond The Oak Woodworking",
+      "category": "vlog",
+      "auc": 0.58,
+      "videos": 20,
+      "median_views": 19215.0,
+      "template_variance": 0.7183510874661655
+    },
+    {
+      "channel": "UCivqxkEcyC9iyCoYB9H4gjw",
+      "title": "Aera ",
+      "category": "music_podcasts",
+      "auc": 0.5774222222222222,
+      "videos": 150,
+      "median_views": 139368.0,
+      "template_variance": 0.8294053837714632
+    },
+    {
+      "channel": "UC0TLvo891eEEM6HGC5ON7ug",
+      "title": "Akili and Me",
+      "category": "education",
+      "auc": 0.5774202815282965,
+      "videos": 118,
+      "median_views": 76037.0,
+      "template_variance": 0.7383174830739667
+    },
+    {
+      "channel": "UCleEvOcQVTb5y2CeIixj0Gg",
+      "title": "Thomas Thorogood",
+      "category": "entertainment",
+      "auc": 0.5773169482846903,
+      "videos": 125,
+      "median_views": 23282.0,
+      "template_variance": 0.8495056865704719
+    },
+    {
+      "channel": "UCUquVhMVEJyvyUw2xnTLanA",
+      "title": "Mae Ceramics",
+      "category": "vlog",
+      "auc": 0.5770321361058601,
+      "videos": 92,
+      "median_views": 13603.0,
+      "template_variance": 0.7931379684082948
+    },
+    {
+      "channel": "UCqal-8AqDFpsYwZwxs4TaHg",
+      "title": "Lincoln St. Woodworks",
+      "category": "vlog",
+      "auc": 0.5752688172043011,
+      "videos": 61,
+      "median_views": 511765.0,
+      "template_variance": 0.6703158808517289
+    },
+    {
+      "channel": "UC1bwliGvJogr7cWK0nT2Eag",
+      "title": "MKIceAndFire",
+      "category": "gaming",
+      "auc": 0.5751552795031056,
+      "videos": 139,
+      "median_views": 141403.0,
+      "template_variance": 0.6497783157306994
+    },
+    {
+      "channel": "UC7EFWpvc1wYuUwrtZ_BLi9A",
+      "title": "KLT",
+      "category": "education",
+      "auc": 0.5747599451303155,
+      "videos": 108,
+      "median_views": 409910.0,
+      "template_variance": 0.8448117611264686
+    },
+    {
+      "channel": "UCTDoMs01RIJdjwPUxFU7WRQ",
+      "title": "Restore Machines",
+      "category": "vlog",
+      "auc": 0.57421875,
+      "videos": 32,
+      "median_views": 2605110.5,
+      "template_variance": 0.6167318403893065
+    },
+    {
+      "channel": "UCIjGKyrdT4Gja0VLO40RlOw",
+      "title": "Metatron",
+      "category": "education",
+      "auc": 0.5737278106508876,
+      "videos": 130,
+      "median_views": 28762.5,
+      "template_variance": 0.7216619273148359
+    },
+    {
+      "channel": "UCVBErcpqaokOf4fI5j73K_w",
+      "title": "English with Emma \u00b7 engVid",
+      "category": "education",
+      "auc": 0.5729603729603729,
+      "videos": 131,
+      "median_views": 202016.0,
+      "template_variance": 0.6888316897914126
+    },
+    {
+      "channel": "UChBEbMKI1eCcejTtmI32UEw",
+      "title": "Joshua Weissman",
+      "category": "food_cooking",
+      "auc": 0.5720164609053497,
+      "videos": 54,
+      "median_views": 3158185.0,
+      "template_variance": 0.5569227529221016
+    },
+    {
+      "channel": "UCNEivDpQhAGX6nbzpqPvLIg",
+      "title": "Yorkshire Car Restoration",
+      "category": "vlog",
+      "auc": 0.5703324808184144,
+      "videos": 137,
+      "median_views": 40017.0,
+      "template_variance": 0.6575956765878244
+    },
+    {
+      "channel": "UCsooa4yRKGN_zEE8iknghZA",
+      "title": "TED-Ed",
+      "category": "education",
+      "auc": 0.568075117370892,
+      "videos": 143,
+      "median_views": 355227.0,
+      "template_variance": 0.879378870042161
+    },
+    {
+      "channel": "UCtHm9ai5zSb-yfRnnUBopAg",
+      "title": "Just Josh",
+      "category": "tech",
+      "auc": 0.5678794992175273,
+      "videos": 143,
+      "median_views": 72189.0,
+      "template_variance": 0.7103060703588279
+    },
+    {
+      "channel": "UCIHNcPTSFTgB_XyPirorU0A",
+      "title": "Matt Shannon",
+      "category": "travel_lifestyle",
+      "auc": 0.5673076923076923,
+      "videos": 79,
+      "median_views": 17507.0,
+      "template_variance": 0.7191003851618263
+    },
+    {
+      "channel": "UCqh8w-GY6v0vgwIn_iWt87A",
+      "title": "Andrew Marc David",
+      "category": "tech",
+      "auc": 0.566710452242447,
+      "videos": 146,
+      "median_views": 27490.5,
+      "template_variance": 0.805507691811501
+    },
+    {
+      "channel": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+      "title": "National Geographic",
+      "category": "travel_lifestyle",
+      "auc": 0.5665961945031712,
+      "videos": 87,
+      "median_views": 246405.0,
+      "template_variance": 0.8136234322056424
+    },
+    {
+      "channel": "UC8pY8FYkA4BXhhtqfw71MfA",
+      "title": "LudovicoEinaudiVEVO",
+      "category": "music_podcasts",
+      "auc": 0.5661764705882353,
+      "videos": 33,
+      "median_views": 170539.0,
+      "template_variance": 0.8620370075376499
+    },
+    {
+      "channel": "UCWWq67D7TofEPq_eBiaYCWw",
+      "title": "Learn Online Video",
+      "category": "travel_lifestyle",
+      "auc": 0.5655864197530864,
+      "videos": 144,
+      "median_views": 95731.0,
+      "template_variance": 0.7318008317686336
+    },
+    {
+      "channel": "UCScvHKXwQyyGXLsoyqF6iHw",
+      "title": "Janta Ka Reporter",
+      "category": "news_politics",
+      "auc": 0.5655011655011655,
+      "videos": 131,
+      "median_views": 211575.0,
+      "template_variance": 0.4568349311640476
+    },
+    {
+      "channel": "UCCbHi1nC4la_zEsrTJZ-IuQ",
+      "title": "danie",
+      "category": "travel_lifestyle",
+      "auc": 0.5650887573964497,
+      "videos": 52,
+      "median_views": 51385.5,
+      "template_variance": 0.565964284654336
+    },
+    {
+      "channel": "UCBo9TLJiZ5HI5CXFsCxOhmA",
+      "title": "Gone with the Wynns",
+      "category": "travel_lifestyle",
+      "auc": 0.5648339275661475,
+      "videos": 146,
+      "median_views": 290842.5,
+      "template_variance": 0.76261960445802
+    },
+    {
+      "channel": "UCH6acC9jnug-mI4vdGvuDbA",
+      "title": "Simon d'Entremont",
+      "category": "travel_lifestyle",
+      "auc": 0.5635814889336016,
+      "videos": 141,
+      "median_views": 130627.0,
+      "template_variance": 0.724431075113057
+    },
+    {
+      "channel": "UCZ1Oc-ZnlRAQyYY1XsQLd-A",
+      "title": "Mia Animation",
+      "category": "education",
+      "auc": 0.5623188405797102,
+      "videos": 139,
+      "median_views": 29582.0,
+      "template_variance": 0.6443277187355674
+    },
+    {
+      "channel": "UCGnSHwhOAczNqhGDiYt0Q8g",
+      "title": "ryan trahan",
+      "category": "fitness_health",
+      "auc": 0.5621301775147929,
+      "videos": 26,
+      "median_views": 1436253.0,
+      "template_variance": 0.7118709942359362
+    },
+    {
+      "channel": "UCGc8ZVCsrR3dAuhvUbkbToQ",
+      "title": "City Beautiful",
+      "category": "news_politics",
+      "auc": 0.5618367346938775,
+      "videos": 140,
+      "median_views": 240436.5,
+      "template_variance": 0.6720889167554686
+    },
+    {
+      "channel": "UCnwUjPK7dXety-AJ4fNw_RQ",
+      "title": "The Paint Explainer",
+      "category": "education",
+      "auc": 0.5613586559532505,
+      "videos": 148,
+      "median_views": 1191761.5,
+      "template_variance": 0.7180161014960849
+    },
+    {
+      "channel": "UCb9sy84UQUOAL5To0IPotpw",
+      "title": "DIVE TALK",
+      "category": "education",
+      "auc": 0.5605331358756016,
+      "videos": 147,
+      "median_views": 55012.0,
+      "template_variance": 0.8879813942033872
+    },
+    {
+      "channel": "UCsBjURrPoezykLs9EqgamOA",
+      "title": "Fireship",
+      "category": "education",
+      "auc": 0.559931506849315,
+      "videos": 145,
+      "median_views": 894210.0,
+      "template_variance": 0.5740124383196337
+    },
+    {
+      "channel": "UC6UbiyGEGkF5iuqKRsShCOg",
+      "title": "Valentina Lisitsa QOR Records Official channel",
+      "category": "music_podcasts",
+      "auc": 0.5580357142857143,
+      "videos": 127,
+      "median_views": 59731.0,
+      "template_variance": 0.9595016982752722
+    },
+    {
+      "channel": "UC7iCSSpCsNw34E1o0DwgJBA",
+      "title": "Gadget Tech Tips",
+      "category": "None",
+      "auc": 0.5578703703703703,
+      "videos": 144,
+      "median_views": 40904.5,
+      "template_variance": 0.7049752225799364
+    },
+    {
+      "channel": "UCTvYEid8tmg0jqGPDkehc_Q",
+      "title": "Preppy Kitchen",
+      "category": "food_cooking",
+      "auc": 0.5559183673469388,
+      "videos": 70,
+      "median_views": 162358.0,
+      "template_variance": 0.51908017722079
+    },
+    {
+      "channel": "UCBnZ16ahKA2DZ_T5W0FPUXg",
+      "title": "ChuChu TV Nursery Rhymes & Kids Songs",
+      "category": "education",
+      "auc": 0.5559139784946237,
+      "videos": 61,
+      "median_views": 444037.0,
+      "template_variance": 0.6418666791519236
+    },
+    {
+      "channel": "UCUJNWCiqMT_UudVRSSGZ3SA",
+      "title": "Travel Alone Idea",
+      "category": "travel_lifestyle",
+      "auc": 0.5555555555555556,
+      "videos": 30,
+      "median_views": 3226027.0,
+      "template_variance": 0.6608213838233091
+    },
+    {
+      "channel": "UCn5fhcGRrCvrmFibPbT6q1A",
+      "title": "Brian Lagerstrom ",
+      "category": "food_cooking",
+      "auc": 0.554979637171418,
+      "videos": 147,
+      "median_views": 354753.0,
+      "template_variance": 0.581033067486866
+    },
+    {
+      "channel": "UChRlaISXbl2gECFAmDzxgzg",
+      "title": "Westen Champlin",
+      "category": "vlog",
+      "auc": 0.5548076923076923,
+      "videos": 129,
+      "median_views": 2608958.0,
+      "template_variance": 0.6179927949995592
+    },
+    {
+      "channel": "UCaQocIkdhh8TIi56LvLoViA",
+      "title": "Elliot Choy",
+      "category": "travel_lifestyle",
+      "auc": 0.5547845142439737,
+      "videos": 148,
+      "median_views": 264712.0,
+      "template_variance": 0.6621906806481523
+    },
+    {
+      "channel": "UCpnyVXM0hAd6BAjSrmZ8GfQ",
+      "title": "The Writer's Block",
+      "category": "entertainment",
+      "auc": 0.5547652916073968,
+      "videos": 75,
+      "median_views": 54030.0,
+      "template_variance": 0.75565868830721
+    },
+    {
+      "channel": "UC8Y-jrV8oR3s2Ix4viDkZtA",
+      "title": "Food Network",
+      "category": "food_cooking",
+      "auc": 0.5543478260869565,
+      "videos": 92,
+      "median_views": 18234.0,
+      "template_variance": 0.8510703991170709
+    },
+    {
+      "channel": "UCPbEcJyVcETaWrubYOg4UTw",
+      "title": "The Hindley Street Country Club",
+      "category": "music_podcasts",
+      "auc": 0.5533333333333333,
+      "videos": 60,
+      "median_views": 142095.0,
+      "template_variance": 0.6233124128438293
+    },
+    {
+      "channel": "UCi9E1Hne0eutZHTEVnMTZ0Q",
+      "title": "Expedition Evans",
+      "category": "travel_lifestyle",
+      "auc": 0.5530360292265054,
+      "videos": 126,
+      "median_views": 136769.0,
+      "template_variance": 0.8288344251862417
+    },
+    {
+      "channel": "UCCvA0z4c_gJnlbCzvGtTX5w",
+      "title": "DIY Montreal",
+      "category": "vlog",
+      "auc": 0.5527210884353742,
+      "videos": 97,
+      "median_views": 146593.0,
+      "template_variance": 0.782946511239151
+    },
+    {
+      "channel": "UCshnHfTtQI0J7hLgsIn32LQ",
+      "title": "Paul Hollywood",
+      "category": "food_cooking",
+      "auc": 0.5522165387894288,
+      "videos": 137,
+      "median_views": 23421.0,
+      "template_variance": 0.63906714942191
+    },
+    {
+      "channel": "UCj7RsqS-tx7rTr36VbcsDfw",
+      "title": "Oriental Express PH",
+      "category": "music_podcasts",
+      "auc": 0.551948051948052,
+      "videos": 43,
+      "median_views": 52555.0,
+      "template_variance": 0.6291454743895318
+    },
+    {
+      "channel": "UCrXT0_LYy9eKXbrpVTuCc5w",
+      "title": "Brady Hommel",
+      "category": "vlog",
+      "auc": 0.5517748372190716,
+      "videos": 138,
+      "median_views": 11932.5,
+      "template_variance": 0.8036854211966175
+    },
+    {
+      "channel": "UCDWRb8GFKtrRJN8X7Y7AGYg",
+      "title": "pilar maria",
+      "category": "travel_lifestyle",
+      "auc": 0.5515873015873016,
+      "videos": 55,
+      "median_views": 19749.0,
+      "template_variance": 0.7006831865390069
+    },
+    {
+      "channel": "UCezJ2OMlEwVJ5tMitCYL6DQ",
+      "title": "Culinary Exploration",
+      "category": "food_cooking",
+      "auc": 0.5505165028974552,
+      "videos": 126,
+      "median_views": 32013.0,
+      "template_variance": 0.6512989904954459
+    },
+    {
+      "channel": "UCgxg48_pay4R67s-7WOgWFA",
+      "title": "The Local Project",
+      "category": "travel_lifestyle",
+      "auc": 0.5491200712853642,
+      "videos": 134,
+      "median_views": 136367.5,
+      "template_variance": 0.6099269890511309
+    },
+    {
+      "channel": "UCI9DUIgtRGHNH_HmSTcfUbA",
+      "title": "The Closer Look",
+      "category": "entertainment",
+      "auc": 0.5487264673311185,
+      "videos": 85,
+      "median_views": 812061.0,
+      "template_variance": 0.722181026444339
+    },
+    {
+      "channel": "UCzoKvjXr87KFhDw7sWLWelw",
+      "title": "Restoration",
+      "category": "vlog",
+      "auc": 0.5471380471380471,
+      "videos": 109,
+      "median_views": 611098.0,
+      "template_variance": 0.6029183427793553
+    },
+    {
+      "channel": "UCk_9hHaw0n1Vbbld6cXyh6A",
+      "title": "Brooklyn Duo",
+      "category": "music_podcasts",
+      "auc": 0.5464888888888889,
+      "videos": 150,
+      "median_views": 776091.0,
+      "template_variance": 0.6748848215427572
+    },
+    {
+      "channel": "UCqdO39YlloDBxG5P28qATuA",
+      "title": "Ian Fujimoto",
+      "category": "food_cooking",
+      "auc": 0.5454545454545454,
+      "videos": 43,
+      "median_views": 271339.0,
+      "template_variance": 0.5857745816461022
+    },
+    {
+      "channel": "UCOHRo0YPx8pgTzWa-5SZOZQ",
+      "title": "Rezept hub",
+      "category": "food_cooking",
+      "auc": 0.5449427659973729,
+      "videos": 146,
+      "median_views": 82452.5,
+      "template_variance": 0.5050269362324655
+    },
+    {
+      "channel": "UCGTS2P29sBYuSQHxVhulikg",
+      "title": "Good Restore",
+      "category": "vlog",
+      "auc": 0.5431931252826775,
+      "videos": 133,
+      "median_views": 305704.0,
+      "template_variance": 0.6763155460297123
+    },
+    {
+      "channel": "UCKRpNGoWuyFaCy3CC0OTYXA",
+      "title": "Oldtimer Restauration Werkstatt",
+      "category": "vlog",
+      "auc": 0.5427777777777778,
+      "videos": 120,
+      "median_views": 66754.0,
+      "template_variance": 0.6910733509190523
+    },
+    {
+      "channel": "UCNXvmGafmrtJ7VPSqjRRbwg",
+      "title": "Scary Interesting",
+      "category": "education",
+      "auc": 0.5420214735283229,
+      "videos": 147,
+      "median_views": 772211.0,
+      "template_variance": 0.8451655581354175
+    },
+    {
+      "channel": "UC-9wY4gVMkPGFvFcv63MhKw",
+      "title": "KRONELiveVEVO",
+      "category": "music_podcasts",
+      "auc": 0.5410798122065728,
+      "videos": 143,
+      "median_views": 77119.0,
+      "template_variance": 0.8468800492809014
+    },
+    {
+      "channel": "UChmo6Y7Y0Oned_Y3FdonWzA",
+      "title": "Brigette Laurie",
+      "category": "travel_lifestyle",
+      "auc": 0.5395256916996047,
+      "videos": 45,
+      "median_views": 26949.0,
+      "template_variance": 0.6997758964041703
+    },
+    {
+      "channel": "UC7eaRqtonpyiYw0Pns0Au_g",
+      "title": "remhq",
+      "category": "music_podcasts",
+      "auc": 0.5395041322314049,
+      "videos": 110,
+      "median_views": 18762.0,
+      "template_variance": 0.9055871913402385
+    },
+    {
+      "channel": "UCDkJEEIifDzR_2K2p9tnwYQ",
+      "title": "Tony & Chelsea Northrup",
+      "category": "travel_lifestyle",
+      "auc": 0.5393442622950819,
+      "videos": 121,
+      "median_views": 38187.0,
+      "template_variance": 0.8288083928843968
+    },
+    {
+      "channel": "UC0b9UXJ5pI1bhsJxg8cLScg",
+      "title": "Blue Horizon",
+      "category": "travel_lifestyle",
+      "auc": 0.5374222222222222,
+      "videos": 150,
+      "median_views": 117980.5,
+      "template_variance": 0.8494157250542919
+    },
+    {
+      "channel": "UCX7dV4OPDSutwMUauSD5AAA",
+      "title": "The Running Channel",
+      "category": "fitness_health",
+      "auc": 0.5364583333333334,
+      "videos": 48,
+      "median_views": 51547.0,
+      "template_variance": 0.7327348250725123
+    },
+    {
+      "channel": "UCv9ingiPmqKs6ejZV2Pt6Dw",
+      "title": "Shervin Shares",
+      "category": "fitness_health",
+      "auc": 0.535483870967742,
+      "videos": 61,
+      "median_views": 21190.0,
+      "template_variance": 0.8191517332986755
+    },
+    {
+      "channel": "UCSmwOCqzjnQksFn0t7ARkkw",
+      "title": "Jacob Koller / The Mad Arranger (Jacob Koller)",
+      "category": "music_podcasts",
+      "auc": 0.5340444444444444,
+      "videos": 150,
+      "median_views": 58640.5,
+      "template_variance": 0.7671675963503684
+    },
+    {
+      "channel": "UClYhOGHRF0jDXDA3qHjzDNg",
+      "title": "Design Will Save The World",
+      "category": "travel_lifestyle",
+      "auc": 0.5329768270944741,
+      "videos": 67,
+      "median_views": 47449.0,
+      "template_variance": 0.6624812411358443
+    },
+    {
+      "channel": "UCN-hOZFWCa3eDJ-tIbIUDJg",
+      "title": "Welder Plus",
+      "category": "vlog",
+      "auc": 0.5327810650887574,
+      "videos": 130,
+      "median_views": 39238.0,
+      "template_variance": 0.588937598091057
+    },
+    {
+      "channel": "UCQzza0-D8IF_WbMj2WQSrFQ",
+      "title": "Programming Training",
+      "category": "education",
+      "auc": 0.5317333333333333,
+      "videos": 150,
+      "median_views": 941.0,
+      "template_variance": 0.8041258482959945
+    },
+    {
+      "channel": "UCmYPng4SEGkY0inhTfK5LTg",
+      "title": "Movie Overload",
+      "category": "entertainment",
+      "auc": 0.5315481686672823,
+      "videos": 114,
+      "median_views": 178475.5,
+      "template_variance": 0.6914973793675981
+    },
+    {
+      "channel": "UChYac7BwqtY2d2MznVFVHvg",
+      "title": "Sweetnotes Music Official",
+      "category": "music_podcasts",
+      "auc": 0.530690537084399,
+      "videos": 137,
+      "median_views": 99388.0,
+      "template_variance": 0.6252452493460754
+    },
+    {
+      "channel": "UCXcTkcC_H4XeDGfJ7rQGJaw",
+      "title": "Lucas Blue",
+      "category": "entertainment",
+      "auc": 0.5300511508951407,
+      "videos": 137,
+      "median_views": 41847.0,
+      "template_variance": 0.8534304159095794
+    },
+    {
+      "channel": "UCGrGpbYkr9fre1sMhHiLCPQ",
+      "title": "Como Kids TV - Cartoon Videos for Kids",
+      "category": "education",
+      "auc": 0.5298136645962733,
+      "videos": 139,
+      "median_views": 143872.0,
+      "template_variance": 0.7075552809538592
+    },
+    {
+      "channel": "UCh6C5LG14uZKmwCgGxf-nDQ",
+      "title": "CelineDionVEVO",
+      "category": "music_podcasts",
+      "auc": 0.5290357925493061,
+      "videos": 148,
+      "median_views": 491844.5,
+      "template_variance": 0.8336586518545744
+    },
+    {
+      "channel": "UCIOfh-DOunoYWuk2x1numKg",
+      "title": "Gela Mac",
+      "category": "travel_lifestyle",
+      "auc": 0.528344671201814,
+      "videos": 42,
+      "median_views": 18953.0,
+      "template_variance": 0.6587944945851532
+    },
+    {
+      "channel": "UCYwJgbqfCBDC57vwE2S0pKQ",
+      "title": "DeRuster Garage",
+      "category": "vlog",
+      "auc": 0.527843137254902,
+      "videos": 101,
+      "median_views": 263189.0,
+      "template_variance": 0.68363518646228
+    },
+    {
+      "channel": "UCDXTQ8nWmx_EhZ2v-kp7QxA",
+      "title": "Ben Felix",
+      "category": "finance_business",
+      "auc": 0.5271629778672032,
+      "videos": 141,
+      "median_views": 158584.0,
+      "template_variance": 0.6851619426163373
+    },
+    {
+      "channel": "UCqd2hbtE2N9fb0D2nTrLT1w",
+      "title": "Lowe's Home Improvement",
+      "category": "vlog",
+      "auc": 0.5266666666666666,
+      "videos": 60,
+      "median_views": 31889.5,
+      "template_variance": 0.6551895146747102
+    },
+    {
+      "channel": "UC_0NfufarVw04vDfWFm8z_Q",
+      "title": "Adam\u2019s English Lessons \u00b7 engVid",
+      "category": "finance_business",
+      "auc": 0.5264864864864864,
+      "videos": 149,
+      "median_views": 134928.0,
+      "template_variance": 0.6604390994556685
+    },
+    {
+      "channel": "UCSE6bU26riJK7_tYmhubh7w",
+      "title": "Floberg Runs",
+      "category": "fitness_health",
+      "auc": 0.5258487654320988,
+      "videos": 144,
+      "median_views": 32197.5,
+      "template_variance": 0.8628835073770513
+    },
+    {
+      "channel": "UCkHdBeQ4DuvBXTahMYZVlMA",
+      "title": "Kenji Explains",
+      "category": "finance_business",
+      "auc": 0.525609756097561,
+      "videos": 81,
+      "median_views": 46422.0,
+      "template_variance": 0.6411582716084929
+    },
+    {
+      "channel": "UCVUSDq6-oSpWAAPUppHFtZQ",
+      "title": "John Malecki",
+      "category": "vlog",
+      "auc": 0.5254083484573503,
+      "videos": 115,
+      "median_views": 1007740.0,
+      "template_variance": 0.7307513245382355
+    },
+    {
+      "channel": "UC_dpB5SImaseMZpLu8s-r7w",
+      "title": "Blippi Wonders - Educational Cartoons for Kids",
+      "category": "education",
+      "auc": 0.5251322751322751,
+      "videos": 55,
+      "median_views": 108837.0,
+      "template_variance": 0.634371877013961
+    },
+    {
+      "channel": "UChKlSK39lLg8eZHIX0iVzLA",
+      "title": "DIY Creators",
+      "category": "vlog",
+      "auc": 0.5248897290485193,
+      "videos": 138,
+      "median_views": 418514.5,
+      "template_variance": 0.7472716190662672
+    },
+    {
+      "channel": "UCXH0aHbkq6qOmS7wr6WMQIw",
+      "title": "Best Gadgets",
+      "category": "tech",
+      "auc": 0.5239334027055151,
+      "videos": 124,
+      "median_views": 213.5,
+      "template_variance": 0.6810201277759598
+    },
+    {
+      "channel": "UCUFoQUaVRt3MVFxqwPUMLCQ",
+      "title": "StudioBinder",
+      "category": "entertainment",
+      "auc": 0.52392578125,
+      "videos": 128,
+      "median_views": 89345.5,
+      "template_variance": 0.6967089670774692
+    },
+    {
+      "channel": "UCsaGKqPZnGp_7N80hcHySGQ",
+      "title": "Tasting History with Max Miller",
+      "category": "food_cooking",
+      "auc": 0.5238654147104851,
+      "videos": 143,
+      "median_views": 850465.0,
+      "template_variance": 0.6914938086097521
+    },
+    {
+      "channel": "UC3SMD6xIFc4v2bDTRqb1VyA",
+      "title": "Life Is A Story",
+      "category": "entertainment",
+      "auc": 0.5237449118046132,
+      "videos": 133,
+      "median_views": 20016.0,
+      "template_variance": 0.7567166931432269
+    },
+    {
+      "channel": "UCtYLUTtgS3k1Fg4y5tAhLbw",
+      "title": "StatQuest with Josh Starmer",
+      "category": "education",
+      "auc": 0.5235576923076923,
+      "videos": 129,
+      "median_views": 66809.0,
+      "template_variance": 0.8141296999997422
+    },
+    {
+      "channel": "UCL_v4tC26PvOFytV1_eEVSg",
+      "title": "Marko - WhiteBoard Finance",
+      "category": "finance_business",
+      "auc": 0.523356401384083,
+      "videos": 136,
+      "median_views": 27688.5,
+      "template_variance": 0.7279242889620972
+    },
+    {
+      "channel": "UCwpFTjvVii3iHzCi6pqqcRQ",
+      "title": "Kate Brock",
+      "category": "travel_lifestyle",
+      "auc": 0.5231401384083045,
+      "videos": 136,
+      "median_views": 62966.0,
+      "template_variance": 0.6809536096700054
+    },
+    {
+      "channel": "UCAlhR6RxXQux2LWok1cIL6w",
+      "title": "FilmSpeak",
+      "category": "entertainment",
+      "auc": 0.5230465320456541,
+      "videos": 135,
+      "median_views": 45064.0,
+      "template_variance": 0.7338312226596495
+    },
+    {
+      "channel": "UCH7gmEjOXoP48yinS908UVw",
+      "title": "Film Junkie",
+      "category": "entertainment",
+      "auc": 0.5227272727272727,
+      "videos": 23,
+      "median_views": 591639.0,
+      "template_variance": 0.7017932240219811
+    },
+    {
+      "channel": "UC8WAaaW2FnctRI9coYJoUdA",
+      "title": "City Planner Plays",
+      "category": "news_politics",
+      "auc": 0.5211187214611872,
+      "videos": 145,
+      "median_views": 135910.0,
+      "template_variance": 0.7209436538414048
+    },
+    {
+      "channel": "UCfdNM3NAhaBOXCafH7krzrA",
+      "title": "The Infographics Show",
+      "category": "education",
+      "auc": 0.5205128205128206,
+      "videos": 131,
+      "median_views": 324173.0,
+      "template_variance": 0.6792708909226477
+    },
+    {
+      "channel": "UC-vlZFFRyWKx-d3LpoAhNfg",
+      "title": "Ben Is Running",
+      "category": "fitness_health",
+      "auc": 0.5202913631633714,
+      "videos": 124,
+      "median_views": 48114.0,
+      "template_variance": 0.8437528638107321
+    },
+    {
+      "channel": "UCPTypnDNlOZVnD7MY30_YBw",
+      "title": "Eagles",
+      "category": "music_podcasts",
+      "auc": 0.5201680672268908,
+      "videos": 69,
+      "median_views": 1368188.0,
+      "template_variance": 0.9633412913395496
+    },
+    {
+      "channel": "UC07v1rZ4g6vxjoHRAoJZWHg",
+      "title": "OPEN SPACE",
+      "category": "travel_lifestyle",
+      "auc": 0.5197444831591173,
+      "videos": 83,
+      "median_views": 174496.0,
+      "template_variance": 0.6373821219892646
+    },
+    {
+      "channel": "UCYwOOHF1BZ_hqPVnLnrT_fw",
+      "title": "Chill Dude Explains",
+      "category": "education",
+      "auc": 0.5194235588972431,
+      "videos": 113,
+      "median_views": 29423.0,
+      "template_variance": 0.33988609113225193
+    },
+    {
+      "channel": "UCiYjpuUaSfkvdZkmtDU7JRw",
+      "title": "MyOnlineTrainingHub",
+      "category": "finance_business",
+      "auc": 0.5185798816568047,
+      "videos": 130,
+      "median_views": 76506.5,
+      "template_variance": 0.6207784537184747
+    },
+    {
+      "channel": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "title": "Heavy Spoilers",
+      "category": "entertainment",
+      "auc": 0.5178652193577566,
+      "videos": 133,
+      "median_views": 101945.0,
+      "template_variance": 0.7007319104727625
+    },
+    {
+      "channel": "UCX6b17PVsYBQ0ip5gyeme-Q",
+      "title": "CrashCourse",
+      "category": "education",
+      "auc": 0.5169831994156319,
+      "videos": 148,
+      "median_views": 92283.0,
+      "template_variance": 0.8279367396128549
+    },
+    {
+      "channel": "UC0Rqs6pyPoGaMT5HFMFdslg",
+      "title": "Synthesia",
+      "category": "tech",
+      "auc": 0.5166666666666667,
+      "videos": 71,
+      "median_views": 4016.0,
+      "template_variance": 0.7048379340588147
+    },
+    {
+      "channel": "UC7t6QJ4u8qF8pI-vibX-BUQ",
+      "title": "WORKOUT",
+      "category": "fitness_health",
+      "auc": 0.5159183673469387,
+      "videos": 140,
+      "median_views": 18672.0,
+      "template_variance": 0.5097449635405064
+    },
+    {
+      "channel": "UCxAS_aK7sS2x_bqnlJHDSHw",
+      "title": "America's Test Kitchen",
+      "category": "food_cooking",
+      "auc": 0.5153846153846153,
+      "videos": 79,
+      "median_views": 61782.0,
+      "template_variance": 0.7339397844568338
+    },
+    {
+      "channel": "UCkRBu0K655809AdvDajyJJA",
+      "title": "Taste Show",
+      "category": "food_cooking",
+      "auc": 0.5152936761118408,
+      "videos": 146,
+      "median_views": 580202.0,
+      "template_variance": 0.663997261374007
+    },
+    {
+      "channel": "UCx9JiwPgJHy4cMThY4nmQmA",
+      "title": "Dani Connor Wild",
+      "category": "travel_lifestyle",
+      "auc": 0.5146604938271605,
+      "videos": 144,
+      "median_views": 68292.0,
+      "template_variance": 0.8212196020004507
+    },
+    {
+      "channel": "UC78cxCAcp7JfQPgKxYdyGrg",
+      "title": "emma chamberlain",
+      "category": "travel_lifestyle",
+      "auc": 0.5141333333333333,
+      "videos": 150,
+      "median_views": 5658561.5,
+      "template_variance": 0.8293895843290313
+    },
+    {
+      "channel": "UCejaHizj8RLiP7bPDv6v0tg",
+      "title": "WhosTheVoss",
+      "category": "vlog",
+      "auc": 0.5126953125,
+      "videos": 128,
+      "median_views": 79071.0,
+      "template_variance": 0.7493934533853961
+    },
+    {
+      "channel": "UCyD3sEJLC52UzR1wjtclsPw",
+      "title": "Into The Ordinary",
+      "category": "education",
+      "auc": 0.512396694214876,
+      "videos": 22,
+      "median_views": 113998.0,
+      "template_variance": 0.7653471589495754
+    },
+    {
+      "channel": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "title": "Peekaboo Kidz",
+      "category": "education",
+      "auc": 0.5119598765432098,
+      "videos": 144,
+      "median_views": 1111084.0,
+      "template_variance": 0.6253187933111648
+    },
+    {
+      "channel": "UCGXfqzVEZr0XaZLWG3_HniA",
+      "title": "The Media Insider",
+      "category": "entertainment",
+      "auc": 0.5116002379535991,
+      "videos": 82,
+      "median_views": 23485.5,
+      "template_variance": 0.8378319570345872
+    },
+    {
+      "channel": "UC9eDYJu0NlveLrK64glOAHg",
+      "title": "Grissini Project",
+      "category": "music_podcasts",
+      "auc": 0.5112612612612613,
+      "videos": 73,
+      "median_views": 202103.0,
+      "template_variance": 0.8251067441184669
+    },
+    {
+      "channel": "UCz588a4Yn6B67378Ge6TCXg",
+      "title": "Daily Routine With Purnima",
+      "category": "vlog",
+      "auc": 0.5095907928388747,
+      "videos": 137,
+      "median_views": 10877.0,
+      "template_variance": 0.5235753629001499
+    },
+    {
+      "channel": "UCLMOEZmbHle1TNmU2n0r5PQ",
+      "title": "Mimi and Daddy - Kids Songs and Cartoons",
+      "category": "education",
+      "auc": 0.5086071987480438,
+      "videos": 143,
+      "median_views": 139275.0,
+      "template_variance": 0.45908189731963117
+    },
+    {
+      "channel": "UCpbpfcZfo-hoDAx2m1blFhg",
+      "title": "Blocks Universe",
+      "category": "education",
+      "auc": 0.5081873024992818,
+      "videos": 118,
+      "median_views": 78651.5,
+      "template_variance": 0.6944480774047133
+    },
+    {
+      "channel": "UCuPIHb2GWvr9uPAbZXaNP5g",
+      "title": "Nightmare Movies",
+      "category": "entertainment",
+      "auc": 0.5080645161290323,
+      "videos": 63,
+      "median_views": 187997.0,
+      "template_variance": 0.8286314102661242
+    },
+    {
+      "channel": "UC0YbFiLN8fcvtWC5Jtt1Vzw",
+      "title": "Funny Pet's Life",
+      "category": "travel_lifestyle",
+      "auc": 0.5057971014492754,
+      "videos": 139,
+      "median_views": 130319.0,
+      "template_variance": 0.7362047296945751
+    },
+    {
+      "channel": "UC9Zp0PrjNbs4nwQNdkquRug",
+      "title": "Radiology Tutorials",
+      "category": "education",
+      "auc": 0.5056,
+      "videos": 150,
+      "median_views": 39429.5,
+      "template_variance": 0.58477089823406
+    },
+    {
+      "channel": "UCv8G-xZ_BBGufjbN6jbvLMQ",
+      "title": "Chocolate Sundaes Comedy",
+      "category": "entertainment",
+      "auc": 0.5051650289745527,
+      "videos": 126,
+      "median_views": 30098.0,
+      "template_variance": 0.548207380386126
+    },
+    {
+      "channel": "UC5RByeSeEN_aGhg1fq0TQWA",
+      "title": "Maya Lee",
+      "category": "travel_lifestyle",
+      "auc": 0.5048758865248227,
+      "videos": 95,
+      "median_views": 23079.0,
+      "template_variance": 0.7734111484855589
+    },
+    {
+      "channel": "UCAu6iO8En48gGBcEzoUl-sA",
+      "title": "Micro Four Nerds",
+      "category": "travel_lifestyle",
+      "auc": 0.5041703248463565,
+      "videos": 135,
+      "median_views": 52978.0,
+      "template_variance": 0.6962596385604466
+    },
+    {
+      "channel": "UCIZd6Z3shUYFzZH1KFVJSPA",
+      "title": "waddellwebisodes",
+      "category": "entertainment",
+      "auc": 0.5030163746049986,
+      "videos": 118,
+      "median_views": 25890.5,
+      "template_variance": 0.7937664737511434
+    },
+    {
+      "channel": "UCLhZmW5XtcW0jGVTh3gCCHw",
+      "title": "TheKacperosEN",
+      "category": "gaming",
+      "auc": 0.5028985507246376,
+      "videos": 139,
+      "median_views": 25634.0,
+      "template_variance": 0.6149306732512635
+    },
+    {
+      "channel": "UC_kqgIRwOD3XCZXXr4B6bPQ",
+      "title": "DW Classical Music",
+      "category": "music_podcasts",
+      "auc": 0.502835538752363,
+      "videos": 92,
+      "median_views": 15396.5,
+      "template_variance": 0.608240833565386
+    },
+    {
+      "channel": "UCIKptA3Cmt4Fen5TaNJtmRw",
+      "title": "HARTWELL THE WATCHER",
+      "category": "entertainment",
+      "auc": 0.5022956841138659,
+      "videos": 66,
+      "median_views": 70282.0,
+      "template_variance": 0.8625308167506437
+    },
+    {
+      "channel": "UCBy7D-Clp4eH-bF07E4c47A",
+      "title": "Mark Dumbleton",
+      "category": "travel_lifestyle",
+      "auc": 0.5015829941203076,
+      "videos": 133,
+      "median_views": 10484.0,
+      "template_variance": 0.743451995708925
+    },
+    {
+      "channel": "UC-W2U1IZzeGm863V3SLRkng",
+      "title": "No Fluff Academy",
+      "category": "education",
+      "auc": 0.5,
+      "videos": 25,
+      "median_views": 15483.0,
+      "template_variance": 0.7579668855002542
+    },
+    {
+      "channel": "UCB-hXAnF8U_KMAgtAUUC7Aw",
+      "title": "Teachings in Education",
+      "category": "education",
+      "auc": 0.5,
+      "videos": 148,
+      "median_views": 11909.5,
+      "template_variance": 0.6612838236637401
+    },
+    {
+      "channel": "UCoHhuummRZaIVX7bD4t2czg",
+      "title": "Professor Leonard",
+      "category": "education",
+      "auc": 0.4999111111111111,
+      "videos": 150,
+      "median_views": 60692.0,
+      "template_variance": 0.501776652734461
+    },
+    {
+      "channel": "UCC-BC61xezXaFGSufYkf9ig",
+      "title": "DailyNet Stock Investing",
+      "category": "finance_business",
+      "auc": 0.49967532467532466,
+      "videos": 111,
+      "median_views": 401.0,
+      "template_variance": 1.0339750929129752
+    },
+    {
+      "channel": "UCcN3IuIAR6Fn74FWMQf6lFA",
+      "title": "Science ABC",
+      "category": "education",
+      "auc": 0.49934152765583845,
+      "videos": 135,
+      "median_views": 95777.0,
+      "template_variance": 0.857679821085052
+    },
+    {
+      "channel": "UC_eRv_Rzr671BaKFtpYSi4A",
+      "title": "Show It Better",
+      "category": "travel_lifestyle",
+      "auc": 0.4991076740035693,
+      "videos": 82,
+      "median_views": 88270.0,
+      "template_variance": 0.8055123572444824
+    },
+    {
+      "channel": "UC0cd_-e49hZpWLH3UIwoWRA",
+      "title": "Professor Dave Explains",
+      "category": "education",
+      "auc": 0.4987755102040816,
+      "videos": 140,
+      "median_views": 23495.0,
+      "template_variance": 0.9378652700131379
+    },
+    {
+      "channel": "UCq71kk9ucgkNapX3RCriKKw",
+      "title": "Kris Hui",
+      "category": "fitness_health",
+      "auc": 0.4985219027143241,
+      "videos": 122,
+      "median_views": 32348.5,
+      "template_variance": 0.644356660676976
+    },
+    {
+      "channel": "UC5eHcBk2-vlKi0S_fVkfiAA",
+      "title": "Jokes On Us",
+      "category": "entertainment",
+      "auc": 0.4982876712328767,
+      "videos": 145,
+      "median_views": 10552.0,
+      "template_variance": 0.6670960120211527
+    },
+    {
+      "channel": "UCdp4_l1vPmpN-gDbUwhaRUQ",
+      "title": "Branch Education",
+      "category": "education",
+      "auc": 0.495,
+      "videos": 49,
+      "median_views": 1192303.0,
+      "template_variance": 0.7673288146083111
+    },
+    {
+      "channel": "UCjFqcJQXGZ6T6sxyFB-5i6A",
+      "title": "Every Frame a Painting",
+      "category": "entertainment",
+      "auc": 0.49480968858131485,
+      "videos": 34,
+      "median_views": 1802284.0,
+      "template_variance": 0.8941994403006538
+    },
+    {
+      "channel": "UCRIZtPl9nb9RiXc9btSTQNw",
+      "title": "Food Wishes",
+      "category": "food_cooking",
+      "auc": 0.49423076923076925,
+      "videos": 129,
+      "median_views": 114847.0,
+      "template_variance": 0.6367073852164332
+    },
+    {
+      "channel": "UC-v54XQalOcx5yco3aTixrg",
+      "title": "Chigz Tech Reviews",
+      "category": "tech",
+      "auc": 0.49333333333333335,
+      "videos": 120,
+      "median_views": 28453.0,
+      "template_variance": 0.8717974310180479
+    },
+    {
+      "channel": "UCPtNQbM6N0tzc-E-wgq_KWA",
+      "title": "Language Learners Espa\u00f1ol",
+      "category": "education",
+      "auc": 0.49333333333333335,
+      "videos": 60,
+      "median_views": 339733.5,
+      "template_variance": 0.4913792040257609
+    },
+    {
+      "channel": "UCYxsXxbjJO1YYa9yQ3lKC8w",
+      "title": "Luxury Travel Expert",
+      "category": "travel_lifestyle",
+      "auc": 0.49232736572890023,
+      "videos": 137,
+      "median_views": 98729.0,
+      "template_variance": 0.7050069843513974
+    },
+    {
+      "channel": "UChv0G70cYOrLs2XYuRLdwpg",
+      "title": "The Sourdough Lady",
+      "category": "food_cooking",
+      "auc": 0.4911242603550296,
+      "videos": 26,
+      "median_views": 17586.5,
+      "template_variance": 0.7680290607144937
+    },
+    {
+      "channel": "UCQg1T95yZ1J_z1nBAR6gb7Q",
+      "title": "Esports Highlights",
+      "category": "gaming",
+      "auc": 0.4906306306306306,
+      "videos": 149,
+      "median_views": 867.0,
+      "template_variance": 0.8082362032460504
+    },
+    {
+      "channel": "UCr1k1sk6H2Wd_4Ku_l7Ax0w",
+      "title": "sofia manzano",
+      "category": "travel_lifestyle",
+      "auc": 0.4897435897435897,
+      "videos": 79,
+      "median_views": 27533.0,
+      "template_variance": 0.7640911446940898
+    },
+    {
+      "channel": "UCdYB30EoOdp-syCtLF_mTgw",
+      "title": "Holdfast Alaska",
+      "category": "food_cooking",
+      "auc": 0.48963346908552385,
+      "videos": 147,
+      "median_views": 135108.0,
+      "template_variance": 0.7006338911272953
+    },
+    {
+      "channel": "UCqKiDBaeIA61KZxUqWHNb6w",
+      "title": "Neural Academy",
+      "category": "education",
+      "auc": 0.4894230769230769,
+      "videos": 129,
+      "median_views": 95170.0,
+      "template_variance": 0.8684398690325341
+    },
+    {
+      "channel": "UC-YXnRQ1xTtcp6Vl8HXZhVg",
+      "title": "Fitness Gym Workout Now!",
+      "category": "fitness_health",
+      "auc": 0.4876543209876543,
+      "videos": 108,
+      "median_views": 4692.5,
+      "template_variance": 0.6938123912165347
+    },
+    {
+      "channel": "UCUCrJDIvNKHvkD605EwZKlg",
+      "title": "Summertime Gaming",
+      "category": "gaming",
+      "auc": 0.4875675675675676,
+      "videos": 149,
+      "median_views": 107296.0,
+      "template_variance": 0.6237140393782542
+    },
+    {
+      "channel": "UCNpkJ9sQUkmXoFrXBwi7XxA",
+      "title": "The Sin Squad",
+      "category": "entertainment",
+      "auc": 0.48717948717948717,
+      "videos": 25,
+      "median_views": 182785.0,
+      "template_variance": 0.784181737840617
+    },
+    {
+      "channel": "UCJkMlOu7faDgqh4PfzbpLdg",
+      "title": "Nerdwriter1",
+      "category": "education",
+      "auc": 0.4868721461187215,
+      "videos": 145,
+      "median_views": 598579.0,
+      "template_variance": 0.8566817615042975
+    },
+    {
+      "channel": "UCF01QZPHKcFqMGG-ngBqc1w",
+      "title": "My daily life vlogs",
+      "category": "vlog",
+      "auc": 0.4856743535988819,
+      "videos": 107,
+      "median_views": 615.0,
+      "template_variance": 0.7413237379662467
+    },
+    {
+      "channel": "UCwcE-VxM65GPJj4eVma2GMw",
+      "title": "Lucky",
+      "category": "education",
+      "auc": 0.4853801169590643,
+      "videos": 37,
+      "median_views": 56486.0,
+      "template_variance": 0.7766854898332285
+    },
+    {
+      "channel": "UCXuyuLGGWH7jzd6nIRJVi0A",
+      "title": "Baby Alive Dolls & Cartoons For Kids Official",
+      "category": "education",
+      "auc": 0.48427841977962915,
+      "videos": 122,
+      "median_views": 130808.0,
+      "template_variance": 0.6226678755003273
+    },
+    {
+      "channel": "UCt6CYWI2Krl8PPSwgunVwQg",
+      "title": "Yen Bonilla",
+      "category": "travel_lifestyle",
+      "auc": 0.48372190716236085,
+      "videos": 138,
+      "median_views": 16652.0,
+      "template_variance": 0.7977805153676962
+    },
+    {
+      "channel": "UCdfq8-581QVUtVsa8ChVnDQ",
+      "title": "Wish 107.5",
+      "category": "music_podcasts",
+      "auc": 0.4835640138408305,
+      "videos": 68,
+      "median_views": 39984.0,
+      "template_variance": 0.5534858552134916
+    },
+    {
+      "channel": "UCH_VqR5rFFhgjZmM31xA3Ag",
+      "title": "Accented Cinema",
+      "category": "entertainment",
+      "auc": 0.48324324324324325,
+      "videos": 149,
+      "median_views": 131042.0,
+      "template_variance": 0.7095966818193405
+    },
+    {
+      "channel": "UCK4hXj-qZWqCKAyK2RthPpA",
+      "title": "Muskaan Routine Vlog ",
+      "category": "vlog",
+      "auc": 0.48041666666666666,
+      "videos": 120,
+      "median_views": 12991.0,
+      "template_variance": 0.8038312424150796
+    },
+    {
+      "channel": "UCAuUUnT6oDeKwE6v1NGQxug",
+      "title": "TED",
+      "category": "travel_lifestyle",
+      "auc": 0.47970975544208544,
+      "videos": 122,
+      "median_views": 31555.5,
+      "template_variance": 0.8387377016440815
+    },
+    {
+      "channel": "UC0RalGf69iYVBFteHInyJJg",
+      "title": "OPLOLReplay",
+      "category": "gaming",
+      "auc": 0.4787234042553192,
+      "videos": 94,
+      "median_views": 11013.0,
+      "template_variance": 0.2821390933494277
+    },
+    {
+      "channel": "UCvlVuntLjdURVD3b3Hx7kxw",
+      "title": "Dry Bar Comedy",
+      "category": "entertainment",
+      "auc": 0.4782214156079855,
+      "videos": 115,
+      "median_views": 30624.0,
+      "template_variance": 0.7278587098137803
+    },
+    {
+      "channel": "UCvlE5gTbOvjiolFlEm-c_Ow",
+      "title": "Vlad and Niki",
+      "category": "vlog",
+      "auc": 0.477294921875,
+      "videos": 128,
+      "median_views": 10740322.0,
+      "template_variance": 0.575925321619235
+    },
+    {
+      "channel": "UCjVwBKqRh8ckPWhfD5UDKcg",
+      "title": "Lindie Botes",
+      "category": "education",
+      "auc": 0.476734693877551,
+      "videos": 70,
+      "median_views": 14877.5,
+      "template_variance": 0.7235357193576334
+    },
+    {
+      "channel": "UCcYz479zVIZ2JPSPaXHPKGA",
+      "title": "Chuck Black",
+      "category": "entertainment",
+      "auc": 0.47434413580246915,
+      "videos": 144,
+      "median_views": 43643.5,
+      "template_variance": 0.7239179463697256
+    },
+    {
+      "channel": "UCrhrgnyufxBDV9edSuzukDQ",
+      "title": "The Analyst",
+      "category": "education",
+      "auc": 0.47431111111111113,
+      "videos": 150,
+      "median_views": 55053.5,
+      "template_variance": 0.4438524557103108
+    },
+    {
+      "channel": "UCdHK6g8ddMEcMu9B3LgeKYg",
+      "title": "Maple Leaf Learning",
+      "category": "education",
+      "auc": 0.47425127830533237,
+      "videos": 148,
+      "median_views": 111315.5,
+      "template_variance": 0.832032885907324
+    },
+    {
+      "channel": "UCaRak5TaHSILxHvwxWcLzkw",
+      "title": "Sugar Spun Run",
+      "category": "food_cooking",
+      "auc": 0.47384615384615386,
+      "videos": 51,
+      "median_views": 20969.0,
+      "template_variance": 0.6677922779755346
+    },
+    {
+      "channel": "UCTL6cN03Nf7Z7P-ZDNKuWfQ",
+      "title": "EastSide PH",
+      "category": "music_podcasts",
+      "auc": 0.4722222222222222,
+      "videos": 145,
+      "median_views": 194704.0,
+      "template_variance": 0.5869282527322927
+    },
+    {
+      "channel": "UCJHY9U2YJYlUdnhw5Wy-LUw",
+      "title": "The Regular Chef",
+      "category": "food_cooking",
+      "auc": 0.4714285714285714,
+      "videos": 29,
+      "median_views": 91017.0,
+      "template_variance": 0.866824292161833
+    },
+    {
+      "channel": "UCsTcErHg8oDvUnTzoqsYeNw",
+      "title": "Unbox Therapy",
+      "category": "tech",
+      "auc": 0.4711517041657385,
+      "videos": 134,
+      "median_views": 1215525.0,
+      "template_variance": 0.9136689473988963
+    },
+    {
+      "channel": "UCHO4SB8YuR5GOUkmy0D1VhA",
+      "title": "Abandoned Cars TV",
+      "category": "vlog",
+      "auc": 0.4711111111111111,
+      "videos": 30,
+      "median_views": 38837.5,
+      "template_variance": 0.7232860779106245
+    },
+    {
+      "channel": "UCEcvESl6itwIlIVgjLtvypw",
+      "title": "Tech News",
+      "category": "tech",
+      "auc": 0.4690923317683881,
+      "videos": 143,
+      "median_views": 1683.0,
+      "template_variance": 0.5791995448510737
+    },
+    {
+      "channel": "UCFaYVrisXbyfOUd6L7vj5kg",
+      "title": "Olle Nilsson",
+      "category": "travel_lifestyle",
+      "auc": 0.4690909090909091,
+      "videos": 110,
+      "median_views": 86307.0,
+      "template_variance": 0.7184424621838567
+    },
+    {
+      "channel": "UCHy4y-8z8J_qKJNnoSejeAA",
+      "title": "Teaching Mama",
+      "category": "education",
+      "auc": 0.4680365296803653,
+      "videos": 145,
+      "median_views": 17431.0,
+      "template_variance": 0.3833530336766686
+    },
+    {
+      "channel": "UCwD6cBY-5-83mnhYyzwEloQ",
+      "title": "It\u2019s Just Cinema",
+      "category": "entertainment",
+      "auc": 0.46400625978090765,
+      "videos": 143,
+      "median_views": 286400.0,
+      "template_variance": 0.7368806866679505
+    },
+    {
+      "channel": "UCYci7eyojhniI_zwZ6zhFYw",
+      "title": "HIGHLIGHT ESPORTS",
+      "category": "gaming",
+      "auc": 0.46366782006920415,
+      "videos": 68,
+      "median_views": 12199.5,
+      "template_variance": 0.5747015177160383
+    },
+    {
+      "channel": "UCO2HsAYUjqYGl-57OLuMeOg",
+      "title": "maeve",
+      "category": "food_cooking",
+      "auc": 0.46307692307692305,
+      "videos": 51,
+      "median_views": 84096.0,
+      "template_variance": 0.6553987710002226
+    },
+    {
+      "channel": "UCNO66UYt0xSeEMw9d5v-37w",
+      "title": "Nine Degrees North",
+      "category": "music_podcasts",
+      "auc": 0.46141975308641975,
+      "videos": 72,
+      "median_views": 107634.5,
+      "template_variance": 0.4443746081917355
+    },
+    {
+      "channel": "UCgqOzDzPe6Qzj-eZTNBgHsQ",
+      "title": "Rowvery Trinidad",
+      "category": "travel_lifestyle",
+      "auc": 0.46091954022988507,
+      "videos": 59,
+      "median_views": 243919.0,
+      "template_variance": 0.6471980136420561
+    },
+    {
+      "channel": "UCqFzWxSCi39LnW1JKFR3efg",
+      "title": "Saturday Night Live",
+      "category": "entertainment",
+      "auc": 0.46087636932707354,
+      "videos": 143,
+      "median_views": 860864.0,
+      "template_variance": 0.8025988439019117
+    },
+    {
+      "channel": "UCXIvAXVdbUDzIFhVwB9RR-g",
+      "title": "Sheriff Labrador - Kids Cartoon",
+      "category": "education",
+      "auc": 0.46081277213352684,
+      "videos": 105,
+      "median_views": 1410286.0,
+      "template_variance": 0.48706715656339244
+    },
+    {
+      "channel": "UCR2uKe0PFh7GYcPHzBJAdKA",
+      "title": "Tails Jekel",
+      "category": "entertainment",
+      "auc": 0.46078431372549017,
+      "videos": 103,
+      "median_views": 51077.0,
+      "template_variance": 0.7227491429028229
+    },
+    {
+      "channel": "UCKcQ7Jo2VAGHiPMfDwzeRUw",
+      "title": "ChuChuTV Learning with Surprise Eggs",
+      "category": "education",
+      "auc": 0.4607438016528926,
+      "videos": 44,
+      "median_views": 357387.5,
+      "template_variance": 0.6246106223799742
+    },
+    {
+      "channel": "UCa1w8_QFAteJ0rSSw_FlhNw",
+      "title": "Big Bang Academy Kids",
+      "category": "education",
+      "auc": 0.46,
+      "videos": 60,
+      "median_views": 37842.5,
+      "template_variance": 0.7908337917021019
+    },
+    {
+      "channel": "UCNGIytL4kzna9zJzAHaoZ2g",
+      "title": "Internet Oddities",
+      "category": "education",
+      "auc": 0.45849802371541504,
+      "videos": 45,
+      "median_views": 155331.0,
+      "template_variance": 0.699359878411625
+    },
+    {
+      "channel": "UC4WC-mR3Qs0vckNd5AIa6Rw",
+      "title": "MakeUp by Annalee",
+      "category": "beauty_fashion",
+      "auc": 0.45816364309514995,
+      "videos": 147,
+      "median_views": 9821.0,
+      "template_variance": 0.7972516459750477
+    },
+    {
+      "channel": "UCKRZ3VMW6p1JzTJbHoXxfmA",
+      "title": "Joy of Languages. Italian",
+      "category": "education",
+      "auc": 0.45760743321718933,
+      "videos": 83,
+      "median_views": 36046.0,
+      "template_variance": 0.6756183127002031
+    },
+    {
+      "channel": "UCIIcUq-DNRXGoADi8slTSyg",
+      "title": "BBC Maestro",
+      "category": "food_cooking",
+      "auc": 0.4571318723567859,
+      "videos": 102,
+      "median_views": 16109.5,
+      "template_variance": 0.6703633057860975
+    },
+    {
+      "channel": "UCPqKi2hJgQjAJ-XAJzMT3VA",
+      "title": "Keep it Sweet Kitchen",
+      "category": "food_cooking",
+      "auc": 0.4567901234567901,
+      "videos": 36,
+      "median_views": 24344.0,
+      "template_variance": 0.7531056324759392
+    },
+    {
+      "channel": "UC7MgijK9WL_EqCo1juUERwg",
+      "title": "Don't Tell Comedy",
+      "category": "entertainment",
+      "auc": 0.456734693877551,
+      "videos": 99,
+      "median_views": 122529.0,
+      "template_variance": 0.7724158847059729
+    },
+    {
+      "channel": "UCjpLdeHe7J64Pk9Ha5-EG7Q",
+      "title": "2 Worlds Collide Podcast",
+      "category": "music_podcasts",
+      "auc": 0.4565680473372781,
+      "videos": 130,
+      "median_views": 23816.0,
+      "template_variance": 0.670803214303564
+    },
+    {
+      "channel": "UCKRp9QaI8QAzKUWp8nU0uhQ",
+      "title": "English Unleashed: The Podcast",
+      "category": "education",
+      "auc": 0.4559183673469388,
+      "videos": 140,
+      "median_views": 28561.5,
+      "template_variance": 0.5297991382562779
+    },
+    {
+      "channel": "UCMgbJL73cGG3TxmYafJw5hA",
+      "title": "Yakka Dee! \u2013 Toddler Learning",
+      "category": "education",
+      "auc": 0.4553061224489796,
+      "videos": 140,
+      "median_views": 475832.5,
+      "template_variance": 0.7214118906933827
+    },
+    {
+      "channel": "UCpqXJOEqGS-TCnazcHCo0rA",
+      "title": "theRadBrad",
+      "category": "gaming",
+      "auc": 0.45442097026604067,
+      "videos": 143,
+      "median_views": 302820.0,
+      "template_variance": 0.7560805748042065
+    },
+    {
+      "channel": "UCAeAB8ABXGoGMbXuYPmiu2A",
+      "title": "The Swedish Investor",
+      "category": "finance_business",
+      "auc": 0.4524444444444444,
+      "videos": 150,
+      "median_views": 175498.5,
+      "template_variance": 0.7116804910555677
+    },
+    {
+      "channel": "UCSfb9GmCA-kaZXzNkPWLh1Q",
+      "title": "Tiny House Design",
+      "category": "travel_lifestyle",
+      "auc": 0.45151515151515154,
+      "videos": 131,
+      "median_views": 15793.0,
+      "template_variance": 0.3967398043645413
+    },
+    {
+      "channel": "UCt4-LibfiYx9Knfcy60WQuw",
+      "title": "Hausgemachte Rezepte",
+      "category": "food_cooking",
+      "auc": 0.450990990990991,
+      "videos": 149,
+      "median_views": 39074.0,
+      "template_variance": 0.7420972786879833
+    },
+    {
+      "channel": "UCg_s1VNrLoV4cFsH9TKXnuw",
+      "title": "Supercuts Delight",
+      "category": "entertainment",
+      "auc": 0.4496482784154017,
+      "videos": 147,
+      "median_views": 111137.0,
+      "template_variance": 0.6161481812283217
+    },
+    {
+      "channel": "UCTZzI5aeG1pp511XUwKeBWA",
+      "title": "Chicken Man",
+      "category": "music_podcasts",
+      "auc": 0.4462809917355372,
+      "videos": 44,
+      "median_views": 10633.0,
+      "template_variance": 0.754765070274065
+    },
+    {
+      "channel": "UCiLWFj4QvURy63dYTiuqUrw",
+      "title": "Mecca El News Analysis of Current Events Comedy ++",
+      "category": "news_politics",
+      "auc": 0.445,
+      "videos": 40,
+      "median_views": 1.0,
+      "template_variance": 0.9568682679624084
+    },
+    {
+      "channel": "UC1_8rTKqHNZC4JfpMHKY93g",
+      "title": "REMVEVO",
+      "category": "music_podcasts",
+      "auc": 0.4444444444444444,
+      "videos": 17,
+      "median_views": 176543.0,
+      "template_variance": 0.6841634133965194
+    },
+    {
+      "channel": "UCK5Q72Uyo73uRPk8PmM2A3w",
+      "title": "Genevieve's Playhouse - Learning Videos for Kids",
+      "category": "education",
+      "auc": 0.44272355347749853,
+      "videos": 117,
+      "median_views": 10644663.0,
+      "template_variance": 0.6189827048245128
+    },
+    {
+      "channel": "UCIVSqoHCUN1XdEpiVItxfoQ",
+      "title": "aCookieGod",
+      "category": "gaming",
+      "auc": 0.44179423282306873,
+      "videos": 106,
+      "median_views": 749532.0,
+      "template_variance": 0.8315997948939664
+    },
+    {
+      "channel": "UC1AKDrz2GvLxD29W9tow66g",
+      "title": "Taren's M\u014dTTIV Method",
+      "category": "fitness_health",
+      "auc": 0.4416,
+      "videos": 150,
+      "median_views": 10365.0,
+      "template_variance": 0.6119680273863343
+    },
+    {
+      "channel": "UCl0Cp1y2cFZP0PaT6MLXqhw",
+      "title": "Ngwe Zin Lin Lett",
+      "category": "education",
+      "auc": 0.4415954415954416,
+      "videos": 53,
+      "median_views": 7838.0,
+      "template_variance": 0.7690334332567481
+    },
+    {
+      "channel": "UCyGgRLbgcXjON9ZS5DaqMOQ",
+      "title": "Daria Callie",
+      "category": "entertainment",
+      "auc": 0.441207075962539,
+      "videos": 62,
+      "median_views": 148916.0,
+      "template_variance": 0.6422171376268444
+    },
+    {
+      "channel": "UCGqQr5XRhcN4wBkVCEejQsQ",
+      "title": "Some Guy Who Knows Stuff",
+      "category": "education",
+      "auc": 0.43944636678200694,
+      "videos": 102,
+      "median_views": 26754.0,
+      "template_variance": 0.5874322161863518
+    },
+    {
+      "channel": "UCyGYUrC2IvaHWoX6dwEsrMA",
+      "title": "Mark Smith",
+      "category": "travel_lifestyle",
+      "auc": 0.4393939393939394,
+      "videos": 23,
+      "median_views": 21197.0,
+      "template_variance": 0.9254696639640125
+    },
+    {
+      "channel": "UCpsdDuWT90oVS0yo1cXFBOQ",
+      "title": "Screened",
+      "category": "entertainment",
+      "auc": 0.438125,
+      "videos": 80,
+      "median_views": 107836.5,
+      "template_variance": 0.8333959951796749
+    },
+    {
+      "channel": "UCupoDSN10cWeymVfS-mX3Bg",
+      "title": "smart phone unboxing",
+      "category": "tech",
+      "auc": 0.4375,
+      "videos": 24,
+      "median_views": 8.0,
+      "template_variance": 0.939968503912717
+    },
+    {
+      "channel": "UCzqlzMvlYyWVxFcNMZYzE0g",
+      "title": "Consumer Tech Review",
+      "category": "None",
+      "auc": 0.43655692729766804,
+      "videos": 108,
+      "median_views": 75301.0,
+      "template_variance": 0.6703346083569462
+    },
+    {
+      "channel": "UCGuiLc4BvsEpq5CsbvlHpdg",
+      "title": "Teeter Taught Animation - Learning Videos for Kids",
+      "category": "education",
+      "auc": 0.4362244897959184,
+      "videos": 56,
+      "median_views": 953633.0,
+      "template_variance": 0.7824075148362749
+    },
+    {
+      "channel": "UCO9MhuWPeul6EwValZU-zLg",
+      "title": "RESTORATION KAMASUTRA",
+      "category": "vlog",
+      "auc": 0.4361861861861862,
+      "videos": 73,
+      "median_views": 2222873.0,
+      "template_variance": 0.6074624017163779
+    },
+    {
+      "channel": "UCeB1WYVFJ5iPy8SZHIKjjjQ",
+      "title": "Vintage Car Revival",
+      "category": "vlog",
+      "auc": 0.4360655737704918,
+      "videos": 121,
+      "median_views": 8163.0,
+      "template_variance": 0.6160789733415543
+    },
+    {
+      "channel": "UCzH5n3Ih5kgQoiDAQt2FwLw",
+      "title": "LifebyMikeG",
+      "category": "food_cooking",
+      "auc": 0.4357943119793163,
+      "videos": 118,
+      "median_views": 612309.5,
+      "template_variance": 0.745083267756183
+    },
+    {
+      "channel": "UCZgE8_DGeiw89xnvt_7BzyQ",
+      "title": "OneTake",
+      "category": "entertainment",
+      "auc": 0.4329326923076923,
+      "videos": 129,
+      "median_views": 36046.0,
+      "template_variance": 0.8917061844464044
+    },
+    {
+      "channel": "UCbrSe4uBIeqJweOYnJAOsrw",
+      "title": "EverythingProfessor",
+      "category": "finance_business",
+      "auc": 0.4319327731092437,
+      "videos": 69,
+      "median_views": 199598.0,
+      "template_variance": 0.3749301979099477
+    },
+    {
+      "channel": "UCVYamHliCI9rw1tHR1xbkfw",
+      "title": "Dave2D",
+      "category": "tech",
+      "auc": 0.4300733981352906,
+      "videos": 142,
+      "median_views": 670234.0,
+      "template_variance": 0.905695662813027
+    },
+    {
+      "channel": "UCOajpsI8t3Eg-u-s2j_c-cQ",
+      "title": "MovieFlame",
+      "category": "entertainment",
+      "auc": 0.42976294995610187,
+      "videos": 135,
+      "median_views": 112029.0,
+      "template_variance": 0.7057517379936832
+    },
+    {
+      "channel": "UCBJycsmduvYEL83R_U4JriQ",
+      "title": "Marques Brownlee",
+      "category": "tech",
+      "auc": 0.4283121597096189,
+      "videos": 115,
+      "median_views": 4317994.0,
+      "template_variance": 0.7720617212224249
+    },
+    {
+      "channel": "UCY8J23P_GQHPoGh2XetHGdQ",
+      "title": "Helly's Simple Recipe",
+      "category": "food_cooking",
+      "auc": 0.4280821917808219,
+      "videos": 145,
+      "median_views": 18338.0,
+      "template_variance": 0.7876332815942368
+    },
+    {
+      "channel": "UCoU0PYNZQXRhFrDdffDCVhQ",
+      "title": "Jan Wegener",
+      "category": "travel_lifestyle",
+      "auc": 0.42677136596055515,
+      "videos": 148,
+      "median_views": 32817.5,
+      "template_variance": 0.6613467396344028
+    },
+    {
+      "channel": "UC9FkeEFIGd9FXRfxpTltXYA",
+      "title": "Luke TheNotable",
+      "category": "gaming",
+      "auc": 0.4265927977839335,
+      "videos": 38,
+      "median_views": 1495365.0,
+      "template_variance": 0.7287832830920439
+    },
+    {
+      "channel": "UCxzGNqpo8_FFKZ_bOaQnYpw",
+      "title": "LiveVEVO",
+      "category": "music_podcasts",
+      "auc": 0.42483660130718953,
+      "videos": 35,
+      "median_views": 737487.0,
+      "template_variance": 0.8994968272574344
+    },
+    {
+      "channel": "UCvcRuX3hsuj-3HINkKwjgLA",
+      "title": "Joseph The Explorer",
+      "category": "food_cooking",
+      "auc": 0.4216581446311176,
+      "videos": 148,
+      "median_views": 465197.5,
+      "template_variance": 0.780079457804046
+    },
+    {
+      "channel": "UCErSSa3CaP_GJxmFpdjG9Jw",
+      "title": "Lessons from the Screenplay",
+      "category": "entertainment",
+      "auc": 0.41889483065953653,
+      "videos": 67,
+      "median_views": 675849.0,
+      "template_variance": 0.6684805628952529
+    },
+    {
+      "channel": "UCowY3YnF1GXivULgbtYgQGw",
+      "title": "Language of Earth",
+      "category": "education",
+      "auc": 0.4158739595719382,
+      "videos": 116,
+      "median_views": 111010.0,
+      "template_variance": 0.6807967822308543
+    },
+    {
+      "channel": "UCWTFGPpNQ0Ms6afXhaWDiRw",
+      "title": "Now You See It",
+      "category": "entertainment",
+      "auc": 0.41421457673155276,
+      "videos": 94,
+      "median_views": 470634.5,
+      "template_variance": 0.8887204288114907
+    },
+    {
+      "channel": "UCZ9FHhcIR_qf6l8KOu2m4eA",
+      "title": "Colin James",
+      "category": "fitness_health",
+      "auc": 0.4140625,
+      "videos": 64,
+      "median_views": 16340.5,
+      "template_variance": 0.5921188398999622
+    },
+    {
+      "channel": "UC9wMJIgU25UtMV3arDeHDyA",
+      "title": "Collative Learning",
+      "category": "entertainment",
+      "auc": 0.4113291373565346,
+      "videos": 147,
+      "median_views": 38960.0,
+      "template_variance": 0.8542734158874262
+    },
+    {
+      "channel": "UCtw7q4SyOeoCwM1i_3x8lDg",
+      "title": "Comedy Central Stand-Up",
+      "category": "entertainment",
+      "auc": 0.4107308048103608,
+      "videos": 93,
+      "median_views": 104990.0,
+      "template_variance": 0.6138403743897308
+    },
+    {
+      "channel": "UC7IXz9YMFoNY5lACIOVkO5w",
+      "title": "Jorman Home Designs",
+      "category": "travel_lifestyle",
+      "auc": 0.4076923076923077,
+      "videos": 51,
+      "median_views": 28909.0,
+      "template_variance": 0.5350945547892235
+    },
+    {
+      "channel": "UCpYye8D5fFMUPf9nSfgd4bA",
+      "title": "BabyBus - Preschool Songs & Learning Cartoons",
+      "category": "education",
+      "auc": 0.40544378698224853,
+      "videos": 130,
+      "median_views": 1911238.0,
+      "template_variance": 0.519126012141481
+    },
+    {
+      "channel": "UCuT0B27AxYqCPWMJixOOnMQ",
+      "title": "Tom Segura",
+      "category": "entertainment",
+      "auc": 0.40423728813559323,
+      "videos": 119,
+      "median_views": 162723.0,
+      "template_variance": 0.7755867769835403
+    },
+    {
+      "channel": "UChE1ITybdxli24dHaO6TPEA",
+      "title": "Georgii Cherkin",
+      "category": "music_podcasts",
+      "auc": 0.3972,
+      "videos": 100,
+      "median_views": 41477.0,
+      "template_variance": 0.7132926182609407
+    },
+    {
+      "channel": "UCXv9Uldvn0NbB4SUhogZi1g",
+      "title": "Lauren I A Bright Moment",
+      "category": "food_cooking",
+      "auc": 0.39668367346938777,
+      "videos": 112,
+      "median_views": 39002.5,
+      "template_variance": 0.7511959156080058
+    },
+    {
+      "channel": "UCWznkz6wrxMOMC97WJT7Oqw",
+      "title": "Meike - Solo Female Travel",
+      "category": "travel_lifestyle",
+      "auc": 0.39555555555555555,
+      "videos": 30,
+      "median_views": 185757.0,
+      "template_variance": 0.6681486128248446
+    },
+    {
+      "channel": "UCfcxY_xh3V6engDMFhxlqZA",
+      "title": "Big Tugg",
+      "category": "education",
+      "auc": 0.39503328213005634,
+      "videos": 125,
+      "median_views": 336147.0,
+      "template_variance": 0.8550726116486668
+    },
+    {
+      "channel": "UCopsLJRAqOn7B2zGrp00A5A",
+      "title": "Sienna Hong",
+      "category": "education",
+      "auc": 0.3939393939393939,
+      "videos": 43,
+      "median_views": 6115.0,
+      "template_variance": 0.7313409861862119
+    },
+    {
+      "channel": "UC7Z3pkWhWSNQjN9nJRcFHOw",
+      "title": "Top Gadgets",
+      "category": "tech",
+      "auc": 0.3915113871635611,
+      "videos": 139,
+      "median_views": 14660.0,
+      "template_variance": 0.8993549534284997
+    },
+    {
+      "channel": "UCNcCYR5Oe11_wbjgsvFdXTA",
+      "title": "Taste Of Pinas",
+      "category": "food_cooking",
+      "auc": 0.3875739644970414,
+      "videos": 52,
+      "median_views": 15788.0,
+      "template_variance": 0.7524496697460678
+    },
+    {
+      "channel": "UCxoz4YfS4M3H3C57FD4jW4Q",
+      "title": "Science Time",
+      "category": "education",
+      "auc": 0.3801775147928994,
+      "videos": 52,
+      "median_views": 167834.0,
+      "template_variance": 0.7853021718609007
+    },
+    {
+      "channel": "UC29yhIE03NOh8l3ILsMo5IQ",
+      "title": "Turn Studio",
+      "category": "vlog",
+      "auc": 0.375,
+      "videos": 17,
+      "median_views": 48931.0,
+      "template_variance": 0.7097580468059277
+    },
+    {
+      "channel": "UCQxsahIsaO7_nDwVlFRMQiA",
+      "title": "Ludovico Einaudi",
+      "category": "music_podcasts",
+      "auc": 0.3716577540106952,
+      "videos": 67,
+      "median_views": 38547.0,
+      "template_variance": 0.6885334205049878
+    },
+    {
+      "channel": "UCxoDMG0tvaYO5Xobvtqw5nw",
+      "title": "Smile and Learn - English",
+      "category": "education",
+      "auc": 0.3622222222222222,
+      "videos": 60,
+      "median_views": 14490.0,
+      "template_variance": 0.6413173259236326
+    },
+    {
+      "channel": "UCPZUQqtVDmcjm4NY5FkzqLA",
+      "title": "Rousseau",
+      "category": "music_podcasts",
+      "auc": 0.3588280060882801,
+      "videos": 145,
+      "median_views": 5291605.0,
+      "template_variance": 0.45996390023784983
+    },
+    {
+      "channel": "UCCqEeDAUf4Mg0GgEN658tkA",
+      "title": "Chris Stuckmann",
+      "category": "entertainment",
+      "auc": 0.35204475308641975,
+      "videos": 144,
+      "median_views": 121080.0,
+      "template_variance": 0.60561353614903
+    },
+    {
+      "channel": "UCYOj9Efw8CgRWnvw1HBNNwg",
+      "title": "Filmalysis",
+      "category": "entertainment",
+      "auc": 0.3510005408328826,
+      "videos": 86,
+      "median_views": 9855.0,
+      "template_variance": 0.7341413844884368
+    },
+    {
+      "channel": "UCDy5K4UNhE3l9-3mu9V-d3A",
+      "title": "How People Make Money",
+      "category": "finance_business",
+      "auc": 0.34980237154150196,
+      "videos": 45,
+      "median_views": 55541.0,
+      "template_variance": 0.7086941083437975
+    },
+    {
+      "channel": "UCFPHQpoMgjUSoiQskdJeT_A",
+      "title": "Ballerina Farm",
+      "category": "food_cooking",
+      "auc": 0.34648257725180803,
+      "videos": 78,
+      "median_views": 681872.0,
+      "template_variance": 0.6764386560032778
+    },
+    {
+      "channel": "UCixkC6q0aBgRa1OxcFvlCAw",
+      "title": "VideoMule AI - Tutorial Maker",
+      "category": "tech",
+      "auc": 0.3407202216066482,
+      "videos": 38,
+      "median_views": 132.5,
+      "template_variance": 0.7128078526258622
+    },
+    {
+      "channel": "UCkfTm3HfC4Fqr5dTPJHc9Fg",
+      "title": "Maddie Borge",
+      "category": "travel_lifestyle",
+      "auc": 0.3384146341463415,
+      "videos": 81,
+      "median_views": 241165.0,
+      "template_variance": 0.7195630537135336
+    },
+    {
+      "channel": "UChzGpLb-5lOcdyNtkbeL-qA",
+      "title": "Learn How to Sign",
+      "category": "education",
+      "auc": 0.33822378716744916,
+      "videos": 143,
+      "median_views": 21274.0,
+      "template_variance": 0.8143259526871797
+    },
+    {
+      "channel": "UCKS5JdtlSlzHVV1zZ_FNVCA",
+      "title": "Daily life routine vlog",
+      "category": "vlog",
+      "auc": 0.3333333333333333,
+      "videos": 11,
+      "median_views": 7.0,
+      "template_variance": 0.7984581379603628
+    },
+    {
+      "channel": "UCJ8K3O-n9Mdcxv0mtV4xdCw",
+      "title": "The Vanguard Wall Podcast",
+      "category": "music_podcasts",
+      "auc": 0.3225806451612903,
+      "videos": 125,
+      "median_views": 20740.0,
+      "template_variance": 0.757903204200606
+    },
+    {
+      "channel": "UCGTlkRdT-pDthfRwlMLil-g",
+      "title": "Shelby Sherritt",
+      "category": "vlog",
+      "auc": 0.3134920634920635,
+      "videos": 71,
+      "median_views": 52074.0,
+      "template_variance": 0.8658585694780575
+    },
+    {
+      "channel": "UCS85PXHRkizrbGHBCe4tV3g",
+      "title": "Karsten Runquist",
+      "category": "entertainment",
+      "auc": 0.31135135135135134,
+      "videos": 149,
+      "median_views": 161854.0,
+      "template_variance": 0.7952800662362166
+    },
+    {
+      "channel": "UClQPk2WbC23z3eogxPbbOjw",
+      "title": "Jacob's Piano",
+      "category": "music_podcasts",
+      "auc": 0.3062996031746032,
+      "videos": 127,
+      "median_views": 210408.0,
+      "template_variance": 0.689136408339789
+    },
+    {
+      "channel": "UCQTmZczX5kGRgaPIgpy6CyQ",
+      "title": "Max Amini",
+      "category": "entertainment",
+      "auc": 0.30529427573233003,
+      "videos": 122,
+      "median_views": 4957344.5,
+      "template_variance": 0.7501981899913901
+    },
+    {
+      "channel": "UCfZC7WR8oXmBKj-1bUMY-Pw",
+      "title": "overzealots",
+      "category": "entertainment",
+      "auc": 0.255,
+      "videos": 40,
+      "median_views": 151158.5,
+      "template_variance": 0.6375015835532154
+    },
+    {
+      "channel": "UCzbrXSSWChwaDBOC-06s-lQ",
+      "title": "Leah Halton",
+      "category": "beauty_fashion",
+      "auc": 0.24285714285714285,
+      "videos": 29,
+      "median_views": 175454.0,
+      "template_variance": 0.7357112819932375
+    },
+    {
+      "channel": "UC0oK8s58FCWQUePi32hWhdw",
+      "title": "Totally Handy",
+      "category": "vlog",
+      "auc": 0.2388888888888889,
+      "videos": 71,
+      "median_views": 12175.0,
+      "template_variance": 0.8526056816014083
+    },
+    {
+      "channel": "UC5Dyz7MH395_C7o-nUrzjUw",
+      "title": "POLITICAL SCIENCE TUTORIALS",
+      "category": "education",
+      "auc": 0.2288,
+      "videos": 150,
+      "median_views": 2893.5,
+      "template_variance": 0.4560719265313027
+    },
+    {
+      "channel": "UCpj8mbqnM6BdOLinWLGeXLQ",
+      "title": "Johnathan Nielsen",
+      "category": "education",
+      "auc": 0.225,
+      "videos": 79,
+      "median_views": 180332.0,
+      "template_variance": 0.8411128819027996
+    },
+    {
+      "channel": "UCCYWagpWEequTwx61dYGT0w",
+      "title": "Gianmarco Soresi",
+      "category": "entertainment",
+      "auc": 0.21258503401360543,
+      "videos": 84,
+      "median_views": 180602.5,
+      "template_variance": 0.8465715218484547
+    },
+    {
+      "channel": "UCr0BMA5yu3AS0alkR7kYwEQ",
+      "title": "Heart of the Keys",
+      "category": "music_podcasts",
+      "auc": 0.21153846153846154,
+      "videos": 104,
+      "median_views": 14274.0,
+      "template_variance": 0.8283276309050511
+    }
+  ]
+}

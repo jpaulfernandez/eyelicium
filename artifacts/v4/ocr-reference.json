@@ -1,0 +1,13 @@
+{
+  "schema_version": "4.0.0",
+  "engine": "tesseract-psm11-eng",
+  "engine_version": "tesseract 5.5.3",
+  "rows": 42488,
+  "text_present_rows": 35460,
+  "recognized_rows": 35460,
+  "failures": 0,
+  "training_set_sha256": "f190523546efc41ebf95b01bf417ba420b81bc56f613f41aaee53b2dcb30a2fc",
+  "structural_reference_sha256": "07e242d530642352342a5580ed5873e86ff7b64dec5ba4cb489454026a25f6e4",
+  "ocr_reference_sha256": "7a89b2f90a86ac37f141ae4a317fe86f136e23afc8627cc6dedfb785a11f50e4",
+  "substitution_used": false
+}

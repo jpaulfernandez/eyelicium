@@ -1,0 +1,45 @@
+schema_version: "thumbnail-signal-v5-multitask-runtime-v1"
+version: "5.1.0-experimental"
+enabled: true
+failure_policy: "withhold_experimental_layer_without_blocking_v5_review"
+
+artifacts:
+  evaluation:
+    path: "artifacts/v5/multitask-evaluation.json"
+    sha256: "dd7280e0a4da70680a7158558bcddd84d8589cba19f89f9e31cb3556e2df3074"
+  model:
+    path: "artifacts/v5/multitask-model.pt"
+    sha256: "b1ebd630e8889407f53759f389110d0e37f677fb4ad578de5d57325be19e69f0"
+  preprocessor:
+    path: "artifacts/v5/multitask-preprocessor.joblib"
+    sha256: "f8ff6e7488e793b104ae6754a719815b755bcd027c84cd005d0d5d7b7886c4ec"
+  convention_gap:
+    path: "artifacts/v5/convention-gap.joblib"
+    sha256: "18076dad464531910ab4c41809fa1c8082207a26dc3287f943c68d6f2b6bd2ed"
+  taxonomy:
+    path: "artifacts/v5/category-taxonomy.json"
+    sha256: "dcd55c8cf728283559c3a6e22e087e6a73c1c00d74870351b6a2730dd5297c6e"
+
+classification:
+  enabled: true
+  suggestions: 3
+  output_role: "category_fit_reading_requiring_creator_confirmation"
+
+convention_gap:
+  enabled: true
+  output_role: "descriptive_measurement_difference"
+  # Only surface a difference this many residual standard deviations out.
+  minimum_absolute_z: 1.0
+  maximum_rows: 3
+
+regression:
+  enabled: true
+  output_role: "research_trace_only"
+  decision_grade: false
+  neutral_log_ratio_threshold: 0.25
+  minimum_product_r2: 0.10
+
+copy:
+  layer_label: "Experimental model check"
+  classification_caveat: "This is a model reading, not a replacement for the creator's category choice."
+  regression_caveat: "The held-out regression result is too weak for publishing or performance decisions."

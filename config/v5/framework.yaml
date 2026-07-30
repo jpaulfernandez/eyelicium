@@ -1,0 +1,115 @@
+version: "5.0.0"
+status: "ACTIVE"
+label: "Research-backed, category-aware thumbnail review"
+minimum_measurement_coverage: 0.80
+
+execution:
+  product_question: "How well does this thumbnail align with the declared research framework, and where does that alignment sit within its selected category?"
+  required_inputs: ["image", "title", "category"]
+  feature_extraction: "pretrained_ml_and_computer_vision"
+  decision_layer: "deterministic_weighted_rubric"
+  rubric_weights: "fixed_and_versioned"
+  category_calibration: "label_free_reference_percentiles"
+  category_weights_learned: false
+  supervised_regression_used: false
+  supervised_classification_used: false
+  performance_targets_used: false
+  performance_prediction_available: false
+
+rubric:
+  source_config: "config/v5/rubric.yaml"
+  source_version: "5.0.0"
+  score_role: "framework_position"
+  performance_labels_used: false
+
+category_reference:
+  artifact: "artifacts/v5/category-reference.json"
+  distribution_artifact: "artifacts/v5/category-rubric-reference.json"
+  training_rows_artifact: "artifacts/data/training_set.json"
+  minimum_rows: 500
+  minimum_channels: 8
+  fallback_category: "general"
+  percentile_method: "midrank"
+  band_quantiles:
+    needs_attention_below: 0.25
+    strong_at_or_above: 0.75
+
+legacy_channel_reference:
+  minimum_measured_uploads: 20
+  note: "Used only by the archived V3 compatibility endpoint."
+
+categories:
+  tech:
+    label: "Technology"
+    prompt_key: "tech"
+    aliases: ["technology", "tech"]
+  gaming:
+    label: "Gaming"
+    prompt_key: "gaming"
+    aliases: ["gaming", "games"]
+  education:
+    label: "Education"
+    prompt_key: "education"
+    aliases: ["education", "educational"]
+  vlog:
+    label: "Vlog"
+    prompt_key: "vlog"
+    aliases: ["vlog", "vlogs"]
+  entertainment:
+    label: "Entertainment"
+    prompt_key: "entertainment"
+    aliases: ["entertainment"]
+  news_politics:
+    label: "News and politics"
+    prompt_key: "news_politics"
+    aliases: ["news and politics", "news & politics", "news_politics", "politics"]
+  beauty_fashion:
+    label: "Beauty and fashion"
+    prompt_key: "beauty_fashion"
+    aliases: ["beauty and fashion", "beauty & fashion", "beauty_fashion", "fashion"]
+  food_cooking:
+    label: "Food and cooking"
+    prompt_key: "food_cooking"
+    aliases: ["food and cooking", "food & cooking", "food_cooking", "cooking"]
+  fitness_health:
+    label: "Fitness and health"
+    prompt_key: "fitness_health"
+    aliases: ["fitness and health", "fitness & health", "fitness_health", "health"]
+  travel_lifestyle:
+    label: "Travel and lifestyle"
+    prompt_key: "travel_lifestyle"
+    aliases: ["travel and lifestyle", "travel & lifestyle", "travel_lifestyle", "travel"]
+  music_podcasts:
+    label: "Music and podcasts"
+    prompt_key: "music_podcasts"
+    aliases: ["music and podcasts", "music & podcasts", "music_podcasts", "podcasts"]
+  finance_business:
+    label: "Finance and business"
+    prompt_key: "finance_business"
+    aliases: ["finance and business", "finance & business", "finance_business", "finance"]
+  general:
+    label: "General or not sure"
+    prompt_key: "general"
+    aliases: ["general", "general or not sure", "not sure", "other", "uncategorised", "uncategorized"]
+
+summary_copy:
+  strong:
+    headline: "Strong framework alignment for {category}"
+    explanation: "Based on the checks we could complete, this thumbnail aligns well with the fixed research rubric and sits in the stronger range of our {reference} reference."
+    limitation: "This is a design assessment, not a prediction of CTR or views."
+  mixed:
+    headline: "Mixed framework alignment for {category}"
+    explanation: "Some parts of the thumbnail align well with the framework, while a few areas may need another look. Start with the highlighted checks below."
+    limitation: "A mixed result does not mean the video will underperform."
+  needs_attention:
+    headline: "Needs review for {category}"
+    explanation: "Several checks sit outside the stronger range of our {reference} reference. Review the highlighted areas before publishing, then decide what fits your audience and creative intent."
+    limitation: "A lower framework result does not mean the thumbnail cannot perform well."
+  unavailable:
+    headline: "We could not complete the review"
+    explanation: "Some measurements were unavailable, so we do not have enough evidence for a fair overall result. The checks we completed are still shown below."
+    limitation: "This incomplete review is not a prediction of CTR, views, or video performance."
+
+privacy:
+  image_retained: false
+  policy: "Uploaded thumbnail bytes are measured in memory for the review and are not retained."

@@ -1,0 +1,116 @@
+version: "5.0.0"
+label: "Research-informed thumbnail review"
+minimum_score_coverage: 0.80
+corpus_agreement_enabled: false
+
+weight_policy:
+  mode: "fixed_versioned"
+  learned_from_performance: false
+  adjusted_by_category: false
+  note: "Categories change the comparison distribution, not the declared rubric weights."
+
+reference_corpus:
+  structural_features: "artifacts/diagnostics/structural-cache.npz"
+  semantic_features: "artifacts/v4/semantic-reference.npz"
+  ocr_features: "artifacts/v4/ocr-reference.npz"
+  niche_scores: "artifacts/v5/category-rubric-reference.json"
+  corpus_findings: "artifacts/diagnostics/structural.json"
+  thumbnail_count: 42488
+  trained_at: "2026-07-26T07:57:55.550646+00:00"
+
+band_reference:
+  preferred: category
+  quartiles:
+    needs_attention_max: 0.25
+    mixed_max: 0.75
+    strong_min: 0.75
+
+criteria:
+  small_screen_readability:
+    label: "Small-screen readability"
+    weight: 0.20
+    formula: "equal_mean(legibility_ssim_120↑, legibility_edge_retention↑, textd_max_height_frac↑, textd_badge_collision↓, ocr_word_count_fit↑)"
+    evidence_type: "research-informed measurement"
+    sources:
+      - "docs/research-framework-replication.md#legibility-at-feed-size"
+      - "docs/feature-ceiling-findings.md"
+    subfeatures:
+      - {key: legibility_ssim_120, direction: higher}
+      - {key: legibility_edge_retention, direction: higher}
+      - {key: textd_max_height_frac, direction: higher, text_specific: true}
+      - {key: textd_badge_collision, direction: lower, text_specific: true}
+      - {key: ocr_word_count_fit, direction: higher, text_specific: true}
+
+  visual_hierarchy:
+    label: "Visual hierarchy"
+    weight: 0.15
+    formula: "equal_mean(sal_gini↑, sal_top_blob_frac↑, sal_second_blob_ratio↓, sal_centroid_thirds_affinity↑)"
+    evidence_type: "research-informed measurement"
+    sources:
+      - "docs/research-framework-replication.md#visual-hierarchy"
+      - "Hou and Zhang 2007 spectral-residual saliency"
+    subfeatures:
+      - {key: sal_gini, direction: higher}
+      - {key: sal_top_blob_frac, direction: higher}
+      - {key: sal_second_blob_ratio, direction: lower}
+      - {key: sal_centroid_thirds_affinity, direction: higher}
+
+  subject_separation:
+    label: "Subject separation"
+    weight: 0.15
+    formula: "equal_mean(fg_delta_e76↑, fg_delta_lightness↑, fg_delta_chroma↑, fg_boundary_concentration↑)"
+    evidence_type: "research-informed measurement"
+    sources:
+      - "docs/research-framework-replication.md#figure-ground-separation"
+      - "docs/feature-ceiling-findings.md"
+    subfeatures:
+      - {key: fg_delta_e76, direction: higher}
+      - {key: fg_delta_lightness, direction: higher}
+      - {key: fg_delta_chroma, direction: higher}
+      - {key: fg_boundary_concentration, direction: higher}
+
+  controlled_clutter:
+    label: "Controlled clutter"
+    weight: 0.15
+    formula: "equal_mean(clutter_jpeg_density↓, clutter_region_count↓, sal_blob_count↓, sal_coverage↓)"
+    evidence_type: "research-informed measurement"
+    sources:
+      - "docs/research-framework-replication.md#controlled-clutter"
+      - "docs/feature-ceiling-findings.md"
+    subfeatures:
+      - {key: clutter_jpeg_density, direction: lower}
+      - {key: clutter_region_count, direction: lower}
+      - {key: sal_blob_count, direction: lower}
+      - {key: sal_coverage, direction: lower}
+
+  title_thumbnail_complementarity:
+    label: "Title-thumbnail complementarity"
+    weight: 0.20
+    formula: "0.70 × percentile(CLIP image-title alignment↑) + 0.30 × percentile(OCR non-duplication↑)"
+    evidence_type: "research-informed semantic measurement"
+    sources:
+      - "docs/research-framework-replication.md#title-thumbnail-complementarity"
+    subfeatures:
+      - {key: clip_image_title_alignment, direction: higher, weight: 0.70}
+      - {key: ocr_title_nonduplication, direction: higher, weight: 0.30, text_specific: true}
+
+  emotional_visual_hook:
+    label: "Emotional or visual hook"
+    weight: 0.10
+    formula: "percentile(fixed category CLIP prompt contrast↑)"
+    evidence_type: "research-informed semantic measurement"
+    sources:
+      - "config/v4/hook-prompts.yaml"
+      - "docs/research-framework-replication.md#visual-hook"
+    subfeatures:
+      - {key: clip_visual_hook, direction: higher}
+
+  category_fit:
+    label: "Category fit"
+    weight: 0.05
+    formula: "percentile(similarity to selected category prompts↑)"
+    evidence_type: "measured contextual similarity"
+    sources:
+      - "config/v4/hook-prompts.yaml"
+    subfeatures:
+      - {key: clip_niche_similarity, direction: higher}

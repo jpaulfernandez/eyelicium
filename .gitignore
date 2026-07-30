@@ -1,0 +1,50 @@
+# Secrets and provider-local configuration
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+.vercel/
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node and Next.js output
+node_modules/
+.next/
+playwright-report/
+test-results/
+coverage/
+dist/
+*.tsbuildinfo
+pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local agent and analysis state
+.claude/
+.impeccable/
+.state/
+graphify-out/
+attention-study/.git.nested-backup/
+
+# Private study data and generated research caches
+artifacts/study/
+artifacts/thumbnails/
+artifacts/data/*
+!artifacts/data/training_set.json
+artifacts/diagnostics/feature-cache.npz
+artifacts/v4/clip-embeddings.npz
+*.pending.npz
+*.bak
+
+# Operating-system files
+.DS_Store
+Thumbs.db
