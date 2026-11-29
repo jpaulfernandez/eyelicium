@@ -298,6 +298,8 @@ Current project documents:
   implementation and integrity record
 - [`docs/v5-multitask-experiment.md`](docs/v5-multitask-experiment.md):
   supervised classification and regression experiment
+- [`docs/model-training-and-comparison.md`](docs/model-training-and-comparison.md):
+  end-to-end training, runtime use, A/B comparison, and framework map
 - [`docs/how-we-built-it.md`](docs/how-we-built-it.md): research and data story
 
 Earlier product specifications, model reports, runbooks, and presentation

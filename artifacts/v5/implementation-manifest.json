@@ -2,7 +2,7 @@
   "schema_version": "thumbnail-signal-v5-framework-manifest-v3",
   "version": "5.0.0",
   "status": "ACTIVE",
-  "generated_at": "2026-07-30T04:35:18.195936+00:00",
+  "generated_at": "2026-07-30T05:57:51.263710+00:00",
   "product_mode": "research_backed_category_review_with_human_attention_preview",
   "performance_prediction_enabled": false,
   "supervised_regression_used": false,
@@ -25,13 +25,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "c0dd8a5f572cc26318e1956022cfef272039449cda32a57f8c475c2021fe32de",
-      "bytes": 9899
+      "sha256": "e2ad853abb1da3b566b052610545a3cdab35e8f63f073009cdcfa314098d02b4",
+      "bytes": 10053
     },
     {
       "path": "DEPLOY.md",
-      "sha256": "e337c257c7d57705f20ea4f64550f3add3e7501b89167ee1d03b23fb6ec09470",
-      "bytes": 13269
+      "sha256": "6582fb2ca0a3cbac20063c627b4fa219eca22128474fd757b73d5fd88909bd2d",
+      "bytes": 14336
     },
     {
       "path": "PRODUCT.md",
@@ -52,6 +52,11 @@
       "path": "uv.lock",
       "sha256": "90b11a364a60924b22ba8dc1b33a1c0b8995cc0beb0871e224bbd5df0ba6d5c9",
       "bytes": 299717
+    },
+    {
+      "path": "modal_app.py",
+      "sha256": "42a5c483c550e1bcd74f2bbfb34fdab13aeed948dd4d15a8ef81f9bb397ae07e",
+      "bytes": 3265
     },
     {
       "path": "config/v5/framework.yaml",
@@ -230,8 +235,8 @@
     },
     {
       "path": "scripts/package_v5_evidence.py",
-      "sha256": "d6eb05eac21227b245437ce8369fc85f76dddb584d3c610d0753a97a8ef00d60",
-      "bytes": 9659
+      "sha256": "c6a6124cb316860135caac1be205cf3eea6f6e1968c35e6a86e5e3cb16f132b4",
+      "bytes": 9724
     },
     {
       "path": "web/src/lib/api.ts",
@@ -275,8 +280,8 @@
     },
     {
       "path": "web/src/app/layout.tsx",
-      "sha256": "8d0b65e694bca71125c2e516b5ee519bb9cc9785447e7391d1f9c983e91bdaef",
-      "bytes": 4520
+      "sha256": "4ec396d85458b2f517b104243ddd4947925984cf0d7d3994e048ee17f3102420",
+      "bytes": 4986
     },
     {
       "path": "web/src/app/score/page.tsx",
@@ -434,14 +439,19 @@
       "bytes": 1516
     },
     {
+      "path": "docs/model-training-and-comparison.md",
+      "sha256": "d80102f926df4af2be4de7105c8ac647fcbefef56521eeb568089aad3f1b3ce1",
+      "bytes": 14966
+    },
+    {
       "path": "docs/v5-implementation-report.md",
       "sha256": "a1233a24bdd385698cfe2de1c2f53cf4abb032be381f86f76d498d48b3425f77",
       "bytes": 3518
     },
     {
       "path": "docs/v5-multitask-experiment.md",
-      "sha256": "19a4f9aa29e8122b7dfc15f19f7ea210eb2c030f011a38cf6e40b07e45ed3918",
-      "bytes": 7216
+      "sha256": "e50d2c0c79baed2ceb0b6ff5b0aebbea078bdf06a228060f11b81f86a7fd6790",
+      "bytes": 7336
     }
   ]
 }

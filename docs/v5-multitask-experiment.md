@@ -6,8 +6,9 @@
 
 This track adds supervised classification and supervised regression without
 changing the active V5 thumbnail-review contract. The fixed V5 rubric remains
-the creator-facing decision layer. No performance value from this experiment is
-returned by `POST /v5/analyses`.
+the creator-facing decision layer. `POST /v5/analyses` returns the regression
+value only inside a separately labelled, non-decision-grade research trace; it
+cannot change the framework score, percentile, verdict, or recommendations.
 
 ## Research question
 

@@ -127,6 +127,33 @@ If it fails, stop the deployment instead of launching a partially prepared API.
 
 Create a Python web service whose root directory is the repository root.
 
+### Modal
+
+The repository includes `modal_app.py`, which packages the FastAPI service,
+the pinned semantic model, and only the runtime artifacts listed above. The
+Modal function is limited to one container because replay nonces and channel
+caches are process-local.
+
+Create an encrypted Modal Secret named `eyelicium-api` with the same
+`SPACE_SHARED_SECRET` used by Next.js and, when channel comparison is enabled,
+the YouTube API key:
+
+```bash
+python3 -m modal secret create eyelicium-api \
+  SPACE_SHARED_SECRET="$SPACE_SHARED_SECRET" \
+  YOUTUBE_API_KEY="$YOUTUBE_API_KEY"
+```
+
+Deploy from the repository root:
+
+```bash
+python3 -m modal deploy modal_app.py
+```
+
+The command prints the persistent Web Function URL. Verify `/live`, `/ready`,
+and `/v5/version` at that origin using the checks below. Set the Next.js
+`SPACE_URL` to the Modal origin without a trailing slash.
+
 ### Build and start settings
 
 | Setting | Value |
@@ -354,4 +381,7 @@ configuration.
 - [Vercel environment variables](https://vercel.com/docs/environment-variables)
 - [Render web services](https://render.com/docs/web-services)
 - [Render health checks](https://render.com/docs/health-checks)
+- [Modal Web Functions](https://modal.com/docs/guide/webhooks)
+- [Modal deployments](https://modal.com/docs/guide/managing-deployments)
+- [Modal Secrets](https://modal.com/docs/guide/secrets)
 - [uv locking and syncing](https://docs.astral.sh/uv/concepts/projects/sync/)

@@ -22,6 +22,7 @@ IMPLEMENTATION_FILES = (
     "DESIGN.md",
     "pyproject.toml",
     "uv.lock",
+    "modal_app.py",
     "config/v5/framework.yaml",
     "config/v5/rubric.yaml",
     "config/v5/multitask.yaml",
@@ -98,6 +99,7 @@ IMPLEMENTATION_FILES = (
     "web/tests/e2e/fixtures.ts",
     "web/tests/e2e/v4-product.spec.ts",
     "docs/implementation_status.yaml",
+    "docs/model-training-and-comparison.md",
     "docs/v5-implementation-report.md",
     "docs/v5-multitask-experiment.md",
 )
